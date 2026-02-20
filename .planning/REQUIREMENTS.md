@@ -64,26 +64,28 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| REG-01 | — | Pending |
-| REG-02 | — | Pending |
-| REG-03 | — | Pending |
-| PPL-01 | — | Pending |
-| PPL-02 | — | Pending |
-| PPL-03 | — | Pending |
-| PPL-04 | — | Pending |
-| INT-01 | — | Pending |
-| INT-02 | — | Pending |
-| INT-03 | — | Pending |
-| DEL-01 | — | Pending |
-| DEL-02 | — | Pending |
-| DEL-03 | — | Pending |
-| DEL-04 | — | Pending |
+| REG-01 | Phase 6 | Pending |
+| REG-02 | Phase 6 | Pending |
+| REG-03 | Phase 7 | Pending |
+| PPL-01 | Phase 8 | Pending |
+| PPL-02 | Phase 8 | Pending |
+| PPL-03 | Phase 9 | Pending |
+| PPL-04 | Phase 9 | Pending |
+| INT-01 | Phase 10 | Pending |
+| INT-02 | Phase 7 | Pending |
+| INT-03 | Phase 10 | Pending |
+| DEL-01 | Phase 12 | Pending |
+| DEL-02 | Phase 12 | Pending |
+| DEL-03 | Phase 12 | Pending |
+| DEL-04 | Phase 11 | Pending |
 
 **Coverage:**
 - v1.1 requirements: 14 total
-- Mapped to phases: 0
-- Unmapped: 14 (awaiting roadmap)
+- Mapped to phases: 14
+- Unmapped: 0
+
+**Validation:** ✓ 100% coverage — all v1.1 requirements mapped to exactly one phase
 
 ---
 *Requirements defined: 2026-02-20*
-*Last updated: 2026-02-20 after initial definition*
+*Last updated: 2026-02-20 after roadmap creation*
