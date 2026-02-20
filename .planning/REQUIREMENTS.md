@@ -9,8 +9,8 @@ Requirements for Deep Enrichment milestone. Each maps to roadmap phases.
 
 ### Registry (REG)
 
-- [ ] **REG-01**: Each firm has Handelsregister data extracted (HRB number, registration court, founding date, legal status)
-- [ ] **REG-02**: Each firm has current Geschaeftsfuehrung (managing director) names identified from registry
+- [x] **REG-01**: Each firm has Handelsregister data extracted (HRB number, registration court, founding date, legal status)
+- [x] **REG-02**: Each firm has current Geschaeftsfuehrung (managing director) names identified from registry
 - [ ] **REG-03**: Each firm has Bundesanzeiger filing status checked (last filing date, size classification micro/small/medium, exemption flag)
 
 ### People (PPL)
@@ -64,8 +64,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| REG-01 | Phase 6 | Pending |
-| REG-02 | Phase 6 | Pending |
+| REG-01 | Phase 6 | Complete |
+| REG-02 | Phase 6 | Complete |
 | REG-03 | Phase 7 | Pending |
 | PPL-01 | Phase 8 | Pending |
 | PPL-02 | Phase 8 | Pending |

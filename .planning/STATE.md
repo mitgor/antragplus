@@ -10,28 +10,28 @@ See: .planning/PROJECT.md (updated 2026-02-20)
 ## Current Position
 
 Phase: 6 of 12 (Registry Foundation)
-Plan: Ready to plan first plan
-Status: Ready to plan
-Last activity: 2026-02-20 — Roadmap created for v1.1 milestone
+Plan: 1 of 3 complete (06-01 done, 06-02 next)
+Status: In progress
+Last activity: 2026-02-20 — Completed 06-01 (project bootstrap + utilities)
 
-Progress: [█░░░░░░░░░] 10% (v1.0 complete, v1.1 starting)
+Progress: [██░░░░░░░░] 13% (v1.0 complete, 06-01 complete)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 0 (v1.1 not yet started)
-- Average duration: TBD
-- Total execution time: 0 hours
+- Total plans completed: 1 (v1.1)
+- Average duration: 65 min
+- Total execution time: 1.1 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| - | - | - | - |
+| 06-registry-foundation | 1/3 | 65 min | 65 min |
 
 **Recent Trend:**
-- Last 5 plans: N/A (v1.1 starting)
-- Trend: N/A
+- Last 5 plans: 65 min (06-01)
+- Trend: N/A (only 1 data point)
 
 *Note: v1.0 (Phases 1-5) shipped 2026-02-20 but performance metrics not tracked in previous milestone*
 
@@ -45,17 +45,19 @@ Recent decisions affecting current work:
 - v1.0: Score all 78 firms 1-5 — Good, clear tiers emerged (10 perfect fit, 17 strong, 30 good)
 - v1.0: Focus on breadth over depth — Good, 78 firms found across 8 research vectors
 - v1.0: Prioritize GmbH structure — Pending validation (simplest acquisition mechanics hypothesis)
+- 06-01: CSV has 79 firms (not 78) — All slugs unique, no collision, all processors should handle 79
+- 06-01: tsx -e fails with top-level await in CJS mode — Use .ts script files for ESM smoke tests
+- 06-01: German umlaut normalization before slugify — Required for correct folder-safe slug output
 
 ### Pending Todos
 
-None yet.
+- Downstream plans referencing "78 firms" should be treated as 79
 
 ### Blockers/Concerns
 
 **Phase 6-7 (Registry/Financial):**
 - Data availability uncertainty: German SMB data inherently sparse (Bundesanzeiger 40-60% coverage estimate needs validation)
-- Access method unclear: Current 2026 Handelsregister/Bundesanzeiger scraping approaches need research
-- Rate limiting risk: Sequential processing safer but slower (~3 hours for 78 firms)
+- Rate limiting risk: Sequential processing at 61s/request = ~80 minutes for 79 firms
 
 **Phase 8 (LinkedIn):**
 - Anti-scraping measures: LinkedIn actively blocks scrapers, may need manual fallback for score=5 companies
@@ -66,8 +68,8 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-02-20 (roadmap creation)
-Stopped at: ROADMAP.md and STATE.md created, ready to begin Phase 6 planning
+Last session: 2026-02-20 (06-01 execution)
+Stopped at: Completed 06-01-PLAN.md — ready for 06-02 (OffeneRegister pre-match)
 Resume file: None
 
 ---

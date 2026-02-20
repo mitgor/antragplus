@@ -28,7 +28,7 @@
 
 **Milestone Goal:** Enrich all 78 firms with deep company data (registry, financials, people, succession signals) and produce outreach-ready deliverables.
 
-- [ ] **Phase 6: Registry Foundation** - Extract Handelsregister data for all 78 firms
+- 🚧 **Phase 6: Registry Foundation** - Extract Handelsregister data for all 78 firms (1/3 plans done)
 - [ ] **Phase 7: Financial Intelligence** - Extract Bundesanzeiger financial data and health indicators
 - [ ] **Phase 8: LinkedIn Enrichment** - Discover company pages and founder LinkedIn profiles
 - [ ] **Phase 9: Contact & Validation** - Validate contact data and cross-check headcounts
@@ -49,7 +49,7 @@
   4. Per-company JSON files created in data/enrichment/[company-slug]/ with detailed registry data
 **Plans**: 3 plans
 Plans:
-- [ ] 06-01-PLAN.md -- Project bootstrap, dependencies, shared utilities (CSV I/O, slugify, rate limiter, logger, types)
+- [x] 06-01-PLAN.md -- Project bootstrap, dependencies, shared utilities (CSV I/O, slugify, rate limiter, logger, types)
 - [ ] 06-02-PLAN.md -- Handelsregister portal processor and company name matching
 - [ ] 06-03-PLAN.md -- Phase 6 orchestrator, CSV enrichment, and result verification checkpoint
 
