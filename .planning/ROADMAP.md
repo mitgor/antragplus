@@ -47,7 +47,11 @@
   2. Each firm has current Geschaeftsfuehrung names identified from official registry
   3. CSV has new columns: hr_status, hr_number, hr_court, hr_founding_date, hr_managing_directors
   4. Per-company JSON files created in data/enrichment/[company-slug]/ with detailed registry data
-**Plans**: TBD
+**Plans**: 3 plans
+Plans:
+- [ ] 06-01-PLAN.md -- Project bootstrap, dependencies, shared utilities (CSV I/O, slugify, rate limiter, logger, types)
+- [ ] 06-02-PLAN.md -- Handelsregister portal processor and company name matching
+- [ ] 06-03-PLAN.md -- Phase 6 orchestrator, CSV enrichment, and result verification checkpoint
 
 ### Phase 7: Financial Intelligence
 **Goal**: Firms have financial health indicators extracted from Bundesanzeiger where available
