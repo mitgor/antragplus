@@ -41,7 +41,9 @@ import type {
 
 // ── Constants ─────────────────────────────────────────────────────────────────
 
-const PORTAL_URL = 'https://www.handelsregister.de/rp_web/normalesuche.xhtml';
+const PORTAL_BASE_URL = 'https://www.handelsregister.de';
+const PORTAL_WELCOME_URL = 'https://www.handelsregister.de/rp_web/welcome.xhtml';
+const PORTAL_SEARCH_URL = 'https://www.handelsregister.de/rp_web/normalesuche.xhtml';
 const SEARCH_TIMEOUT = 30_000; // 30 seconds
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
@@ -123,6 +125,99 @@ export class HandelsregisterProcessor {
     return this.getBrowser();
   }
 
+  /**
+   * Navigates a page to the Normal Search form.
+   * The portal uses JSF server-side sessions. Directly accessing normalesuche.xhtml
+   * returns a "Sitzungshinweis" (session expired) error when the session is invalid.
+   * Fix: navigate to welcome.xhtml first, then JS-click the "Normal search" nav link.
+   */
+  private async navigateToSearchForm(page: Page): Promise<boolean> {
+    try {
+      // First load the welcome/homepage to establish a session
+      logger.debug('Navigating to portal homepage to establish session...');
+      await page.goto(PORTAL_WELCOME_URL, { waitUntil: 'networkidle0' });
+
+      // Check if we landed on an error/session page
+      const welcomeText = await page.evaluate(() => document.body.innerText);
+      if (welcomeText.includes('Sitzungshinweis') || welcomeText.includes('session has expired')) {
+        // Try the base URL as fallback
+        logger.debug('Welcome page shows session error, trying base URL...');
+        await page.goto(PORTAL_BASE_URL, { waitUntil: 'networkidle0' });
+        await new Promise((resolve) => setTimeout(resolve, 1000));
+      }
+
+      // Accept cookies if the banner is present
+      try {
+        const accepted = await page.evaluate(() => {
+          const cookieBtn = document.querySelector<HTMLElement>('a.cookie-btn');
+          if (cookieBtn) { cookieBtn.click(); return true; }
+          return false;
+        });
+        if (accepted) {
+          await new Promise((resolve) => setTimeout(resolve, 500));
+        }
+      } catch {
+        // Cookie acceptance is optional
+      }
+
+      // Use JavaScript evaluation to click the "Normal search" nav link.
+      // Direct Puppeteer click fails because the link is in a hidden sidebar overlay.
+      // JS eval clicks work regardless of element visibility in the DOM.
+      const navClicked = await page.evaluate(() => {
+        // Try the sidebar nav link first (it has the PrimeFaces submit logic)
+        const navLink = document.querySelector<HTMLElement>('#naviForm\\:normaleSucheLink');
+        if (navLink) {
+          navLink.click();
+          return 'naviForm:normaleSucheLink';
+        }
+        // Fallback: any link with normaleSucheLink in onclick
+        const allLinks = Array.from(document.querySelectorAll<HTMLElement>('[onclick*="normaleSucheLink"]'));
+        for (const link of allLinks) {
+          link.click();
+          return 'onclick:normaleSucheLink';
+        }
+        return null;
+      });
+
+      if (navClicked) {
+        logger.debug(`Clicked Normal search nav via JS: ${navClicked}`);
+        // Wait for the search form textarea to appear
+        try {
+          await page.waitForFunction(
+            () => {
+              const textarea = document.querySelector('textarea[id*="schlagwoerter"], textarea[name*="schlagwoerter"]');
+              return textarea !== null;
+            },
+            { timeout: 15000 }
+          );
+          return true;
+        } catch {
+          logger.warn('Search form did not load after nav click');
+        }
+      }
+
+      // Final fallback: try direct URL navigation using session from URL
+      const currentUrl = page.url();
+      const sessionMatch = currentUrl.match(/jsessionid=([A-Z0-9.]+)/i);
+      if (sessionMatch) {
+        const sessionId = sessionMatch[1];
+        const searchUrl = `https://www.handelsregister.de/rp_web/normalesuche/welcome.xhtml;jsessionid=${sessionId}`;
+        logger.debug(`Direct session URL navigation: ${searchUrl}`);
+        await page.goto(searchUrl, { waitUntil: 'networkidle0' });
+        const checkText = await page.evaluate(() => document.body.innerText);
+        if (!checkText.includes('Sitzungshinweis') && !checkText.includes('session has expired')) {
+          return true;
+        }
+      }
+
+      logger.warn('Could not navigate to Normal search form via any method');
+      return false;
+    } catch (err) {
+      logger.warn(`navigateToSearchForm error: ${err instanceof Error ? err.message : String(err)}`);
+      return false;
+    }
+  }
+
   // ── Portal Search ────────────────────────────────────────────────────────
 
   /**
@@ -146,23 +241,36 @@ export class HandelsregisterProcessor {
           'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
         );
 
-        await page.goto(PORTAL_URL, { waitUntil: 'networkidle0' });
-
-        // Check for CAPTCHA
-        const pageText = await page.evaluate(() => document.body.innerText);
-        if (
-          pageText.toLowerCase().includes('captcha') ||
-          pageText.toLowerCase().includes('sicherheitsabfrage')
-        ) {
-          logger.warn(`CAPTCHA detected during search for "${companyName}". Marking as error.`);
+        // Navigate via homepage to establish JSF session, then click to search form
+        const navSuccess = await this.navigateToSearchForm(page);
+        if (!navSuccess) {
+          logger.warn(`Could not navigate to search form for "${companyName}"`);
           await page.close();
           return [];
         }
 
+        // Check for CAPTCHA on the search form page (guard against null body during transition)
+        try {
+          const pageText = await page.evaluate(() => document.body?.innerText ?? '');
+          if (
+            pageText.toLowerCase().includes('captcha') ||
+            pageText.toLowerCase().includes('sicherheitsabfrage')
+          ) {
+            logger.warn(`CAPTCHA detected during search for "${companyName}". Marking as error.`);
+            await page.close();
+            return [];
+          }
+        } catch {
+          // Body not ready yet - continue; CAPTCHA check is not critical
+        }
+
         // Fill the keywords field (Schlagwoerter)
-        // Try multiple selector variants as the portal may differ
+        // The field is a <textarea> on the current portal version.
+        // Try multiple selector variants for resilience.
         const keywordSelectors = [
           '#form\\:schlagwoerter',
+          'textarea[name="form:schlagwoerter"]',
+          'textarea[id*="schlagwoerter"]',
           'input[name="form:schlagwoerter"]',
           'input[id*="schlagwoerter"]',
         ];
@@ -171,7 +279,15 @@ export class HandelsregisterProcessor {
         for (const sel of keywordSelectors) {
           try {
             await page.waitForSelector(sel, { timeout: 5000 });
-            await page.click(sel, { clickCount: 3 }); // Select all
+            // Use JS to set value for textarea (more reliable than click+type)
+            await page.evaluate((selector, value) => {
+              const el = document.querySelector(selector) as HTMLTextAreaElement | HTMLInputElement | null;
+              if (el) {
+                el.value = '';
+                el.focus();
+              }
+            }, sel, companyName);
+            await page.click(sel, { clickCount: 3 });
             await page.type(sel, companyName);
             keywordFilled = true;
             break;
@@ -186,13 +302,17 @@ export class HandelsregisterProcessor {
           return [];
         }
 
-        // Fill city field if provided
+        // Fill city/location field if provided
+        // Current portal uses form:NiederlassungSitz (was form:postleitzahl_ort in old version)
         if (city) {
           const citySelectors = [
+            '#form\\:NiederlassungSitz',
+            'input[name="form:NiederlassungSitz"]',
             '#form\\:postleitzahl_ort',
             'input[name="form:postleitzahl_ort"]',
-            'input[id*="postleitzahl_ort"]',
+            'input[id*="Sitz"]',
             'input[id*="sitz"]',
+            'input[id*="postleitzahl"]',
           ];
           for (const sel of citySelectors) {
             try {
@@ -224,11 +344,13 @@ export class HandelsregisterProcessor {
           // Nationwide search is default; not critical if this fails
         }
 
-        // Click search button
+        // Click search button (portal now uses <button> not <input type="submit">)
         const searchButtonSelectors = [
           '#form\\:btnSuche',
-          'input[id*="btnSuche"]',
           'button[id*="btnSuche"]',
+          'button[name*="btnSuche"]',
+          'button[type="submit"].searchButton',
+          'input[id*="btnSuche"]',
           'input[type="submit"][value*="Suche"]',
           'button[type="submit"]',
         ];
@@ -251,13 +373,22 @@ export class HandelsregisterProcessor {
           return [];
         }
 
-        // Wait for results or no-results indicator
+        // Wait for results page (portal navigates to sucheErgebnisse/welcome.xhtml on submit)
+        // Accept both old-style selectors and new portal's ergebnissForm table
         try {
           await page.waitForFunction(
             () => {
+              // New portal 2025: PrimeFaces datatable in ergebnissForm
+              const newTable = document.querySelector('#ergebnissForm\\:selectedSuchErgebnisFormTable, .ui-datatable-data');
+              // New portal no-results: messages div with text
+              const messages = document.querySelector('#ergebnissForm\\:messages');
+              if (messages && messages.textContent && messages.textContent.trim().length > 0) return true;
+              // Old-style selectors kept for resilience
               const noResult = document.querySelector('.noResult, [class*="noResult"], [id*="noResult"]');
-              const results = document.querySelector('table[class*="RegPortErg"], .RegPortErg_list, table.result-table');
-              return noResult !== null || results !== null;
+              const oldTable = document.querySelector('table[class*="RegPortErg"], .RegPortErg_list, table.result-table');
+              // Also accept URL change to results page
+              const onResultsPage = window.location.href.includes('sucheErgebnisse');
+              return newTable !== null || noResult !== null || oldTable !== null || onResultsPage;
             },
             { timeout: SEARCH_TIMEOUT }
           );
@@ -269,14 +400,18 @@ export class HandelsregisterProcessor {
         }
 
         // Check for CAPTCHA again after search
-        const afterSearchText = await page.evaluate(() => document.body.innerText);
-        if (
-          afterSearchText.toLowerCase().includes('captcha') ||
-          afterSearchText.toLowerCase().includes('sicherheitsabfrage')
-        ) {
-          logger.warn(`CAPTCHA detected after search for "${companyName}". Manual lookup required.`);
-          await page.close();
-          return [];
+        try {
+          const afterSearchText = await page.evaluate(() => document.body?.innerText ?? '');
+          if (
+            afterSearchText.toLowerCase().includes('captcha') ||
+            afterSearchText.toLowerCase().includes('sicherheitsabfrage')
+          ) {
+            logger.warn(`CAPTCHA detected after search for "${companyName}". Manual lookup required.`);
+            await page.close();
+            return [];
+          }
+        } catch {
+          // Body not ready - continue
         }
 
         // Parse results from page HTML using Cheerio
@@ -304,7 +439,104 @@ export class HandelsregisterProcessor {
     const $ = cheerio.load(html);
     const results: SearchResult[] = [];
 
-    // Try multiple table selectors used by the portal
+    // ── New portal (2025): ergebnissForm PrimeFaces datatable ─────────────────
+    // Structure per result:
+    //   <tbody id="...selectedSuchErgebnisFormTable_data" class="ui-datatable-data">
+    //     <tr> (outer container row per result)
+    //       <td colspan="9">
+    //         <table id="...:0:j_idt213" class="ui-panelgrid">
+    //           <tr> Hamburg <b> District court Hamburg HRB 113360 </b> </tr>
+    //           <tr> <span class="marginLeft20">feder consulting GmbH</span>
+    //                <span class="sitzSuchErgebnisse">Hamburg</span>
+    //                <span class="verticalText">currently registered</span>
+    //           </tr>
+    //         </table>
+    //       </td>
+    //     </tr>
+    //   </tbody>
+
+    const newResultTable = $('#ergebnissForm\\:selectedSuchErgebnisFormTable tbody.ui-datatable-data');
+    if (newResultTable.length > 0) {
+      // Each outer row is one company result
+      newResultTable.children('tr').each((_, outerRow) => {
+        // Find the inner panelgrid table for this result
+        const innerTable = $(outerRow).find('table.ui-panelgrid').first();
+        if (!innerTable.length) return;
+
+        // Row 1: "State  District court Court  HRB/HRA XXXXXX"
+        const headerRow = innerTable.find('tr').first();
+        const headerText = headerRow.text().trim();
+
+        // Extract court and register number from header text
+        // e.g. "Hamburg  District court Hamburg HRB 113360"
+        const regMatch = headerText.match(/\b(HRB|HRA|PR)\s+(\d+[A-Z]?)\b/i);
+        if (!regMatch) return;
+
+        const registerType = regMatch[1].toUpperCase();
+        const registerNumber = `${registerType} ${regMatch[2]}`;
+
+        // Extract court name (text before the register number pattern)
+        const courtMatch = headerText.match(/(?:Amtsgericht|District court|Registergericht)\s+([^H]+?)(?:\s+(?:HRB|HRA|PR)\s+\d)/i);
+        const court = courtMatch
+          ? courtMatch[1].trim()
+          : headerText.replace(/\s+/g, ' ').trim().replace(/\s*(HRB|HRA|PR)\s+\d.*$/, '').trim();
+
+        // Row 2 (direct child of the outer panelgrid): company name + city + status
+        // Skip history rows (class="RegPortErg_HistorieZn") and history section header
+        // The current-name row has class "paddingBottom20Px" or contains .marginLeft20
+        const rows = innerTable.find('> tbody > tr');
+        let companyNameInResult = '';
+        let city = '';
+        let status = '';
+
+        rows.each((i, row) => {
+          if (i === 0) return; // Skip header row (register info)
+          // Skip history rows
+          const rowClass = $(row).attr('class') ?? '';
+          if (rowClass.includes('RegPortErg_HistorieZn')) return;
+          // Skip row 3+ that contain nested tables (history section)
+          if ($(row).find('table').length > 0 && i > 1) return;
+
+          // Current name row: has .paddingBottom20Px or .marginLeft20 span
+          const nameEl = $(row).find('td.paddingBottom20Px span, span.marginLeft20').first();
+          if (nameEl.length && nameEl.text().trim() && !companyNameInResult) {
+            const nameText = nameEl.text().trim();
+            // Filter out history entries (they start with "1.)" or "2.)")
+            if (!nameText.match(/^\d+\.\)/)) {
+              companyNameInResult = nameText;
+            }
+          }
+
+          const cityEl = $(row).find('.sitzSuchErgebnisse span, [class*="SitzStatus"] span, [class*="sitz"] span').first();
+          if (cityEl.length && !city) {
+            city = cityEl.text().trim();
+          }
+
+          const statusEl = $(row).find('span.verticalText').first();
+          if (statusEl.length && !status) {
+            status = statusEl.text().trim();
+          }
+        });
+
+        if (companyNameInResult || registerNumber) {
+          results.push({
+            name: companyNameInResult || companyName,
+            court: court,
+            registerNumber,
+            registerType,
+            status: status || 'unknown',
+            city: city || undefined,
+          });
+        }
+      });
+
+      if (results.length > 0) {
+        logger.debug(`Parsed ${results.length} results (new portal) for "${companyName}"`);
+        return results;
+      }
+    }
+
+    // ── Old portal fallback (pre-2025) ────────────────────────────────────────
     const tableSelectors = [
       'table.RegPortErg_list',
       '.RegPortErg_list table',
@@ -324,7 +556,7 @@ export class HandelsregisterProcessor {
       }
     }
 
-    // Fallback: look for any table with register-related content
+    // Generic fallback: any table row with HRB/HRA content
     if (!rows || rows.length === 0) {
       $('table tbody tr').each((_, row) => {
         const rowText = $(row).text();
@@ -343,13 +575,6 @@ export class HandelsregisterProcessor {
       const cells = $(row).find('td');
       if (cells.length < 2) return;
 
-      // Extract data from cells - portal structure:
-      // Cell 0: company name
-      // Cell 1: register type + number
-      // Cell 2: court (Gericht)
-      // Cell 3: status
-      // Cell 4: city/location (Sitz)
-
       const nameEl = $(row).find('.RegPortErg_FirmaKopf, [class*="FirmaKopf"], [class*="firma"]').first();
       const name = nameEl.length > 0 ? nameEl.text().trim() : $(cells[0]).text().trim();
 
@@ -365,7 +590,6 @@ export class HandelsregisterProcessor {
       const cityEl = $(row).find('.RegPortErg_Sitz, [class*="Sitz"]').first();
       const city = cityEl.length > 0 ? cityEl.text().trim() : '';
 
-      // Parse register type from register number (e.g. "HRB 123456" -> type "HRB", number "123456")
       const regMatch = regText.match(/\b(HRB|HRA|PR)\b\s*(\d+)/i);
       const registerType = regMatch ? regMatch[1].toUpperCase() : '';
       const registerNumber = regMatch ? `${registerType} ${regMatch[2]}` : regText;
@@ -406,24 +630,36 @@ export class HandelsregisterProcessor {
           'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
         );
 
-        // Navigate to portal and search for specific register number
-        await page.goto(PORTAL_URL, { waitUntil: 'networkidle0' });
-
-        // Check for CAPTCHA
-        const pageText = await page.evaluate(() => document.body.innerText);
-        if (
-          pageText.toLowerCase().includes('captcha') ||
-          pageText.toLowerCase().includes('sicherheitsabfrage')
-        ) {
-          logger.warn(`CAPTCHA detected when fetching details for ${registerNumber}`);
+        // Navigate to portal via homepage to establish JSF session, then search form
+        const navSuccess = await this.navigateToSearchForm(page);
+        if (!navSuccess) {
+          logger.warn(`Could not navigate to search form for detail fetch ${registerNumber}`);
           await page.close();
-          return this.buildNotFoundData(`CAPTCHA detected - manual lookup required`);
+          return this.buildNotFoundData(`Navigation to search form failed`);
         }
 
-        // Search by register number for precise match
+        // Check for CAPTCHA (guard against null body during page transition)
+        try {
+          const pageText = await page.evaluate(() => document.body?.innerText ?? '');
+          if (
+            pageText.toLowerCase().includes('captcha') ||
+            pageText.toLowerCase().includes('sicherheitsabfrage')
+          ) {
+            logger.warn(`CAPTCHA detected when fetching details for ${registerNumber}`);
+            await page.close();
+            return this.buildNotFoundData(`CAPTCHA detected - manual lookup required`);
+          }
+        } catch {
+          // Body not ready yet - continue
+        }
+
+        // Search by company name for precise match (register number used in result matching)
         const regNum = registerNumber.replace(/^(HRB|HRA|PR)\s*/i, '');
+        void regNum; // Used below in SI document click; kept for reference
         const keywordSelectors = [
           '#form\\:schlagwoerter',
+          'textarea[name="form:schlagwoerter"]',
+          'textarea[id*="schlagwoerter"]',
           'input[name="form:schlagwoerter"]',
           'input[id*="schlagwoerter"]',
         ];
@@ -431,6 +667,10 @@ export class HandelsregisterProcessor {
         for (const sel of keywordSelectors) {
           try {
             await page.waitForSelector(sel, { timeout: 5000 });
+            await page.evaluate((selector) => {
+              const el = document.querySelector(selector) as HTMLTextAreaElement | HTMLInputElement | null;
+              if (el) { el.value = ''; el.focus(); }
+            }, sel);
             await page.click(sel, { clickCount: 3 });
             await page.type(sel, companyName);
             break;
@@ -440,13 +680,15 @@ export class HandelsregisterProcessor {
         }
 
         // Search and wait for results
-        const searchButtonSelectors = [
+        const searchButtonSelectorsDetail = [
           '#form\\:btnSuche',
-          'input[id*="btnSuche"]',
+          'button[id*="btnSuche"]',
+          'button[name*="btnSuche"]',
+          'button[type="submit"].searchButton',
           'button[type="submit"]',
         ];
 
-        for (const sel of searchButtonSelectors) {
+        for (const sel of searchButtonSelectorsDetail) {
           try {
             await page.waitForSelector(sel, { timeout: 3000 });
             await page.click(sel);
@@ -458,9 +700,13 @@ export class HandelsregisterProcessor {
 
         await page.waitForFunction(
           () => {
+            // New portal
+            const newTable = document.querySelector('#ergebnissForm\\:selectedSuchErgebnisFormTable, .ui-datatable-data');
+            const onResultsPage = window.location.href.includes('sucheErgebnisse');
+            // Old portal
             const noResult = document.querySelector('.noResult, [class*="noResult"]');
-            const results = document.querySelector('table[class*="RegPortErg"], .RegPortErg_list');
-            return noResult !== null || results !== null;
+            const oldTable = document.querySelector('table[class*="RegPortErg"], .RegPortErg_list');
+            return newTable !== null || onResultsPage || noResult !== null || oldTable !== null;
           },
           { timeout: SEARCH_TIMEOUT }
         ).catch(() => null);
@@ -510,39 +756,50 @@ export class HandelsregisterProcessor {
    */
   private async tryClickSIDocument(page: Page, registerNumber: string): Promise<boolean> {
     try {
-      const siSelectors = [
-        'a[title*="SI"]',
-        'a[id*="SI"]',
-        'a[href*="SI"]',
-        'img[title*="SI"]',
-        '[title*="Strukturierter Registerinhalt"]',
-        'a[id*="siDocumentLink"]',
-      ];
-
-      for (const sel of siSelectors) {
-        const el = await page.$(sel);
-        if (el) {
-          await el.click();
-          return true;
-        }
-      }
-
-      // Look for SI in the row matching our register number
+      // New portal 2025: SI is a link with property="Global.Dokumentart.SI"
+      // Old portal: a[title*="SI"] or a[href*="SI"]
       const clicked = await page.evaluate((regNum: string) => {
-        const rows = document.querySelectorAll('tbody tr');
-        for (const row of rows) {
-          if (row.textContent?.includes(regNum)) {
-            const siLink = row.querySelector('a[href*="SI"], a[title*="SI"]');
-            if (siLink) {
-              (siLink as HTMLElement).click();
-              return true;
+        // New portal: find SI link in result row matching register number
+        const allLinks = Array.from(document.querySelectorAll<HTMLElement>('a'));
+        for (const link of allLinks) {
+          const onclick = link.getAttribute('onclick') ?? '';
+          // New portal SI link has property=Global.Dokumentart.SI in onclick
+          if (onclick.includes('Global.Dokumentart.SI')) {
+            // Prefer the SI link in a row that contains our register number
+            const row = link.closest('table, tr, td, div');
+            const rowText = row?.textContent ?? '';
+            if (regNum && rowText.includes(regNum)) {
+              link.click();
+              return 'new-portal-si-in-row';
             }
           }
         }
-        return false;
+        // Fallback: click ANY SI link found (single result page)
+        for (const link of allLinks) {
+          const onclick = link.getAttribute('onclick') ?? '';
+          if (onclick.includes('Global.Dokumentart.SI')) {
+            link.click();
+            return 'new-portal-si-any';
+          }
+        }
+
+        // Old portal selectors
+        const oldSelectors = ['a[title*="SI"]', 'a[id*="SI"]', 'a[href*="SI"]', '[title*="Strukturierter Registerinhalt"]', 'a[id*="siDocumentLink"]'];
+        for (const sel of oldSelectors) {
+          const el = document.querySelector<HTMLElement>(sel);
+          if (el) {
+            el.click();
+            return `old-portal: ${sel}`;
+          }
+        }
+        return null;
       }, registerNumber.replace(/^(HRB|HRA|PR)\s*/i, ''));
 
-      return clicked;
+      if (clicked) {
+        logger.debug(`SI link clicked via: ${clicked}`);
+        return true;
+      }
+      return false;
     } catch {
       return false;
     }
