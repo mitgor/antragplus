@@ -10,11 +10,11 @@ See: .planning/PROJECT.md (updated 2026-02-20)
 ## Current Position
 
 Phase: 6 of 12 (Registry Foundation)
-Plan: 1 of 3 complete (06-01 done, 06-02 next)
+Plan: 2 of 3 complete (06-01 done, 06-02 done, 06-03 next)
 Status: In progress
-Last activity: 2026-02-20 — Completed 06-01 (project bootstrap + utilities)
+Last activity: 2026-02-20 — Completed 06-02 (Handelsregister processor + name matcher)
 
-Progress: [██░░░░░░░░] 13% (v1.0 complete, 06-01 complete)
+Progress: [███░░░░░░░] 17% (v1.0 complete, 06-01 + 06-02 complete)
 
 ## Performance Metrics
 
@@ -27,11 +27,11 @@ Progress: [██░░░░░░░░] 13% (v1.0 complete, 06-01 complete)
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 06-registry-foundation | 1/3 | 65 min | 65 min |
+| 06-registry-foundation | 2/3 | 71 min | 35 min |
 
 **Recent Trend:**
-- Last 5 plans: 65 min (06-01)
-- Trend: N/A (only 1 data point)
+- Last 5 plans: 65 min (06-01), 6 min (06-02)
+- Trend: 06-02 was fast (structural code only, no live portal test)
 
 *Note: v1.0 (Phases 1-5) shipped 2026-02-20 but performance metrics not tracked in previous milestone*
 
@@ -48,6 +48,9 @@ Recent decisions affecting current work:
 - 06-01: CSV has 79 firms (not 78) — All slugs unique, no collision, all processors should handle 79
 - 06-01: tsx -e fails with top-level await in CJS mode — Use .ts script files for ESM smoke tests
 - 06-01: German umlaut normalization before slugify — Required for correct folder-safe slug output
+- [Phase 06-02]: Browser reuse: single Puppeteer instance across 79 companies, restart only on crash
+- [Phase 06-02]: normalizeCompanyName canonical: convert umlauts to ae/oe/ue so foerderbar and foerderbar match identically
+- [Phase 06-02]: slugify ESM fix: cast as unknown then callable type to avoid require() in ESM context
 
 ### Pending Todos
 
@@ -68,8 +71,8 @@ Recent decisions affecting current work:
 
 ## Session Continuity
 
-Last session: 2026-02-20 (06-01 execution)
-Stopped at: Completed 06-01-PLAN.md — ready for 06-02 (OffeneRegister pre-match)
+Last session: 2026-02-20 (06-02 execution)
+Stopped at: Completed 06-02-PLAN.md — ready for 06-03 (OffeneRegister pre-match or next plan)
 Resume file: None
 
 ---
