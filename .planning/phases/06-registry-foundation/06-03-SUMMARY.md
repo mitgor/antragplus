@@ -137,6 +137,17 @@ Not registered (GbR): 2
 - bata Consulting GmbH → HRB 25791 Duisburg (found without city match)
 - Agonius UG → HRB 52991 Mainz (correct)
 
+## Checkpoint Outcome
+
+**Task 2: Verify Handelsregister extraction results**
+- **Status:** Approved by user (2026-02-21)
+- **User response:** "approved"
+- **Notes:** User accepted 70% found rate as-is. Known gaps acknowledged:
+  - `hr_founding_date` and `hr_managing_directors` columns are empty for some firms
+  - ~12 firms may have been rate-limited during the run
+  - 22 not_found firms flagged for potential manual review in future phases
+- **Outcome:** Phase 6 complete, all 3 plans done, ready to proceed to Phase 7
+
 ## Self-Check: PASSED
 
 Files verified:

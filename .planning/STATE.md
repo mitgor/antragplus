@@ -55,6 +55,7 @@ Recent decisions affecting current work:
 - [Phase 06-03]: networkidle2 not networkidle0 — portal analytics keep 3+ connections preventing networkidle0 from resolving
 - [Phase 06-03]: Promise.all([waitForNavigation, evaluate]) for PrimeFaces nav links — proper JSF navigation pattern
 - [Phase 06-03]: 55/79 found rate (70%) — 22 not_found flagged for manual review in phase6-report.txt
+- [Phase 06-03]: User approved extraction results — 70% found rate accepted, known gaps: hr_founding_date and hr_managing_directors empty, ~12 firms may have been rate-limited; accepted as-is
 
 ### Pending Todos
 
@@ -75,10 +76,10 @@ Recent decisions affecting current work:
 
 ## Session Continuity
 
-Last session: 2026-02-21 (06-03 execution)
-Stopped at: Completed 06-03-PLAN.md — Phase 6 complete, checkpoint for human verification
+Last session: 2026-02-21 (06-03 checkpoint approval)
+Stopped at: Completed 06-03-PLAN.md — Phase 6 fully complete (checkpoint approved by user)
 Resume file: None
 
 ---
 *State initialized: 2026-02-20*
-*Last updated: 2026-02-20*
+*Last updated: 2026-02-21*
