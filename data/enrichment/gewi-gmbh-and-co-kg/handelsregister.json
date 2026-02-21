@@ -1,0 +1,31 @@
+{
+  "company_name": "GEWI GmbH & Co. KG",
+  "slug": "gewi-gmbh-and-co-kg",
+  "enriched_at": "2026-02-20T20:52:08.692Z",
+  "enrichment_phase": 6,
+  "sources": {
+    "handelsregister": {
+      "status": "found",
+      "queried_at": "2026-02-20T20:52:08.692Z",
+      "data": {
+        "hr_status": "found",
+        "hr_number": "HRA 25251",
+        "hr_court": "Düsseldorf",
+        "hr_founding_date": null,
+        "hr_managing_directors": [],
+        "hr_legal_form": "GmbH & Co. KG",
+        "hr_address": null,
+        "hr_share_capital_eur": null,
+        "hr_last_entry_date": null,
+        "hr_register_type": "HRA"
+      },
+      "raw_response_path": null
+    }
+  },
+  "data_gaps": [
+    "hr_founding_date",
+    "hr_managing_directors",
+    "hr_share_capital_eur"
+  ],
+  "notes": "GmbH entity found: HRA 25251 at Düsseldorf"
+}

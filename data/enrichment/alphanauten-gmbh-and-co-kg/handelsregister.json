@@ -1,0 +1,31 @@
+{
+  "company_name": "Alphanauten GmbH & Co. KG",
+  "slug": "alphanauten-gmbh-and-co-kg",
+  "enriched_at": "2026-02-20T22:47:48.723Z",
+  "enrichment_phase": 6,
+  "sources": {
+    "handelsregister": {
+      "status": "found",
+      "queried_at": "2026-02-20T22:47:48.723Z",
+      "data": {
+        "hr_status": "found",
+        "hr_number": "HRA 4052",
+        "hr_court": "North Rhine-Westphalia District court Hamm",
+        "hr_founding_date": null,
+        "hr_managing_directors": [],
+        "hr_legal_form": "GmbH & Co. KG",
+        "hr_address": null,
+        "hr_share_capital_eur": null,
+        "hr_last_entry_date": null,
+        "hr_register_type": "HRA"
+      },
+      "raw_response_path": null
+    }
+  },
+  "data_gaps": [
+    "hr_founding_date",
+    "hr_managing_directors",
+    "hr_share_capital_eur"
+  ],
+  "notes": "GmbH entity found: HRA 4052 at North Rhine-Westphalia District court Hamm"
+}

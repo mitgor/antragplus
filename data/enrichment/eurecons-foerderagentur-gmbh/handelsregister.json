@@ -1,0 +1,31 @@
+{
+  "company_name": "EureCons Foerderagentur GmbH",
+  "slug": "eurecons-foerderagentur-gmbh",
+  "enriched_at": "2026-02-20T20:44:59.494Z",
+  "enrichment_phase": 6,
+  "sources": {
+    "handelsregister": {
+      "status": "found",
+      "queried_at": "2026-02-20T20:44:59.494Z",
+      "data": {
+        "hr_status": "found",
+        "hr_number": "HRB 26306",
+        "hr_court": "Augsburg",
+        "hr_founding_date": null,
+        "hr_managing_directors": [],
+        "hr_legal_form": "GmbH",
+        "hr_address": null,
+        "hr_share_capital_eur": null,
+        "hr_last_entry_date": null,
+        "hr_register_type": "HRB"
+      },
+      "raw_response_path": null
+    }
+  },
+  "data_gaps": [
+    "hr_founding_date",
+    "hr_managing_directors",
+    "hr_share_capital_eur"
+  ],
+  "notes": null
+}

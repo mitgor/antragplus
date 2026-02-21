@@ -1,0 +1,27 @@
+{
+  "company_name": "Phoenix Consult Magdeburg",
+  "slug": "phoenix-consult-magdeburg",
+  "enriched_at": "2026-02-21T01:50:26.854Z",
+  "enrichment_phase": 6,
+  "sources": {
+    "handelsregister": {
+      "status": "not_registered",
+      "queried_at": "2026-02-21T01:50:26.854Z",
+      "data": {
+        "hr_status": "not_registered",
+        "hr_number": null,
+        "hr_court": null,
+        "hr_founding_date": null,
+        "hr_managing_directors": [],
+        "hr_legal_form": "GbR",
+        "hr_address": null,
+        "hr_share_capital_eur": null,
+        "hr_last_entry_date": null,
+        "hr_register_type": null
+      },
+      "raw_response_path": null
+    }
+  },
+  "data_gaps": [],
+  "notes": null
+}

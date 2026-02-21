@@ -1,0 +1,32 @@
+{
+  "company_name": "Foerder-Kompass",
+  "slug": "foerder-kompass",
+  "enriched_at": "2026-02-20T21:29:44.550Z",
+  "enrichment_phase": 6,
+  "sources": {
+    "handelsregister": {
+      "status": "not_found",
+      "queried_at": "2026-02-20T21:29:44.550Z",
+      "data": {
+        "hr_status": "not_found",
+        "hr_number": null,
+        "hr_court": null,
+        "hr_founding_date": null,
+        "hr_managing_directors": [],
+        "hr_legal_form": null,
+        "hr_address": null,
+        "hr_share_capital_eur": null,
+        "hr_last_entry_date": null,
+        "hr_register_type": null
+      },
+      "raw_response_path": null
+    }
+  },
+  "data_gaps": [
+    "hr_number",
+    "hr_court",
+    "hr_founding_date",
+    "hr_managing_directors"
+  ],
+  "notes": null
+}

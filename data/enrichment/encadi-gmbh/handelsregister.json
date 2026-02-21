@@ -1,0 +1,31 @@
+{
+  "company_name": "encadi GmbH",
+  "slug": "encadi-gmbh",
+  "enriched_at": "2026-02-20T20:30:47.710Z",
+  "enrichment_phase": 6,
+  "sources": {
+    "handelsregister": {
+      "status": "found",
+      "queried_at": "2026-02-20T20:30:47.710Z",
+      "data": {
+        "hr_status": "found",
+        "hr_number": "HRB 12243",
+        "hr_court": "Münster",
+        "hr_founding_date": null,
+        "hr_managing_directors": [],
+        "hr_legal_form": "GmbH",
+        "hr_address": null,
+        "hr_share_capital_eur": null,
+        "hr_last_entry_date": null,
+        "hr_register_type": "HRB"
+      },
+      "raw_response_path": null
+    }
+  },
+  "data_gaps": [
+    "hr_founding_date",
+    "hr_managing_directors",
+    "hr_share_capital_eur"
+  ],
+  "notes": null
+}

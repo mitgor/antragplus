@@ -1,0 +1,31 @@
+{
+  "company_name": "Zentrum fuer Mittelstandsberatung GmbH",
+  "slug": "zentrum-fuer-mittelstandsberatung-gmbh",
+  "enriched_at": "2026-02-20T21:42:57.780Z",
+  "enrichment_phase": 6,
+  "sources": {
+    "handelsregister": {
+      "status": "found",
+      "queried_at": "2026-02-20T21:42:57.780Z",
+      "data": {
+        "hr_status": "found",
+        "hr_number": "HRB 258935",
+        "hr_court": "Bavaria District court München",
+        "hr_founding_date": null,
+        "hr_managing_directors": [],
+        "hr_legal_form": "GmbH",
+        "hr_address": null,
+        "hr_share_capital_eur": null,
+        "hr_last_entry_date": null,
+        "hr_register_type": "HRB"
+      },
+      "raw_response_path": null
+    }
+  },
+  "data_gaps": [
+    "hr_founding_date",
+    "hr_managing_directors",
+    "hr_share_capital_eur"
+  ],
+  "notes": null
+}

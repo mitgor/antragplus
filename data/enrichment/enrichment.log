@@ -1,0 +1,1742 @@
+[2026-02-20T20:49:06] INFO: Smoke test passed
+[2026-02-20T20:49:06] INFO: Processed 79 companies
+[2026-02-20T20:49:33] INFO: Smoke test passed
+[2026-02-20T20:49:33] INFO: Processed 79 companies
+[2026-02-20T20:49:33] INFO: Smoke test passed
+[2026-02-20T20:49:33] INFO: Processed 79 companies
+[2026-02-20T20:58:36] INFO: Skipping feder-consulting-gmbh (already enriched)
+[2026-02-20T20:58:39] INFO: Smoke test passed
+[2026-02-20T20:58:39] INFO: Processed 79 companies
+[2026-02-20T20:58:57] INFO: Skipping feder-consulting-gmbh (already enriched)
+[2026-02-20T21:03:53] INFO: === Phase 6: Registry Foundation - Starting ===
+[2026-02-20T21:03:53] INFO: Reading companies from data/acquisition_targets.csv
+[2026-02-20T21:03:53] INFO: Loaded 79 companies
+[2026-02-20T21:03:53] INFO: _index.json written with 79 entries
+[2026-02-20T21:03:53] INFO: Processing feder consulting GmbH (1/79) - score 5
+[2026-02-20T21:03:53] INFO: Processing: feder consulting GmbH (feder-consulting-gmbh)
+[2026-02-20T21:03:53] INFO: Searching portal: "feder consulting GmbH" (Hamburg)
+[2026-02-20T21:03:53] INFO: Launching Puppeteer browser
+[2026-02-20T21:04:13] WARN: Could not find keyword input field for "feder consulting GmbH"
+[2026-02-20T21:04:13] INFO: feder-consulting-gmbh: No results with city, retrying without city
+[2026-02-20T21:04:54] INFO: Searching portal: "feder consulting GmbH"
+[2026-02-20T21:05:11] WARN: Could not find keyword input field for "feder consulting GmbH"
+[2026-02-20T21:05:11] INFO: feder-consulting-gmbh: No match, retrying with partial name: "feder consulting"
+[2026-02-20T21:05:55] INFO: Searching portal: "feder consulting" (Hamburg)
+[2026-02-20T21:06:12] WARN: Could not find keyword input field for "feder consulting"
+[2026-02-20T21:06:12] WARN: feder-consulting-gmbh: Company not found in Handelsregister
+[2026-02-20T21:06:12] INFO: feder-consulting-gmbh: Saved profile to data/enrichment/feder-consulting-gmbh/handelsregister.json
+[2026-02-20T21:06:12] INFO:   -> Not found in register
+[2026-02-20T21:06:12] INFO: Processing foerderbar GmbH Die Foerdermittelmanufaktur (2/79) - score 5
+[2026-02-20T21:06:12] INFO: Processing: foerderbar GmbH Die Foerdermittelmanufaktur (foerderbar-gmbh-die-foerdermittelmanufaktur)
+[2026-02-20T21:06:56] INFO: Searching portal: "foerderbar GmbH Die Foerdermittelmanufaktur" (Berlin)
+[2026-02-20T21:07:13] WARN: Could not find keyword input field for "foerderbar GmbH Die Foerdermittelmanufaktur"
+[2026-02-20T21:07:13] INFO: foerderbar-gmbh-die-foerdermittelmanufaktur: No results with city, retrying without city
+[2026-02-20T21:07:57] INFO: Searching portal: "foerderbar GmbH Die Foerdermittelmanufaktur"
+[2026-02-20T21:08:14] WARN: Could not find keyword input field for "foerderbar GmbH Die Foerdermittelmanufaktur"
+[2026-02-20T21:08:14] INFO: foerderbar-gmbh-die-foerdermittelmanufaktur: No match, retrying with partial name: "foerderbar GmbH Die"
+[2026-02-20T21:08:58] INFO: Searching portal: "foerderbar GmbH Die" (Berlin)
+[2026-02-20T21:09:15] WARN: Could not find keyword input field for "foerderbar GmbH Die"
+[2026-02-20T21:09:15] WARN: foerderbar-gmbh-die-foerdermittelmanufaktur: Company not found in Handelsregister
+[2026-02-20T21:09:15] INFO: foerderbar-gmbh-die-foerdermittelmanufaktur: Saved profile to data/enrichment/foerderbar-gmbh-die-foerdermittelmanufaktur/handelsregister.json
+[2026-02-20T21:09:15] INFO:   -> Not found in register
+[2026-02-20T21:09:15] INFO: Processing InnoCoding GmbH (3/79) - score NaN
+[2026-02-20T21:09:15] INFO: Processing: InnoCoding GmbH (innocoding-gmbh)
+[2026-02-20T21:09:59] INFO: Searching portal: "InnoCoding GmbH" (Muenster)
+[2026-02-20T21:10:15] WARN: Could not find keyword input field for "InnoCoding GmbH"
+[2026-02-20T21:10:15] INFO: innocoding-gmbh: No results with city, retrying without city
+[2026-02-20T21:11:00] INFO: Searching portal: "InnoCoding GmbH"
+[2026-02-20T21:11:04] INFO: Searching portal: "feder consulting GmbH" (Hamburg)
+[2026-02-20T21:11:04] INFO: Launching Puppeteer browser
+[2026-02-20T21:11:04] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:11:07] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:11:17] WARN: Could not find keyword input field for "InnoCoding GmbH"
+[2026-02-20T21:11:17] WARN: innocoding-gmbh: Company not found in Handelsregister
+[2026-02-20T21:11:17] INFO: innocoding-gmbh: Saved profile to data/enrichment/innocoding-gmbh/handelsregister.json
+[2026-02-20T21:11:17] INFO:   -> Not found in register
+[2026-02-20T21:11:17] INFO: Processing Deutsche Foerdermittelberatung Steidele GmbH (4/79) - score 5
+[2026-02-20T21:11:17] INFO: Processing: Deutsche Foerdermittelberatung Steidele GmbH (deutsche-foerdermittelberatung-steidele-gmbh)
+[2026-02-20T21:11:38] WARN: Timeout waiting for search results for "feder consulting GmbH"
+[2026-02-20T21:12:01] INFO: Searching portal: "Deutsche Foerdermittelberatung Steidele GmbH" (Mietingen)
+[2026-02-20T21:12:05] INFO: Searching portal: "feder consulting GmbH"
+[2026-02-20T21:12:05] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:12:06] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:12:17] WARN: Could not find keyword input field for "Deutsche Foerdermittelberatung Steidele GmbH"
+[2026-02-20T21:12:17] INFO: deutsche-foerdermittelberatung-steidele-gmbh: No results with city, retrying without city
+[2026-02-20T21:12:37] WARN: Timeout waiting for search results for "feder consulting GmbH"
+[2026-02-20T21:13:02] INFO: Searching portal: "Deutsche Foerdermittelberatung Steidele GmbH"
+[2026-02-20T21:13:19] WARN: Could not find keyword input field for "Deutsche Foerdermittelberatung Steidele GmbH"
+[2026-02-20T21:13:19] INFO: deutsche-foerdermittelberatung-steidele-gmbh: No match, retrying with partial name: "Deutsche Foerdermittelberatung Steidele"
+[2026-02-20T21:14:03] INFO: Searching portal: "Deutsche Foerdermittelberatung Steidele" (Mietingen)
+[2026-02-20T21:14:19] WARN: Could not find keyword input field for "Deutsche Foerdermittelberatung Steidele"
+[2026-02-20T21:14:19] WARN: deutsche-foerdermittelberatung-steidele-gmbh: Company not found in Handelsregister
+[2026-02-20T21:14:19] INFO: deutsche-foerdermittelberatung-steidele-gmbh: Saved profile to data/enrichment/deutsche-foerdermittelberatung-steidele-gmbh/handelsregister.json
+[2026-02-20T21:14:19] INFO:   -> Not found in register
+[2026-02-20T21:14:19] INFO: Processing encadi GmbH (5/79) - score 5
+[2026-02-20T21:14:19] INFO: Processing: encadi GmbH (encadi-gmbh)
+[2026-02-20T21:15:03] INFO: Searching portal: "feder consulting GmbH" (Hamburg)
+[2026-02-20T21:15:03] INFO: Launching Puppeteer browser
+[2026-02-20T21:15:03] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:15:04] INFO: Searching portal: "encadi GmbH" (Muenster)
+[2026-02-20T21:15:07] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:15:09] ERROR: Search portal error for "feder consulting GmbH": Cannot read properties of null (reading 'innerText')
+[2026-02-20T21:15:21] WARN: Could not find keyword input field for "encadi GmbH"
+[2026-02-20T21:15:21] INFO: encadi-gmbh: No results with city, retrying without city
+[2026-02-20T21:16:04] INFO: Searching portal: "feder consulting GmbH"
+[2026-02-20T21:16:04] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:16:05] INFO: Searching portal: "encadi GmbH"
+[2026-02-20T21:16:07] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:16:10] DEBUG: Parsed 1 results (new portal) for "feder consulting GmbH"
+[2026-02-20T21:16:22] WARN: Could not find keyword input field for "encadi GmbH"
+[2026-02-20T21:16:22] WARN: encadi-gmbh: Company not found in Handelsregister
+[2026-02-20T21:16:22] INFO: encadi-gmbh: Saved profile to data/enrichment/encadi-gmbh/handelsregister.json
+[2026-02-20T21:16:22] INFO:   -> Not found in register
+[2026-02-20T21:16:22] INFO: Processing emcra GmbH (6/79) - score 5
+[2026-02-20T21:16:22] INFO: Processing: emcra GmbH (emcra-gmbh)
+[2026-02-20T21:16:50] INFO: Searching portal: "feder consulting GmbH" (Hamburg)
+[2026-02-20T21:16:50] INFO: Launching Puppeteer browser
+[2026-02-20T21:16:50] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:16:54] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:16:58] DEBUG: No result rows found in HTML for "feder consulting GmbH"
+[2026-02-20T21:17:06] INFO: Searching portal: "emcra GmbH" (Berlin)
+[2026-02-20T21:17:23] WARN: Could not find keyword input field for "emcra GmbH"
+[2026-02-20T21:17:23] INFO: emcra-gmbh: No results with city, retrying without city
+[2026-02-20T21:17:51] INFO: Searching portal: "feder consulting GmbH"
+[2026-02-20T21:17:51] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:17:53] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:17:56] DEBUG: Parsed 1 results (new portal) for "feder consulting GmbH"
+[2026-02-20T21:18:07] INFO: Searching portal: "emcra GmbH"
+[2026-02-20T21:18:24] WARN: Could not find keyword input field for "emcra GmbH"
+[2026-02-20T21:18:24] WARN: emcra-gmbh: Company not found in Handelsregister
+[2026-02-20T21:18:24] INFO: emcra-gmbh: Saved profile to data/enrichment/emcra-gmbh/handelsregister.json
+[2026-02-20T21:18:24] INFO:   -> Not found in register
+[2026-02-20T21:18:24] INFO: Processing IWS Innovations- und Wissensstrategien GmbH (7/79) - score 5
+[2026-02-20T21:18:24] INFO: Processing: IWS Innovations- und Wissensstrategien GmbH (iws-innovations-und-wissensstrategien-gmbh)
+[2026-02-20T21:18:35] INFO: Searching portal: "feder consulting GmbH" (Hamburg)
+[2026-02-20T21:18:35] INFO: Launching Puppeteer browser
+[2026-02-20T21:18:36] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:18:40] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:18:42] DEBUG: No result rows found in HTML for "feder consulting GmbH"
+[2026-02-20T21:19:08] INFO: Searching portal: "IWS Innovations- und Wissensstrategien GmbH" (Hamburg)
+[2026-02-20T21:19:25] WARN: Could not find keyword input field for "IWS Innovations- und Wissensstrategien GmbH"
+[2026-02-20T21:19:25] INFO: iws-innovations-und-wissensstrategien-gmbh: No results with city, retrying without city
+[2026-02-20T21:19:36] INFO: Searching portal: "feder consulting GmbH"
+[2026-02-20T21:19:36] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:19:38] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:19:41] DEBUG: Parsed 1 results (new portal) for "feder consulting GmbH"
+[2026-02-20T21:20:09] INFO: Searching portal: "IWS Innovations- und Wissensstrategien GmbH"
+[2026-02-20T21:20:14] WARN: Could not find keyword input field for "IWS Innovations- und Wissensstrategien GmbH"
+[2026-02-20T21:20:14] ERROR: Search portal error for "IWS Innovations- und Wissensstrategien GmbH": Connection closed.
+[2026-02-20T21:20:14] INFO: iws-innovations-und-wissensstrategien-gmbh: No match, retrying with partial name: "IWS Innovations- und"
+[2026-02-20T21:20:31] INFO: === Phase 6: Registry Foundation - Starting ===
+[2026-02-20T21:20:31] INFO: Reading companies from data/acquisition_targets.csv
+[2026-02-20T21:20:31] INFO: Loaded 79 companies
+[2026-02-20T21:20:31] INFO: _index.json written with 79 entries
+[2026-02-20T21:20:31] INFO: Processing feder consulting GmbH (1/79) - score 5
+[2026-02-20T21:20:31] INFO: Processing: feder consulting GmbH (feder-consulting-gmbh)
+[2026-02-20T21:20:31] INFO: Searching portal: "feder consulting GmbH" (Hamburg)
+[2026-02-20T21:20:31] INFO: Launching Puppeteer browser
+[2026-02-20T21:20:31] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:20:35] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:20:38] DEBUG: No result rows found in HTML for "feder consulting GmbH"
+[2026-02-20T21:20:38] INFO: feder-consulting-gmbh: No results with city, retrying without city
+[2026-02-20T21:21:32] INFO: Searching portal: "feder consulting GmbH"
+[2026-02-20T21:21:32] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:21:33] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:21:36] DEBUG: Parsed 1 results (new portal) for "feder consulting GmbH"
+[2026-02-20T21:22:33] INFO: Fetching details for HRB 113360 at Hamburg District court Hamburg
+[2026-02-20T21:22:33] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:22:34] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:22:38] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T21:22:40] INFO: feder-consulting-gmbh: Saved profile to data/enrichment/feder-consulting-gmbh/handelsregister.json
+[2026-02-20T21:22:40] INFO:   -> Found: HRB 113360 at Hamburg District court Hamburg
+[2026-02-20T21:22:40] INFO: Processing foerderbar GmbH Die Foerdermittelmanufaktur (2/79) - score 5
+[2026-02-20T21:22:40] INFO: Processing: foerderbar GmbH Die Foerdermittelmanufaktur (foerderbar-gmbh-die-foerdermittelmanufaktur)
+[2026-02-20T21:23:34] INFO: Searching portal: "foerderbar GmbH Die Foerdermittelmanufaktur" (Berlin)
+[2026-02-20T21:23:34] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:23:35] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:23:38] DEBUG: Parsed 1 results (new portal) for "foerderbar GmbH Die Foerdermittelmanufaktur"
+[2026-02-20T21:24:35] INFO: Fetching details for HRB 141253 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T21:24:35] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:24:36] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:24:39] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T21:24:41] INFO: foerderbar-gmbh-die-foerdermittelmanufaktur: Saved profile to data/enrichment/foerderbar-gmbh-die-foerdermittelmanufaktur/handelsregister.json
+[2026-02-20T21:24:41] INFO:   -> Found: HRB 141253 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T21:24:41] INFO: Processing InnoCoding GmbH (3/79) - score NaN
+[2026-02-20T21:24:41] INFO: Processing: InnoCoding GmbH (innocoding-gmbh)
+[2026-02-20T21:25:36] INFO: Searching portal: "InnoCoding GmbH" (Muenster)
+[2026-02-20T21:25:36] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:25:37] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:25:40] DEBUG: No result rows found in HTML for "InnoCoding GmbH"
+[2026-02-20T21:25:40] INFO: innocoding-gmbh: No results with city, retrying without city
+[2026-02-20T21:26:37] INFO: Searching portal: "InnoCoding GmbH"
+[2026-02-20T21:26:37] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:26:38] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:26:41] DEBUG: Parsed 1 results (new portal) for "InnoCoding GmbH"
+[2026-02-20T21:27:38] INFO: Fetching details for HRB 18243 at Münster
+[2026-02-20T21:27:38] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:27:39] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:27:42] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T21:27:44] INFO: innocoding-gmbh: Saved profile to data/enrichment/innocoding-gmbh/handelsregister.json
+[2026-02-20T21:27:44] INFO:   -> Found: HRB 18243 at Münster
+[2026-02-20T21:27:44] INFO: Processing Deutsche Foerdermittelberatung Steidele GmbH (4/79) - score 5
+[2026-02-20T21:27:44] INFO: Processing: Deutsche Foerdermittelberatung Steidele GmbH (deutsche-foerdermittelberatung-steidele-gmbh)
+[2026-02-20T21:28:39] INFO: Searching portal: "Deutsche Foerdermittelberatung Steidele GmbH" (Mietingen)
+[2026-02-20T21:28:39] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:28:40] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:28:43] DEBUG: No result rows found in HTML for "Deutsche Foerdermittelberatung Steidele GmbH"
+[2026-02-20T21:28:43] INFO: deutsche-foerdermittelberatung-steidele-gmbh: No results with city, retrying without city
+[2026-02-20T21:29:40] INFO: Searching portal: "Deutsche Foerdermittelberatung Steidele GmbH"
+[2026-02-20T21:29:40] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:29:41] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:29:43] DEBUG: Parsed 1 results (new portal) for "Deutsche Foerdermittelberatung Steidele GmbH"
+[2026-02-20T21:30:41] INFO: Fetching details for HRB 173230 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T21:30:41] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:30:42] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:30:45] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T21:30:47] INFO: deutsche-foerdermittelberatung-steidele-gmbh: Saved profile to data/enrichment/deutsche-foerdermittelberatung-steidele-gmbh/handelsregister.json
+[2026-02-20T21:30:47] INFO:   -> Found: HRB 173230 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T21:30:47] INFO: Processing encadi GmbH (5/79) - score 5
+[2026-02-20T21:30:47] INFO: Processing: encadi GmbH (encadi-gmbh)
+[2026-02-20T21:31:42] INFO: Searching portal: "encadi GmbH" (Muenster)
+[2026-02-20T21:31:42] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:31:43] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:31:45] DEBUG: No result rows found in HTML for "encadi GmbH"
+[2026-02-20T21:31:45] INFO: encadi-gmbh: No results with city, retrying without city
+[2026-02-20T21:32:43] INFO: Searching portal: "encadi GmbH"
+[2026-02-20T21:32:43] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:32:44] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:32:47] DEBUG: Parsed 1 results (new portal) for "encadi GmbH"
+[2026-02-20T21:33:44] INFO: Fetching details for HRB 12243 at Münster
+[2026-02-20T21:33:44] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:33:45] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:33:48] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T21:33:55] INFO: encadi-gmbh: Saved profile to data/enrichment/encadi-gmbh/handelsregister.json
+[2026-02-20T21:33:55] INFO:   -> Found: HRB 12243 at Münster
+[2026-02-20T21:33:55] INFO: Processing emcra GmbH (6/79) - score 5
+[2026-02-20T21:33:55] INFO: Processing: emcra GmbH (emcra-gmbh)
+[2026-02-20T21:34:45] INFO: Searching portal: "emcra GmbH" (Berlin)
+[2026-02-20T21:34:45] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:34:46] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:34:49] DEBUG: Parsed 1 results (new portal) for "emcra GmbH"
+[2026-02-20T21:35:46] INFO: Fetching details for HRB 124673 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T21:35:46] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:35:47] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:35:50] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T21:35:52] INFO: emcra-gmbh: Saved profile to data/enrichment/emcra-gmbh/handelsregister.json
+[2026-02-20T21:35:52] INFO:   -> Found: HRB 124673 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T21:35:52] INFO: Processing IWS Innovations- und Wissensstrategien GmbH (7/79) - score 5
+[2026-02-20T21:35:52] INFO: Processing: IWS Innovations- und Wissensstrategien GmbH (iws-innovations-und-wissensstrategien-gmbh)
+[2026-02-20T21:36:47] INFO: Searching portal: "IWS Innovations- und Wissensstrategien GmbH" (Hamburg)
+[2026-02-20T21:36:47] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:36:48] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:36:51] DEBUG: Parsed 1 results (new portal) for "IWS Innovations- und Wissensstrategien GmbH"
+[2026-02-20T21:37:48] INFO: Fetching details for HRB 128450 at Hamburg District court Hamburg
+[2026-02-20T21:37:48] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:37:49] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:37:51] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T21:37:53] INFO: iws-innovations-und-wissensstrategien-gmbh: Saved profile to data/enrichment/iws-innovations-und-wissensstrategien-gmbh/handelsregister.json
+[2026-02-20T21:37:53] INFO:   -> Found: HRB 128450 at Hamburg District court Hamburg
+[2026-02-20T21:37:53] INFO: Processing Subventa GmbH (8/79) - score 5
+[2026-02-20T21:37:53] INFO: Processing: Subventa GmbH (subventa-gmbh)
+[2026-02-20T21:38:49] INFO: Searching portal: "Subventa GmbH" (Augsburg)
+[2026-02-20T21:38:49] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:38:50] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:38:53] DEBUG: Parsed 2 results (new portal) for "Subventa GmbH"
+[2026-02-20T21:39:50] INFO: Fetching details for HRB 34436 at Augsburg
+[2026-02-20T21:39:50] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:39:51] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:39:54] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T21:39:56] INFO: subventa-gmbh: Saved profile to data/enrichment/subventa-gmbh/handelsregister.json
+[2026-02-20T21:39:56] INFO:   -> Found: HRB 34436 at Augsburg
+[2026-02-20T21:39:56] INFO: Processing BUSE GmbH (9/79) - score 5
+[2026-02-20T21:39:56] INFO: Processing: BUSE GmbH (buse-gmbh)
+[2026-02-20T21:40:51] INFO: Searching portal: "BUSE GmbH" (Walldorf)
+[2026-02-20T21:40:51] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:40:52] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:40:54] DEBUG: Parsed 2 results (new portal) for "BUSE GmbH"
+[2026-02-20T21:41:52] INFO: Fetching details for HRB 752431 at Baden-Württemberg District court Mannheim
+[2026-02-20T21:41:52] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:41:53] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:41:56] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T21:41:58] INFO: buse-gmbh: Saved profile to data/enrichment/buse-gmbh/handelsregister.json
+[2026-02-20T21:41:58] INFO:   -> Found: HRB 752431 at Baden-Württemberg District court Mannheim
+[2026-02-20T21:41:58] INFO: Processing avalia GmbH & Co. KG (10/79) - score 5
+[2026-02-20T21:41:58] INFO: Processing: avalia GmbH & Co. KG (avalia-gmbh-and-co-kg)
+[2026-02-20T21:42:53] INFO: Searching portal: "avalia GmbH & Co. KG" (Dresden)
+[2026-02-20T21:42:53] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:42:54] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:42:57] DEBUG: Parsed 4 results (new portal) for "avalia GmbH & Co. KG"
+[2026-02-20T21:42:57] INFO: avalia-gmbh-and-co-kg: GmbH & Co. KG - also searching for GmbH entity: "avalia GmbH"
+[2026-02-20T21:43:54] INFO: Searching portal: "avalia GmbH" (Dresden)
+[2026-02-20T21:43:54] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:43:55] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:43:58] DEBUG: Parsed 4 results (new portal) for "avalia GmbH"
+[2026-02-20T21:44:55] INFO: Fetching details for HRA 9148 at Dresden
+[2026-02-20T21:44:55] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:44:56] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:44:59] INFO: SI document not available for HRA 9148, parsing result page HTML
+[2026-02-20T21:44:59] INFO: avalia-gmbh-and-co-kg: Saved profile to data/enrichment/avalia-gmbh-and-co-kg/handelsregister.json
+[2026-02-20T21:44:59] INFO:   -> Found: HRA 9148 at Dresden
+[2026-02-20T21:44:59] INFO: Processing EureCons Foerderagentur GmbH (11/79) - score NaN
+[2026-02-20T21:44:59] INFO: Processing: EureCons Foerderagentur GmbH (eurecons-foerderagentur-gmbh)
+[2026-02-20T21:45:56] INFO: Searching portal: "EureCons Foerderagentur GmbH" (Meitingen)
+[2026-02-20T21:45:56] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:45:57] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:46:00] DEBUG: Parsed 1 results (new portal) for "EureCons Foerderagentur GmbH"
+[2026-02-20T21:46:57] INFO: Fetching details for HRB 26306 at Augsburg
+[2026-02-20T21:46:57] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:46:58] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:47:01] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T21:47:03] INFO: eurecons-foerderagentur-gmbh: Saved profile to data/enrichment/eurecons-foerderagentur-gmbh/handelsregister.json
+[2026-02-20T21:47:03] INFO:   -> Found: HRB 26306 at Augsburg
+[2026-02-20T21:47:03] INFO: Processing EUFRAK-EuroConsults Berlin GmbH (12/79) - score 4
+[2026-02-20T21:47:03] INFO: Processing: EUFRAK-EuroConsults Berlin GmbH (eufrak-euroconsults-berlin-gmbh)
+[2026-02-20T21:47:58] INFO: Searching portal: "EUFRAK-EuroConsults Berlin GmbH" (Berlin)
+[2026-02-20T21:47:58] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:47:59] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:48:02] DEBUG: Parsed 1 results (new portal) for "EUFRAK-EuroConsults Berlin GmbH"
+[2026-02-20T21:48:59] INFO: Fetching details for HRB 143521 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T21:48:59] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:49:00] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:49:03] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T21:49:05] INFO: eufrak-euroconsults-berlin-gmbh: Saved profile to data/enrichment/eufrak-euroconsults-berlin-gmbh/handelsregister.json
+[2026-02-20T21:49:05] INFO:   -> Found: HRB 143521 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T21:49:05] INFO: Processing CMP Financial Engineers GmbH & Co. KG (13/79) - score 4
+[2026-02-20T21:49:05] INFO: Processing: CMP Financial Engineers GmbH & Co. KG (cmp-financial-engineers-gmbh-and-co-kg)
+[2026-02-20T21:50:00] INFO: Searching portal: "CMP Financial Engineers GmbH & Co. KG" (Augsburg)
+[2026-02-20T21:50:00] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:50:01] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:50:04] DEBUG: Parsed 2 results (new portal) for "CMP Financial Engineers GmbH & Co. KG"
+[2026-02-20T21:50:04] INFO: cmp-financial-engineers-gmbh-and-co-kg: GmbH & Co. KG - also searching for GmbH entity: "CMP Financial Engineers GmbH"
+[2026-02-20T21:51:01] INFO: Searching portal: "CMP Financial Engineers GmbH" (Augsburg)
+[2026-02-20T21:51:01] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:51:02] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:51:04] DEBUG: Parsed 2 results (new portal) for "CMP Financial Engineers GmbH"
+[2026-02-20T21:52:02] INFO: Fetching details for HRA 16917 at Augsburg
+[2026-02-20T21:52:02] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:52:03] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:52:06] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T21:52:08] INFO: cmp-financial-engineers-gmbh-and-co-kg: Saved profile to data/enrichment/cmp-financial-engineers-gmbh-and-co-kg/handelsregister.json
+[2026-02-20T21:52:08] INFO:   -> Found: HRA 16917 at Augsburg
+[2026-02-20T21:52:08] INFO: Processing GEWI GmbH & Co. KG (14/79) - score 4
+[2026-02-20T21:52:08] INFO: Processing: GEWI GmbH & Co. KG (gewi-gmbh-and-co-kg)
+[2026-02-20T21:53:03] INFO: Searching portal: "GEWI GmbH & Co. KG" (Hilden)
+[2026-02-20T21:53:03] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:53:04] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:53:07] DEBUG: Parsed 2 results (new portal) for "GEWI GmbH & Co. KG"
+[2026-02-20T21:53:07] INFO: gewi-gmbh-and-co-kg: GmbH & Co. KG - also searching for GmbH entity: "GEWI GmbH"
+[2026-02-20T21:54:04] INFO: Searching portal: "GEWI GmbH" (Hilden)
+[2026-02-20T21:54:04] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:54:05] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:54:08] DEBUG: Parsed 2 results (new portal) for "GEWI GmbH"
+[2026-02-20T21:55:05] INFO: Fetching details for HRA 25251 at Düsseldorf
+[2026-02-20T21:55:05] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:55:06] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:55:09] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T21:55:11] INFO: gewi-gmbh-and-co-kg: Saved profile to data/enrichment/gewi-gmbh-and-co-kg/handelsregister.json
+[2026-02-20T21:55:11] INFO:   -> Found: HRA 25251 at Düsseldorf
+[2026-02-20T21:55:11] INFO: Processing SubVentCon GmbH (15/79) - score 4
+[2026-02-20T21:55:11] INFO: Processing: SubVentCon GmbH (subventcon-gmbh)
+[2026-02-20T21:56:06] INFO: Searching portal: "SubVentCon GmbH" (Magdeburg)
+[2026-02-20T21:56:06] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:56:07] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:56:10] DEBUG: Parsed 1 results (new portal) for "SubVentCon GmbH"
+[2026-02-20T21:56:10] WARN: subventcon-gmbh: Company not found in Handelsregister
+[2026-02-20T21:56:10] INFO: subventcon-gmbh: Saved profile to data/enrichment/subventcon-gmbh/handelsregister.json
+[2026-02-20T21:56:10] INFO:   -> Not found in register
+[2026-02-20T21:56:10] INFO: Processing Das Foerdercafe / Dr. Kakuschke & Partner AG (16/79) - score 4
+[2026-02-20T21:56:10] INFO: Processing: Das Foerdercafe / Dr. Kakuschke & Partner AG (das-foerdercafe-dr-kakuschke-and-partner-ag)
+[2026-02-20T21:57:07] INFO: Searching portal: "Das Foerdercafe / Dr. Kakuschke & Partner AG" (Koeln)
+[2026-02-20T21:57:07] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:57:08] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:57:10] DEBUG: No result rows found in HTML for "Das Foerdercafe / Dr. Kakuschke & Partner AG"
+[2026-02-20T21:57:10] INFO: das-foerdercafe-dr-kakuschke-and-partner-ag: No results with city, retrying without city
+[2026-02-20T21:58:08] INFO: Searching portal: "Das Foerdercafe / Dr. Kakuschke & Partner AG"
+[2026-02-20T21:58:08] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:58:09] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:58:12] DEBUG: No result rows found in HTML for "Das Foerdercafe / Dr. Kakuschke & Partner AG"
+[2026-02-20T21:58:12] INFO: das-foerdercafe-dr-kakuschke-and-partner-ag: No match, retrying with partial name: "Das Foerdercafe /"
+[2026-02-20T21:59:09] INFO: Searching portal: "Das Foerdercafe /" (Koeln)
+[2026-02-20T21:59:09] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T21:59:10] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T21:59:12] DEBUG: No result rows found in HTML for "Das Foerdercafe /"
+[2026-02-20T21:59:12] WARN: das-foerdercafe-dr-kakuschke-and-partner-ag: Company not found in Handelsregister
+[2026-02-20T21:59:12] INFO: das-foerdercafe-dr-kakuschke-and-partner-ag: Saved profile to data/enrichment/das-foerdercafe-dr-kakuschke-and-partner-ag/handelsregister.json
+[2026-02-20T21:59:12] INFO:   -> Not found in register
+[2026-02-20T21:59:12] INFO: Processing Foerderlotse (Schmotz & Pichert Partnerschaft) (17/79) - score NaN
+[2026-02-20T21:59:12] INFO: Processing: Foerderlotse (Schmotz & Pichert Partnerschaft) (foerderlotse-schmotz-and-pichert-partnerschaft)
+[2026-02-20T22:00:10] INFO: Searching portal: "Foerderlotse (Schmotz & Pichert Partnerschaft)" (Neuendettelsau/Berlin)
+[2026-02-20T22:00:10] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:00:11] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:00:14] DEBUG: No result rows found in HTML for "Foerderlotse (Schmotz & Pichert Partnerschaft)"
+[2026-02-20T22:00:14] INFO: foerderlotse-schmotz-and-pichert-partnerschaft: No results with city, retrying without city
+[2026-02-20T22:01:11] INFO: Searching portal: "Foerderlotse (Schmotz & Pichert Partnerschaft)"
+[2026-02-20T22:01:11] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:01:12] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:01:14] DEBUG: No result rows found in HTML for "Foerderlotse (Schmotz & Pichert Partnerschaft)"
+[2026-02-20T22:01:14] INFO: foerderlotse-schmotz-and-pichert-partnerschaft: No match, retrying with partial name: "Foerderlotse (Schmotz &"
+[2026-02-20T22:02:12] INFO: Searching portal: "Foerderlotse (Schmotz &" (Neuendettelsau/Berlin)
+[2026-02-20T22:02:12] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:02:13] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:02:15] DEBUG: No result rows found in HTML for "Foerderlotse (Schmotz &"
+[2026-02-20T22:02:15] WARN: foerderlotse-schmotz-and-pichert-partnerschaft: Company not found in Handelsregister
+[2026-02-20T22:02:15] INFO: foerderlotse-schmotz-and-pichert-partnerschaft: Saved profile to data/enrichment/foerderlotse-schmotz-and-pichert-partnerschaft/handelsregister.json
+[2026-02-20T22:02:15] INFO:   -> Not found in register
+[2026-02-20T22:02:15] INFO: Processing Simpact GmbH (18/79) - score NaN
+[2026-02-20T22:02:15] INFO: Processing: Simpact GmbH (simpact-gmbh)
+[2026-02-20T22:03:13] INFO: Searching portal: "Simpact GmbH" (Muenchen)
+[2026-02-20T22:03:13] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:03:14] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:03:17] DEBUG: No result rows found in HTML for "Simpact GmbH"
+[2026-02-20T22:03:17] INFO: simpact-gmbh: No results with city, retrying without city
+[2026-02-20T22:04:14] INFO: Searching portal: "Simpact GmbH"
+[2026-02-20T22:04:14] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:04:15] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:04:18] DEBUG: Parsed 1 results (new portal) for "Simpact GmbH"
+[2026-02-20T22:05:15] INFO: Fetching details for HRB 283087 at Bavaria District court München
+[2026-02-20T22:05:15] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:05:16] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:05:18] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T22:05:20] INFO: simpact-gmbh: Saved profile to data/enrichment/simpact-gmbh/handelsregister.json
+[2026-02-20T22:05:20] INFO:   -> Found: HRB 283087 at Bavaria District court München
+[2026-02-20T22:05:20] INFO: Processing ATeNe GmbH (19/79) - score 4
+[2026-02-20T22:05:20] INFO: Processing: ATeNe GmbH (atene-gmbh)
+[2026-02-20T22:06:16] INFO: Searching portal: "ATeNe GmbH" (Potsdam)
+[2026-02-20T22:06:16] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:06:17] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:06:20] DEBUG: Parsed 3 results (new portal) for "ATeNe GmbH"
+[2026-02-20T22:07:17] INFO: Fetching details for HRB 19605 at Potsdam
+[2026-02-20T22:07:17] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:07:18] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:07:21] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T22:07:24] INFO: atene-gmbh: Saved profile to data/enrichment/atene-gmbh/handelsregister.json
+[2026-02-20T22:07:24] INFO:   -> Found: HRB 19605 at Potsdam
+[2026-02-20T22:07:24] INFO: Processing Consedo Consulting GmbH (20/79) - score 4
+[2026-02-20T22:07:24] INFO: Processing: Consedo Consulting GmbH (consedo-consulting-gmbh)
+[2026-02-20T22:08:18] INFO: Searching portal: "Consedo Consulting GmbH" (Hamburg)
+[2026-02-20T22:08:18] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:08:19] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:08:21] DEBUG: No result rows found in HTML for "Consedo Consulting GmbH"
+[2026-02-20T22:08:21] INFO: consedo-consulting-gmbh: No results with city, retrying without city
+[2026-02-20T22:09:19] INFO: Searching portal: "Consedo Consulting GmbH"
+[2026-02-20T22:09:19] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:09:20] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:09:23] DEBUG: Parsed 1 results (new portal) for "Consedo Consulting GmbH"
+[2026-02-20T22:10:20] INFO: Fetching details for HRB 80951 at Hamburg District court Hamburg
+[2026-02-20T22:10:20] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:10:21] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:10:25] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T22:10:27] INFO: consedo-consulting-gmbh: Saved profile to data/enrichment/consedo-consulting-gmbh/handelsregister.json
+[2026-02-20T22:10:27] INFO:   -> Found: HRB 80951 at Hamburg District court Hamburg
+[2026-02-20T22:10:27] INFO: Processing Nuviu Unternehmensberatung GmbH (21/79) - score 4
+[2026-02-20T22:10:27] INFO: Processing: Nuviu Unternehmensberatung GmbH (nuviu-unternehmensberatung-gmbh)
+[2026-02-20T22:11:21] INFO: Searching portal: "Nuviu Unternehmensberatung GmbH" (Berlin)
+[2026-02-20T22:11:21] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:11:22] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:11:25] DEBUG: Parsed 1 results (new portal) for "Nuviu Unternehmensberatung GmbH"
+[2026-02-20T22:12:22] INFO: Fetching details for HRB 193563 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T22:12:22] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:12:23] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:12:26] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T22:12:28] INFO: nuviu-unternehmensberatung-gmbh: Saved profile to data/enrichment/nuviu-unternehmensberatung-gmbh/handelsregister.json
+[2026-02-20T22:12:28] INFO:   -> Found: HRB 193563 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T22:12:28] INFO: Processing Hentschel Foerdermittelberatung GmbH (22/79) - score 4
+[2026-02-20T22:12:28] INFO: Processing: Hentschel Foerdermittelberatung GmbH (hentschel-foerdermittelberatung-gmbh)
+[2026-02-20T22:13:23] INFO: Searching portal: "Hentschel Foerdermittelberatung GmbH" (Unterfoehring)
+[2026-02-20T22:13:23] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:13:24] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:13:28] DEBUG: No result rows found in HTML for "Hentschel Foerdermittelberatung GmbH"
+[2026-02-20T22:13:28] INFO: hentschel-foerdermittelberatung-gmbh: No results with city, retrying without city
+[2026-02-20T22:14:24] INFO: Searching portal: "Hentschel Foerdermittelberatung GmbH"
+[2026-02-20T22:14:24] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:14:25] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:14:28] DEBUG: Parsed 1 results (new portal) for "Hentschel Foerdermittelberatung GmbH"
+[2026-02-20T22:15:25] INFO: Fetching details for HRB 294879 at Bavaria District court München
+[2026-02-20T22:15:25] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:15:26] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:15:29] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T22:15:31] INFO: hentschel-foerdermittelberatung-gmbh: Saved profile to data/enrichment/hentschel-foerdermittelberatung-gmbh/handelsregister.json
+[2026-02-20T22:15:31] INFO:   -> Found: HRB 294879 at Bavaria District court München
+[2026-02-20T22:15:31] INFO: Processing WertPlus-Consulting GmbH & Co. KG (23/79) - score NaN
+[2026-02-20T22:15:31] INFO: Processing: WertPlus-Consulting GmbH & Co. KG (wertplus-consulting-gmbh-and-co-kg)
+[2026-02-20T22:16:26] INFO: Searching portal: "WertPlus-Consulting GmbH & Co. KG" (Bonn)
+[2026-02-20T22:16:26] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:16:27] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:16:31] DEBUG: Parsed 2 results (new portal) for "WertPlus-Consulting GmbH & Co. KG"
+[2026-02-20T22:16:31] INFO: wertplus-consulting-gmbh-and-co-kg: GmbH & Co. KG - also searching for GmbH entity: "WertPlus-Consulting GmbH"
+[2026-02-20T22:17:27] INFO: Searching portal: "WertPlus-Consulting GmbH" (Bonn)
+[2026-02-20T22:17:27] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:17:28] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:17:31] DEBUG: Parsed 2 results (new portal) for "WertPlus-Consulting GmbH"
+[2026-02-20T22:18:28] INFO: Fetching details for HRA 10182 at Bonn
+[2026-02-20T22:18:28] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:18:29] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:18:32] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T22:18:34] INFO: wertplus-consulting-gmbh-and-co-kg: Saved profile to data/enrichment/wertplus-consulting-gmbh-and-co-kg/handelsregister.json
+[2026-02-20T22:18:34] INFO:   -> Found: HRA 10182 at Bonn
+[2026-02-20T22:18:34] INFO: Processing Die Zukunftsgestalter GmbH (24/79) - score 0
+[2026-02-20T22:18:34] INFO: Processing: Die Zukunftsgestalter GmbH (die-zukunftsgestalter-gmbh)
+[2026-02-20T22:19:29] INFO: Searching portal: "Die Zukunftsgestalter GmbH" (Jena)
+[2026-02-20T22:19:29] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:19:30] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:19:33] DEBUG: No result rows found in HTML for "Die Zukunftsgestalter GmbH"
+[2026-02-20T22:19:33] INFO: die-zukunftsgestalter-gmbh: No results with city, retrying without city
+[2026-02-20T22:20:30] INFO: Searching portal: "Die Zukunftsgestalter GmbH"
+[2026-02-20T22:20:30] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:20:31] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:20:33] DEBUG: Parsed 1 results (new portal) for "Die Zukunftsgestalter GmbH"
+[2026-02-20T22:20:33] INFO: die-zukunftsgestalter-gmbh: No match, retrying with partial name: "Die Zukunftsgestalter"
+[2026-02-20T22:21:31] INFO: Searching portal: "Die Zukunftsgestalter" (Jena)
+[2026-02-20T22:21:31] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:21:32] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:21:35] DEBUG: No result rows found in HTML for "Die Zukunftsgestalter"
+[2026-02-20T22:21:35] WARN: die-zukunftsgestalter-gmbh: Company not found in Handelsregister
+[2026-02-20T22:21:35] INFO: die-zukunftsgestalter-gmbh: Saved profile to data/enrichment/die-zukunftsgestalter-gmbh/handelsregister.json
+[2026-02-20T22:21:35] INFO:   -> Not found in register
+[2026-02-20T22:21:35] INFO: Processing Agentur Zielgenau GmbH (25/79) - score 0
+[2026-02-20T22:21:35] INFO: Processing: Agentur Zielgenau GmbH (agentur-zielgenau-gmbh)
+[2026-02-20T22:22:32] INFO: Searching portal: "Agentur Zielgenau GmbH" (Darmstadt)
+[2026-02-20T22:22:32] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:22:33] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:22:36] DEBUG: Parsed 1 results (new portal) for "Agentur Zielgenau GmbH"
+[2026-02-20T22:23:33] INFO: Fetching details for HRB 91788 at Darmstadt
+[2026-02-20T22:23:33] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:23:34] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:23:37] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T22:23:39] INFO: agentur-zielgenau-gmbh: Saved profile to data/enrichment/agentur-zielgenau-gmbh/handelsregister.json
+[2026-02-20T22:23:39] INFO:   -> Found: HRB 91788 at Darmstadt
+[2026-02-20T22:23:39] INFO: Processing GO Business GmbH (26/79) - score NaN
+[2026-02-20T22:23:39] INFO: Processing: GO Business GmbH (go-business-gmbh)
+[2026-02-20T22:24:34] INFO: Searching portal: "GO Business GmbH" (Berlin)
+[2026-02-20T22:24:34] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:24:35] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:24:38] DEBUG: Parsed 1 results (new portal) for "GO Business GmbH"
+[2026-02-20T22:25:35] INFO: Fetching details for HRB 250610 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T22:25:35] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:25:36] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:25:39] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T22:25:41] INFO: go-business-gmbh: Saved profile to data/enrichment/go-business-gmbh/handelsregister.json
+[2026-02-20T22:25:41] INFO:   -> Found: HRB 250610 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T22:25:41] INFO: Processing Wider Sense GmbH (27/79) - score 4
+[2026-02-20T22:25:41] INFO: Processing: Wider Sense GmbH (wider-sense-gmbh)
+[2026-02-20T22:26:36] INFO: Searching portal: "Wider Sense GmbH" (Berlin)
+[2026-02-20T22:26:36] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:26:37] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:26:40] DEBUG: Parsed 2 results (new portal) for "Wider Sense GmbH"
+[2026-02-20T22:27:37] INFO: Fetching details for HRB 102936 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T22:27:37] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:27:38] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:27:41] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T22:27:43] INFO: wider-sense-gmbh: Saved profile to data/enrichment/wider-sense-gmbh/handelsregister.json
+[2026-02-20T22:27:43] INFO:   -> Found: HRB 102936 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T22:27:43] INFO: Processing Foerdermittel-Vergleich.de (KI-Foerderscott) (28/79) - score NaN
+[2026-02-20T22:27:43] INFO: Processing: Foerdermittel-Vergleich.de (KI-Foerderscott) (foerdermittel-vergleichde-ki-foerderscott)
+[2026-02-20T22:28:38] INFO: Searching portal: "Foerdermittel-Vergleich.de (KI-Foerderscott)" (Germany)
+[2026-02-20T22:28:38] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:28:39] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:28:43] DEBUG: No result rows found in HTML for "Foerdermittel-Vergleich.de (KI-Foerderscott)"
+[2026-02-20T22:28:43] INFO: foerdermittel-vergleichde-ki-foerderscott: No results with city, retrying without city
+[2026-02-20T22:29:39] INFO: Searching portal: "Foerdermittel-Vergleich.de (KI-Foerderscott)"
+[2026-02-20T22:29:39] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:29:40] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:29:44] DEBUG: No result rows found in HTML for "Foerdermittel-Vergleich.de (KI-Foerderscott)"
+[2026-02-20T22:29:44] WARN: foerdermittel-vergleichde-ki-foerderscott: Company not found in Handelsregister
+[2026-02-20T22:29:44] INFO: foerdermittel-vergleichde-ki-foerderscott: Saved profile to data/enrichment/foerdermittel-vergleichde-ki-foerderscott/handelsregister.json
+[2026-02-20T22:29:44] INFO:   -> Not found in register
+[2026-02-20T22:29:44] INFO: Processing Foerder-Kompass (29/79) - score NaN
+[2026-02-20T22:29:44] INFO: Processing: Foerder-Kompass (foerder-kompass)
+[2026-02-20T22:30:40] INFO: Searching portal: "Foerder-Kompass" (Stockach)
+[2026-02-20T22:30:40] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:30:41] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:30:44] DEBUG: No result rows found in HTML for "Foerder-Kompass"
+[2026-02-20T22:30:44] INFO: foerder-kompass: No results with city, retrying without city
+[2026-02-20T22:31:41] INFO: Searching portal: "Foerder-Kompass"
+[2026-02-20T22:31:41] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:31:42] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:31:46] DEBUG: No result rows found in HTML for "Foerder-Kompass"
+[2026-02-20T22:31:46] WARN: foerder-kompass: Company not found in Handelsregister
+[2026-02-20T22:31:46] INFO: foerder-kompass: Saved profile to data/enrichment/foerder-kompass/handelsregister.json
+[2026-02-20T22:31:46] INFO:   -> Not found in register
+[2026-02-20T22:31:46] INFO: Processing Busuttil & Company GmbH (30/79) - score NaN
+[2026-02-20T22:31:46] INFO: Processing: Busuttil & Company GmbH (busuttil-and-company-gmbh)
+[2026-02-20T22:32:42] INFO: Searching portal: "Busuttil & Company GmbH" (Nuernberg)
+[2026-02-20T22:32:42] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:32:43] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:32:45] DEBUG: No result rows found in HTML for "Busuttil & Company GmbH"
+[2026-02-20T22:32:45] INFO: busuttil-and-company-gmbh: No results with city, retrying without city
+[2026-02-20T22:33:43] INFO: Searching portal: "Busuttil & Company GmbH"
+[2026-02-20T22:33:43] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:33:44] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:33:47] DEBUG: Parsed 1 results (new portal) for "Busuttil & Company GmbH"
+[2026-02-20T22:34:44] INFO: Fetching details for HRB 224151 at Lower Saxony District court Hannover
+[2026-02-20T22:34:44] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:34:45] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:34:48] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T22:34:51] INFO: busuttil-and-company-gmbh: Saved profile to data/enrichment/busuttil-and-company-gmbh/handelsregister.json
+[2026-02-20T22:34:51] INFO:   -> Found: HRB 224151 at Lower Saxony District court Hannover
+[2026-02-20T22:34:51] INFO: Processing FirstBlue GmbH (31/79) - score 3
+[2026-02-20T22:34:51] INFO: Processing: FirstBlue GmbH (firstblue-gmbh)
+[2026-02-20T22:35:45] INFO: Searching portal: "FirstBlue GmbH" (Duesseldorf)
+[2026-02-20T22:35:45] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:35:46] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:35:48] DEBUG: No result rows found in HTML for "FirstBlue GmbH"
+[2026-02-20T22:35:48] INFO: firstblue-gmbh: No results with city, retrying without city
+[2026-02-20T22:36:46] INFO: Searching portal: "FirstBlue GmbH"
+[2026-02-20T22:36:46] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:36:47] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:36:49] DEBUG: Parsed 1 results (new portal) for "FirstBlue GmbH"
+[2026-02-20T22:37:47] INFO: Fetching details for HRB 92924 at Düsseldorf
+[2026-02-20T22:37:47] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:37:48] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:37:51] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T22:37:53] INFO: firstblue-gmbh: Saved profile to data/enrichment/firstblue-gmbh/handelsregister.json
+[2026-02-20T22:37:53] INFO:   -> Found: HRB 92924 at Düsseldorf
+[2026-02-20T22:37:53] INFO: Processing Schaffer & Collegen GmbH (32/79) - score 3
+[2026-02-20T22:37:53] INFO: Processing: Schaffer & Collegen GmbH (schaffer-and-collegen-gmbh)
+[2026-02-20T22:38:48] INFO: Searching portal: "Schaffer & Collegen GmbH" (Nuernberg)
+[2026-02-20T22:38:48] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:38:49] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:38:51] DEBUG: No result rows found in HTML for "Schaffer & Collegen GmbH"
+[2026-02-20T22:38:51] INFO: schaffer-and-collegen-gmbh: No results with city, retrying without city
+[2026-02-20T22:39:49] INFO: Searching portal: "Schaffer & Collegen GmbH"
+[2026-02-20T22:39:49] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:39:50] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:39:52] DEBUG: Parsed 1 results (new portal) for "Schaffer & Collegen GmbH"
+[2026-02-20T22:39:52] INFO: schaffer-and-collegen-gmbh: No match, retrying with partial name: "Schaffer & Collegen"
+[2026-02-20T22:40:50] INFO: Searching portal: "Schaffer & Collegen" (Nuernberg)
+[2026-02-20T22:40:50] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:40:51] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:40:54] DEBUG: No result rows found in HTML for "Schaffer & Collegen"
+[2026-02-20T22:40:54] WARN: schaffer-and-collegen-gmbh: Company not found in Handelsregister
+[2026-02-20T22:40:54] INFO: schaffer-and-collegen-gmbh: Saved profile to data/enrichment/schaffer-and-collegen-gmbh/handelsregister.json
+[2026-02-20T22:40:54] INFO:   -> Not found in register
+[2026-02-20T22:40:54] INFO: Processing Die Geldfinder GmbH (33/79) - score 3
+[2026-02-20T22:40:54] INFO: Processing: Die Geldfinder GmbH (die-geldfinder-gmbh)
+[2026-02-20T22:41:51] INFO: Searching portal: "Die Geldfinder GmbH" (Bad Ems)
+[2026-02-20T22:41:51] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:41:52] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:41:56] DEBUG: Parsed 1 results (new portal) for "Die Geldfinder GmbH"
+[2026-02-20T22:42:52] INFO: Fetching details for HRB 25047 at Koblenz
+[2026-02-20T22:42:52] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:42:53] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:42:55] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T22:42:57] INFO: die-geldfinder-gmbh: Saved profile to data/enrichment/die-geldfinder-gmbh/handelsregister.json
+[2026-02-20T22:42:57] INFO:   -> Found: HRB 25047 at Koblenz
+[2026-02-20T22:42:57] INFO: Processing Zentrum fuer Mittelstandsberatung GmbH (34/79) - score 3
+[2026-02-20T22:42:57] INFO: Processing: Zentrum fuer Mittelstandsberatung GmbH (zentrum-fuer-mittelstandsberatung-gmbh)
+[2026-02-20T22:43:53] INFO: Searching portal: "Zentrum fuer Mittelstandsberatung GmbH" (Juelich)
+[2026-02-20T22:43:53] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:43:54] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:43:57] DEBUG: No result rows found in HTML for "Zentrum fuer Mittelstandsberatung GmbH"
+[2026-02-20T22:43:57] INFO: zentrum-fuer-mittelstandsberatung-gmbh: No results with city, retrying without city
+[2026-02-20T22:44:54] INFO: Searching portal: "Zentrum fuer Mittelstandsberatung GmbH"
+[2026-02-20T22:44:54] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:44:55] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:44:59] DEBUG: Parsed 2 results (new portal) for "Zentrum fuer Mittelstandsberatung GmbH"
+[2026-02-20T22:45:55] INFO: Fetching details for HRB 258935 at Bavaria District court München
+[2026-02-20T22:45:55] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:45:56] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:51:47] INFO: SI document not available for HRB 258935, parsing result page HTML
+[2026-02-20T22:51:47] INFO: zentrum-fuer-mittelstandsberatung-gmbh: Saved profile to data/enrichment/zentrum-fuer-mittelstandsberatung-gmbh/handelsregister.json
+[2026-02-20T22:51:47] INFO:   -> Found: HRB 258935 at Bavaria District court München
+[2026-02-20T22:51:47] INFO: Processing WABECO Foerdermittelberatung (35/79) - score 3
+[2026-02-20T22:51:47] INFO: Processing: WABECO Foerdermittelberatung (wabeco-foerdermittelberatung)
+[2026-02-20T22:51:47] INFO: Searching portal: "WABECO Foerdermittelberatung" (Reiskirchen)
+[2026-02-20T22:51:47] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:51:48] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:51:50] DEBUG: No result rows found in HTML for "WABECO Foerdermittelberatung"
+[2026-02-20T22:51:50] INFO: wabeco-foerdermittelberatung: No results with city, retrying without city
+[2026-02-20T22:52:48] INFO: Searching portal: "WABECO Foerdermittelberatung"
+[2026-02-20T22:52:48] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:52:49] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:52:52] DEBUG: No result rows found in HTML for "WABECO Foerdermittelberatung"
+[2026-02-20T22:52:52] WARN: wabeco-foerdermittelberatung: Company not found in Handelsregister
+[2026-02-20T22:52:52] INFO: wabeco-foerdermittelberatung: Saved profile to data/enrichment/wabeco-foerdermittelberatung/handelsregister.json
+[2026-02-20T22:52:52] INFO:   -> Not found in register
+[2026-02-20T22:52:52] INFO: Processing Haberland Beratungs GmbH (36/79) - score 3
+[2026-02-20T22:52:52] INFO: Processing: Haberland Beratungs GmbH (haberland-beratungs-gmbh)
+[2026-02-20T22:53:49] INFO: Searching portal: "Haberland Beratungs GmbH" (Muenchen)
+[2026-02-20T22:53:49] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:53:51] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:53:53] DEBUG: No result rows found in HTML for "Haberland Beratungs GmbH"
+[2026-02-20T22:53:53] INFO: haberland-beratungs-gmbh: No results with city, retrying without city
+[2026-02-20T22:54:50] INFO: Searching portal: "Haberland Beratungs GmbH"
+[2026-02-20T22:54:50] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:54:51] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:54:54] DEBUG: No result rows found in HTML for "Haberland Beratungs GmbH"
+[2026-02-20T22:54:54] INFO: haberland-beratungs-gmbh: No match, retrying with partial name: "Haberland Beratungs"
+[2026-02-20T22:55:51] INFO: Searching portal: "Haberland Beratungs" (Muenchen)
+[2026-02-20T22:55:51] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:55:52] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:55:55] DEBUG: No result rows found in HTML for "Haberland Beratungs"
+[2026-02-20T22:55:55] WARN: haberland-beratungs-gmbh: Company not found in Handelsregister
+[2026-02-20T22:55:55] INFO: haberland-beratungs-gmbh: Saved profile to data/enrichment/haberland-beratungs-gmbh/handelsregister.json
+[2026-02-20T22:55:55] INFO:   -> Not found in register
+[2026-02-20T22:55:55] INFO: Processing GPM GmbH (37/79) - score 3
+[2026-02-20T22:55:55] INFO: Processing: GPM GmbH (gpm-gmbh)
+[2026-02-20T22:56:52] INFO: Searching portal: "GPM GmbH" (Bocholt)
+[2026-02-20T22:56:52] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:56:53] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:56:56] DEBUG: Parsed 1 results (new portal) for "GPM GmbH"
+[2026-02-20T22:56:56] WARN: gpm-gmbh: Company not found in Handelsregister
+[2026-02-20T22:56:56] INFO: gpm-gmbh: Saved profile to data/enrichment/gpm-gmbh/handelsregister.json
+[2026-02-20T22:56:56] INFO:   -> Not found in register
+[2026-02-20T22:56:56] INFO: Processing Foerdermittel Plus GmbH (38/79) - score 3
+[2026-02-20T22:56:56] INFO: Processing: Foerdermittel Plus GmbH (foerdermittel-plus-gmbh)
+[2026-02-20T22:57:53] INFO: Searching portal: "Foerdermittel Plus GmbH" (Bad Oeynhausen)
+[2026-02-20T22:57:53] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:57:55] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:57:57] DEBUG: Parsed 1 results (new portal) for "Foerdermittel Plus GmbH"
+[2026-02-20T22:57:57] INFO: foerdermittel-plus-gmbh: No match, retrying with partial name: "Foerdermittel Plus"
+[2026-02-20T22:58:54] INFO: Searching portal: "Foerdermittel Plus" (Bad Oeynhausen)
+[2026-02-20T22:58:54] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:58:55] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T22:58:58] DEBUG: Parsed 1 results (new portal) for "Foerdermittel Plus"
+[2026-02-20T22:58:58] WARN: foerdermittel-plus-gmbh: Company not found in Handelsregister
+[2026-02-20T22:58:58] INFO: foerdermittel-plus-gmbh: Saved profile to data/enrichment/foerdermittel-plus-gmbh/handelsregister.json
+[2026-02-20T22:58:58] INFO:   -> Not found in register
+[2026-02-20T22:58:58] INFO: Processing MWB Wirtschaftsberatung GmbH (39/79) - score 3
+[2026-02-20T22:58:58] INFO: Processing: MWB Wirtschaftsberatung GmbH (mwb-wirtschaftsberatung-gmbh)
+[2026-02-20T22:59:55] INFO: Searching portal: "MWB Wirtschaftsberatung GmbH" (Schwaigern)
+[2026-02-20T22:59:55] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T22:59:57] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:00:00] DEBUG: No result rows found in HTML for "MWB Wirtschaftsberatung GmbH"
+[2026-02-20T23:00:00] INFO: mwb-wirtschaftsberatung-gmbh: No results with city, retrying without city
+[2026-02-20T23:00:56] INFO: Searching portal: "MWB Wirtschaftsberatung GmbH"
+[2026-02-20T23:00:56] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:00:58] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:01:01] DEBUG: Parsed 1 results (new portal) for "MWB Wirtschaftsberatung GmbH"
+[2026-02-20T23:01:01] INFO: mwb-wirtschaftsberatung-gmbh: No match, retrying with partial name: "MWB Wirtschaftsberatung"
+[2026-02-20T23:01:57] INFO: Searching portal: "MWB Wirtschaftsberatung" (Schwaigern)
+[2026-02-20T23:01:57] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:01:59] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:02:01] DEBUG: No result rows found in HTML for "MWB Wirtschaftsberatung"
+[2026-02-20T23:02:01] WARN: mwb-wirtschaftsberatung-gmbh: Company not found in Handelsregister
+[2026-02-20T23:02:01] INFO: mwb-wirtschaftsberatung-gmbh: Saved profile to data/enrichment/mwb-wirtschaftsberatung-gmbh/handelsregister.json
+[2026-02-20T23:02:01] INFO:   -> Not found in register
+[2026-02-20T23:02:01] INFO: Processing LMP Foerdermittel Deutschland GmbH (40/79) - score 3
+[2026-02-20T23:02:01] INFO: Processing: LMP Foerdermittel Deutschland GmbH (lmp-foerdermittel-deutschland-gmbh)
+[2026-02-20T23:02:58] INFO: Searching portal: "LMP Foerdermittel Deutschland GmbH" (Duesseldorf)
+[2026-02-20T23:02:58] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:03:00] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:03:02] DEBUG: No result rows found in HTML for "LMP Foerdermittel Deutschland GmbH"
+[2026-02-20T23:03:02] INFO: lmp-foerdermittel-deutschland-gmbh: No results with city, retrying without city
+[2026-02-20T23:03:59] INFO: Searching portal: "LMP Foerdermittel Deutschland GmbH"
+[2026-02-20T23:03:59] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:04:01] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:04:04] DEBUG: Parsed 1 results (new portal) for "LMP Foerdermittel Deutschland GmbH"
+[2026-02-20T23:05:00] INFO: Fetching details for HRB 97401 at Düsseldorf
+[2026-02-20T23:05:00] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:05:02] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:05:05] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:05:07] INFO: lmp-foerdermittel-deutschland-gmbh: Saved profile to data/enrichment/lmp-foerdermittel-deutschland-gmbh/handelsregister.json
+[2026-02-20T23:05:07] INFO:   -> Found: HRB 97401 at Düsseldorf
+[2026-02-20T23:05:07] INFO: Processing Startpunkt Consulting GmbH (41/79) - score NaN
+[2026-02-20T23:05:07] INFO: Processing: Startpunkt Consulting GmbH (startpunkt-consulting-gmbh)
+[2026-02-20T23:06:01] INFO: Searching portal: "Startpunkt Consulting GmbH" (Duesseldorf/Berlin)
+[2026-02-20T23:06:01] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:06:03] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:06:06] DEBUG: No result rows found in HTML for "Startpunkt Consulting GmbH"
+[2026-02-20T23:06:06] INFO: startpunkt-consulting-gmbh: No results with city, retrying without city
+[2026-02-20T23:07:02] INFO: Searching portal: "Startpunkt Consulting GmbH"
+[2026-02-20T23:07:02] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:07:04] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:07:07] DEBUG: Parsed 1 results (new portal) for "Startpunkt Consulting GmbH"
+[2026-02-20T23:08:03] INFO: Fetching details for HRB 102441 at Düsseldorf
+[2026-02-20T23:08:03] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:08:05] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:08:08] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:08:10] INFO: startpunkt-consulting-gmbh: Saved profile to data/enrichment/startpunkt-consulting-gmbh/handelsregister.json
+[2026-02-20T23:08:10] INFO:   -> Found: HRB 102441 at Düsseldorf
+[2026-02-20T23:08:10] INFO: Processing Clever Funding GmbH (42/79) - score 3
+[2026-02-20T23:08:10] INFO: Processing: Clever Funding GmbH (clever-funding-gmbh)
+[2026-02-20T23:09:04] INFO: Searching portal: "Clever Funding GmbH" (Koeln)
+[2026-02-20T23:09:04] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:09:06] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:09:08] DEBUG: No result rows found in HTML for "Clever Funding GmbH"
+[2026-02-20T23:09:08] INFO: clever-funding-gmbh: No results with city, retrying without city
+[2026-02-20T23:10:05] INFO: Searching portal: "Clever Funding GmbH"
+[2026-02-20T23:10:05] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:10:07] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:10:10] DEBUG: Parsed 1 results (new portal) for "Clever Funding GmbH"
+[2026-02-20T23:11:06] INFO: Fetching details for HRB 98204 at Köln
+[2026-02-20T23:11:06] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:11:08] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:11:11] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:11:13] INFO: clever-funding-gmbh: Saved profile to data/enrichment/clever-funding-gmbh/handelsregister.json
+[2026-02-20T23:11:13] INFO:   -> Found: HRB 98204 at Köln
+[2026-02-20T23:11:13] INFO: Processing Foerderung.Digital (43/79) - score 3
+[2026-02-20T23:11:13] INFO: Processing: Foerderung.Digital (foerderungdigital)
+[2026-02-20T23:12:07] INFO: Searching portal: "Foerderung.Digital" (Hanau)
+[2026-02-20T23:12:07] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:12:09] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:12:11] DEBUG: No result rows found in HTML for "Foerderung.Digital"
+[2026-02-20T23:12:11] INFO: foerderungdigital: No results with city, retrying without city
+[2026-02-20T23:13:08] INFO: Searching portal: "Foerderung.Digital"
+[2026-02-20T23:13:08] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:13:10] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:13:12] DEBUG: Parsed 1 results (new portal) for "Foerderung.Digital"
+[2026-02-20T23:13:12] WARN: foerderungdigital: Company not found in Handelsregister
+[2026-02-20T23:13:12] INFO: foerderungdigital: Saved profile to data/enrichment/foerderungdigital/handelsregister.json
+[2026-02-20T23:13:12] INFO:   -> Not found in register
+[2026-02-20T23:13:12] INFO: Processing prisma consult GmbH (44/79) - score NaN
+[2026-02-20T23:13:12] INFO: Processing: prisma consult GmbH (prisma-consult-gmbh)
+[2026-02-20T23:14:09] INFO: Searching portal: "prisma consult GmbH" (Muelheim an der Ruhr)
+[2026-02-20T23:14:09] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:14:11] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:14:14] DEBUG: No result rows found in HTML for "prisma consult GmbH"
+[2026-02-20T23:14:14] INFO: prisma-consult-gmbh: No results with city, retrying without city
+[2026-02-20T23:15:10] INFO: Searching portal: "prisma consult GmbH"
+[2026-02-20T23:15:10] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:15:11] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:15:15] DEBUG: Parsed 4 results (new portal) for "prisma consult GmbH"
+[2026-02-20T23:16:11] INFO: Fetching details for HRB 804024 at Stuttgart
+[2026-02-20T23:16:11] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:16:12] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:16:16] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:16:18] INFO: prisma-consult-gmbh: Saved profile to data/enrichment/prisma-consult-gmbh/handelsregister.json
+[2026-02-20T23:16:18] INFO:   -> Found: HRB 804024 at Stuttgart
+[2026-02-20T23:16:18] INFO: Processing Cornelius Ober GmbH (45/79) - score 3
+[2026-02-20T23:16:18] INFO: Processing: Cornelius Ober GmbH (cornelius-ober-gmbh)
+[2026-02-20T23:17:12] INFO: Searching portal: "Cornelius Ober GmbH" (Eisenach)
+[2026-02-20T23:17:12] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:17:13] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:17:17] DEBUG: Parsed 1 results (new portal) for "Cornelius Ober GmbH"
+[2026-02-20T23:18:13] INFO: Fetching details for HRB 509431 at Jena
+[2026-02-20T23:18:13] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:18:15] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:18:17] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:18:19] INFO: cornelius-ober-gmbh: Saved profile to data/enrichment/cornelius-ober-gmbh/handelsregister.json
+[2026-02-20T23:18:19] INFO:   -> Found: HRB 509431 at Jena
+[2026-02-20T23:18:19] INFO: Processing RSL GmbH (46/79) - score 3
+[2026-02-20T23:18:19] INFO: Processing: RSL GmbH (rsl-gmbh)
+[2026-02-20T23:19:14] INFO: Searching portal: "RSL GmbH" (Berlin)
+[2026-02-20T23:19:14] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:19:15] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:19:18] DEBUG: Parsed 1 results (new portal) for "RSL GmbH"
+[2026-02-20T23:20:15] INFO: Fetching details for HRB 136344 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T23:20:15] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:20:17] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:20:20] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:20:25] INFO: rsl-gmbh: Saved profile to data/enrichment/rsl-gmbh/handelsregister.json
+[2026-02-20T23:20:25] INFO:   -> Found: HRB 136344 at Berlin District court Berlin (Charlottenburg)
+[2026-02-20T23:20:25] INFO: Processing Euronautik GmbH (47/79) - score NaN
+[2026-02-20T23:20:25] INFO: Processing: Euronautik GmbH (euronautik-gmbh)
+[2026-02-20T23:21:16] INFO: Searching portal: "Euronautik GmbH" (Augsburg)
+[2026-02-20T23:21:16] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:21:18] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:21:21] DEBUG: Parsed 1 results (new portal) for "Euronautik GmbH"
+[2026-02-20T23:22:17] INFO: Fetching details for HRB 23115 at Augsburg
+[2026-02-20T23:22:17] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:22:19] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:22:22] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:22:25] INFO: euronautik-gmbh: Saved profile to data/enrichment/euronautik-gmbh/handelsregister.json
+[2026-02-20T23:22:25] INFO:   -> Found: HRB 23115 at Augsburg
+[2026-02-20T23:22:25] INFO: Processing Masasana GmbH (48/79) - score NaN
+[2026-02-20T23:22:25] INFO: Processing: Masasana GmbH (masasana-gmbh)
+[2026-02-20T23:23:18] INFO: Searching portal: "Masasana GmbH" (Moenchengladbach)
+[2026-02-20T23:23:18] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:23:20] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:23:22] DEBUG: No result rows found in HTML for "Masasana GmbH"
+[2026-02-20T23:23:22] INFO: masasana-gmbh: No results with city, retrying without city
+[2026-02-20T23:24:19] INFO: Searching portal: "Masasana GmbH"
+[2026-02-20T23:24:19] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:24:21] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:24:24] DEBUG: Parsed 1 results (new portal) for "Masasana GmbH"
+[2026-02-20T23:25:20] INFO: Fetching details for HRB 18494 at North Rhine-Westphalia District court Mönchengladbach
+[2026-02-20T23:25:20] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:25:22] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:25:25] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:25:28] INFO: masasana-gmbh: Saved profile to data/enrichment/masasana-gmbh/handelsregister.json
+[2026-02-20T23:25:28] INFO:   -> Found: HRB 18494 at North Rhine-Westphalia District court Mönchengladbach
+[2026-02-20T23:25:28] INFO: Processing Next Strategy AI GmbH (49/79) - score NaN
+[2026-02-20T23:25:28] INFO: Processing: Next Strategy AI GmbH (next-strategy-ai-gmbh)
+[2026-02-20T23:26:21] INFO: Searching portal: "Next Strategy AI GmbH" (Hamburg)
+[2026-02-20T23:26:21] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:26:23] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:26:26] DEBUG: Parsed 1 results (new portal) for "Next Strategy AI GmbH"
+[2026-02-20T23:27:22] INFO: Fetching details for HRB 141193 at Hamburg District court Hamburg
+[2026-02-20T23:27:22] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:27:24] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:27:27] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:27:29] INFO: next-strategy-ai-gmbh: Saved profile to data/enrichment/next-strategy-ai-gmbh/handelsregister.json
+[2026-02-20T23:27:29] INFO:   -> Found: HRB 141193 at Hamburg District court Hamburg
+[2026-02-20T23:27:29] INFO: Processing Heldenrat GmbH (50/79) - score 3
+[2026-02-20T23:27:29] INFO: Processing: Heldenrat GmbH (heldenrat-gmbh)
+[2026-02-20T23:28:23] INFO: Searching portal: "Heldenrat GmbH" (Hamburg)
+[2026-02-20T23:28:23] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:28:25] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:28:28] DEBUG: Parsed 1 results (new portal) for "Heldenrat GmbH"
+[2026-02-20T23:29:24] INFO: Fetching details for HRB 132202 at Hamburg District court Hamburg
+[2026-02-20T23:29:24] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:29:26] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:29:28] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:29:30] INFO: heldenrat-gmbh: Saved profile to data/enrichment/heldenrat-gmbh/handelsregister.json
+[2026-02-20T23:29:30] INFO:   -> Found: HRB 132202 at Hamburg District court Hamburg
+[2026-02-20T23:29:30] INFO: Processing Aidletics GmbH (51/79) - score 3
+[2026-02-20T23:29:30] INFO: Processing: Aidletics GmbH (aidletics-gmbh)
+[2026-02-20T23:30:25] INFO: Searching portal: "Aidletics GmbH" (Hannover)
+[2026-02-20T23:30:25] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:30:27] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:30:30] DEBUG: No result rows found in HTML for "Aidletics GmbH"
+[2026-02-20T23:30:30] INFO: aidletics-gmbh: No results with city, retrying without city
+[2026-02-20T23:31:26] INFO: Searching portal: "Aidletics GmbH"
+[2026-02-20T23:31:26] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:31:28] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:31:32] DEBUG: Parsed 2 results (new portal) for "Aidletics GmbH"
+[2026-02-20T23:32:27] INFO: Fetching details for HRB 225009 at Lower Saxony District court Hannover
+[2026-02-20T23:32:27] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:32:29] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:32:32] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:32:34] INFO: aidletics-gmbh: Saved profile to data/enrichment/aidletics-gmbh/handelsregister.json
+[2026-02-20T23:32:34] INFO:   -> Found: HRB 225009 at Lower Saxony District court Hannover
+[2026-02-20T23:32:34] INFO: Processing Matik GmbH (52/79) - score 3
+[2026-02-20T23:32:34] INFO: Processing: Matik GmbH (matik-gmbh)
+[2026-02-20T23:33:28] INFO: Searching portal: "Matik GmbH" (Bremen)
+[2026-02-20T23:33:28] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:33:30] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:33:33] DEBUG: Parsed 1 results (new portal) for "Matik GmbH"
+[2026-02-20T23:34:29] INFO: Fetching details for HRB 37474 at Bremen
+[2026-02-20T23:34:29] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:34:31] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:34:35] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:34:37] INFO: matik-gmbh: Saved profile to data/enrichment/matik-gmbh/handelsregister.json
+[2026-02-20T23:34:37] INFO:   -> Found: HRB 37474 at Bremen
+[2026-02-20T23:34:37] INFO: Processing Prospert GmbH (53/79) - score 3
+[2026-02-20T23:34:37] INFO: Processing: Prospert GmbH (prospert-gmbh)
+[2026-02-20T23:35:30] INFO: Searching portal: "Prospert GmbH" (Erxleben)
+[2026-02-20T23:35:30] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:35:32] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:35:34] DEBUG: No result rows found in HTML for "Prospert GmbH"
+[2026-02-20T23:35:34] INFO: prospert-gmbh: No results with city, retrying without city
+[2026-02-20T23:36:31] INFO: Searching portal: "Prospert GmbH"
+[2026-02-20T23:36:31] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:36:33] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:36:36] DEBUG: Parsed 1 results (new portal) for "Prospert GmbH"
+[2026-02-20T23:37:32] INFO: Fetching details for HRB 27225 at Stendal
+[2026-02-20T23:37:32] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:37:34] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:37:37] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:37:39] INFO: prospert-gmbh: Saved profile to data/enrichment/prospert-gmbh/handelsregister.json
+[2026-02-20T23:37:39] INFO:   -> Found: HRB 27225 at Stendal
+[2026-02-20T23:37:39] INFO: Processing Weick Consulting GmbH (54/79) - score NaN
+[2026-02-20T23:37:39] INFO: Processing: Weick Consulting GmbH (weick-consulting-gmbh)
+[2026-02-20T23:38:33] INFO: Searching portal: "Weick Consulting GmbH" (Ladenburg)
+[2026-02-20T23:38:33] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:38:34] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:38:37] DEBUG: Parsed 1 results (new portal) for "Weick Consulting GmbH"
+[2026-02-20T23:39:34] INFO: Fetching details for HRB 723572 at Baden-Württemberg District court Mannheim
+[2026-02-20T23:39:34] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:39:36] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:39:38] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:39:40] INFO: weick-consulting-gmbh: Saved profile to data/enrichment/weick-consulting-gmbh/handelsregister.json
+[2026-02-20T23:39:40] INFO:   -> Found: HRB 723572 at Baden-Württemberg District court Mannheim
+[2026-02-20T23:39:40] INFO: Processing SBK Unternehmensberatung GmbH & Co. KG (55/79) - score NaN
+[2026-02-20T23:39:40] INFO: Processing: SBK Unternehmensberatung GmbH & Co. KG (sbk-unternehmensberatung-gmbh-and-co-kg)
+[2026-02-20T23:40:35] INFO: Searching portal: "SBK Unternehmensberatung GmbH & Co. KG" (Augsburg)
+[2026-02-20T23:40:35] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:40:36] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:40:39] DEBUG: Parsed 1 results (new portal) for "SBK Unternehmensberatung GmbH & Co. KG"
+[2026-02-20T23:40:39] INFO: sbk-unternehmensberatung-gmbh-and-co-kg: GmbH & Co. KG - also searching for GmbH entity: "SBK Unternehmensberatung GmbH"
+[2026-02-20T23:41:36] INFO: Searching portal: "SBK Unternehmensberatung GmbH" (Augsburg)
+[2026-02-20T23:41:36] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:41:38] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:41:41] DEBUG: Parsed 1 results (new portal) for "SBK Unternehmensberatung GmbH"
+[2026-02-20T23:42:37] INFO: Fetching details for HRA 19092 at Augsburg
+[2026-02-20T23:42:37] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:42:38] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:42:41] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:42:51] INFO: sbk-unternehmensberatung-gmbh-and-co-kg: Saved profile to data/enrichment/sbk-unternehmensberatung-gmbh-and-co-kg/handelsregister.json
+[2026-02-20T23:42:51] INFO:   -> Found: HRA 19092 at Augsburg
+[2026-02-20T23:42:51] INFO: Processing Foerdermittelgesellschaft Mittelstand GmbH (56/79) - score NaN
+[2026-02-20T23:42:51] INFO: Processing: Foerdermittelgesellschaft Mittelstand GmbH (foerdermittelgesellschaft-mittelstand-gmbh)
+[2026-02-20T23:43:38] INFO: Searching portal: "Foerdermittelgesellschaft Mittelstand GmbH" (Luedenscheid)
+[2026-02-20T23:43:38] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:43:39] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:43:42] DEBUG: No result rows found in HTML for "Foerdermittelgesellschaft Mittelstand GmbH"
+[2026-02-20T23:43:42] INFO: foerdermittelgesellschaft-mittelstand-gmbh: No results with city, retrying without city
+[2026-02-20T23:44:39] INFO: Searching portal: "Foerdermittelgesellschaft Mittelstand GmbH"
+[2026-02-20T23:44:39] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:44:40] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:44:43] DEBUG: Parsed 1 results (new portal) for "Foerdermittelgesellschaft Mittelstand GmbH"
+[2026-02-20T23:45:40] INFO: Fetching details for HRB 10058 at North Rhine-Westphalia District court Iserlohn
+[2026-02-20T23:45:40] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:45:41] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:45:44] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:45:46] INFO: foerdermittelgesellschaft-mittelstand-gmbh: Saved profile to data/enrichment/foerdermittelgesellschaft-mittelstand-gmbh/handelsregister.json
+[2026-02-20T23:45:46] INFO:   -> Found: HRB 10058 at North Rhine-Westphalia District court Iserlohn
+[2026-02-20T23:45:46] INFO: Processing EE-Experten GmbH (57/79) - score NaN
+[2026-02-20T23:45:46] INFO: Processing: EE-Experten GmbH (ee-experten-gmbh)
+[2026-02-20T23:46:41] INFO: Searching portal: "EE-Experten GmbH" (Stuttgart)
+[2026-02-20T23:46:41] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:46:42] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:46:45] DEBUG: Parsed 1 results (new portal) for "EE-Experten GmbH"
+[2026-02-20T23:47:42] INFO: Fetching details for HRB 728245 at Freiburg
+[2026-02-20T23:47:42] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:47:44] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:47:46] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:47:48] INFO: ee-experten-gmbh: Saved profile to data/enrichment/ee-experten-gmbh/handelsregister.json
+[2026-02-20T23:47:48] INFO:   -> Found: HRB 728245 at Freiburg
+[2026-02-20T23:47:48] INFO: Processing Alphanauten GmbH & Co. KG (58/79) - score NaN
+[2026-02-20T23:47:48] INFO: Processing: Alphanauten GmbH & Co. KG (alphanauten-gmbh-and-co-kg)
+[2026-02-20T23:48:43] INFO: Searching portal: "Alphanauten GmbH & Co. KG" (Unna)
+[2026-02-20T23:48:43] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:48:44] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:48:47] DEBUG: Parsed 2 results (new portal) for "Alphanauten GmbH & Co. KG"
+[2026-02-20T23:48:47] INFO: alphanauten-gmbh-and-co-kg: GmbH & Co. KG - also searching for GmbH entity: "Alphanauten GmbH"
+[2026-02-20T23:49:44] INFO: Searching portal: "Alphanauten GmbH" (Unna)
+[2026-02-20T23:49:44] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:49:46] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:49:49] DEBUG: Parsed 2 results (new portal) for "Alphanauten GmbH"
+[2026-02-20T23:50:45] INFO: Fetching details for HRA 4052 at North Rhine-Westphalia District court Hamm
+[2026-02-20T23:50:45] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:50:47] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:50:50] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:50:52] INFO: alphanauten-gmbh-and-co-kg: Saved profile to data/enrichment/alphanauten-gmbh-and-co-kg/handelsregister.json
+[2026-02-20T23:50:52] INFO:   -> Found: HRA 4052 at North Rhine-Westphalia District court Hamm
+[2026-02-20T23:50:52] INFO: Processing ATI Kueste GmbH (59/79) - score 3
+[2026-02-20T23:50:52] INFO: Processing: ATI Kueste GmbH (ati-kueste-gmbh)
+[2026-02-20T23:51:46] INFO: Searching portal: "ATI Kueste GmbH" (Rostock)
+[2026-02-20T23:51:46] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:51:47] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:51:50] DEBUG: Parsed 1 results (new portal) for "ATI Kueste GmbH"
+[2026-02-20T23:51:50] INFO: ati-kueste-gmbh: No match, retrying with partial name: "ATI Kueste"
+[2026-02-20T23:52:47] INFO: Searching portal: "ATI Kueste" (Rostock)
+[2026-02-20T23:52:47] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:52:49] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:53:20] WARN: Timeout waiting for search results for "ATI Kueste"
+[2026-02-20T23:53:20] WARN: ati-kueste-gmbh: Company not found in Handelsregister
+[2026-02-20T23:53:20] INFO: ati-kueste-gmbh: Saved profile to data/enrichment/ati-kueste-gmbh/handelsregister.json
+[2026-02-20T23:53:20] INFO:   -> Not found in register
+[2026-02-20T23:53:20] INFO: Processing GrantPerfect (60/79) - score NaN
+[2026-02-20T23:53:20] INFO: Processing: GrantPerfect (grantperfect)
+[2026-02-20T23:53:20] INFO: grantperfect: GbR legal form - attempting search but may not be registered
+[2026-02-20T23:53:48] INFO: Searching portal: "GrantPerfect" (Hannover)
+[2026-02-20T23:53:48] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:53:50] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:53:53] DEBUG: No result rows found in HTML for "GrantPerfect"
+[2026-02-20T23:53:53] INFO: grantperfect: No results with city, retrying without city
+[2026-02-20T23:54:49] INFO: Searching portal: "GrantPerfect"
+[2026-02-20T23:54:49] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:54:51] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:54:53] DEBUG: No result rows found in HTML for "GrantPerfect"
+[2026-02-20T23:54:53] INFO: grantperfect: GbR not found in register (may be unregistered, normal for GbR)
+[2026-02-20T23:54:53] INFO: grantperfect: Saved profile to data/enrichment/grantperfect/handelsregister.json
+[2026-02-20T23:54:53] INFO:   -> Not registered (GbR or unregistered)
+[2026-02-20T23:54:53] INFO: Processing Ellipsis GmbH (61/79) - score 2
+[2026-02-20T23:54:53] INFO: Processing: Ellipsis GmbH (ellipsis-gmbh)
+[2026-02-20T23:55:50] INFO: Searching portal: "Ellipsis GmbH" (Dresden/Erfurt)
+[2026-02-20T23:55:50] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:55:52] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:55:54] DEBUG: No result rows found in HTML for "Ellipsis GmbH"
+[2026-02-20T23:55:54] INFO: ellipsis-gmbh: No results with city, retrying without city
+[2026-02-20T23:56:51] INFO: Searching portal: "Ellipsis GmbH"
+[2026-02-20T23:56:51] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:56:53] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:56:56] DEBUG: No result rows found in HTML for "Ellipsis GmbH"
+[2026-02-20T23:56:56] WARN: ellipsis-gmbh: Company not found in Handelsregister
+[2026-02-20T23:56:56] INFO: ellipsis-gmbh: Saved profile to data/enrichment/ellipsis-gmbh/handelsregister.json
+[2026-02-20T23:56:56] INFO:   -> Not found in register
+[2026-02-20T23:56:56] INFO: Processing EZN Erfinderzentrum Norddeutschland GmbH (62/79) - score 2
+[2026-02-20T23:56:56] INFO: Processing: EZN Erfinderzentrum Norddeutschland GmbH (ezn-erfinderzentrum-norddeutschland-gmbh)
+[2026-02-20T23:57:52] INFO: Searching portal: "EZN Erfinderzentrum Norddeutschland GmbH" (Hannover)
+[2026-02-20T23:57:52] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:57:54] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:57:57] DEBUG: Parsed 1 results (new portal) for "EZN Erfinderzentrum Norddeutschland GmbH"
+[2026-02-20T23:58:53] INFO: Fetching details for HRB 2655 at Lower Saxony District court Hannover
+[2026-02-20T23:58:53] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:58:55] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:58:57] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-20T23:58:59] INFO: ezn-erfinderzentrum-norddeutschland-gmbh: Saved profile to data/enrichment/ezn-erfinderzentrum-norddeutschland-gmbh/handelsregister.json
+[2026-02-20T23:58:59] INFO:   -> Found: HRB 2655 at Lower Saxony District court Hannover
+[2026-02-20T23:58:59] INFO: Processing ECOHANS Foerdermittelexperten GmbH (63/79) - score NaN
+[2026-02-20T23:58:59] INFO: Processing: ECOHANS Foerdermittelexperten GmbH (ecohans-foerdermittelexperten-gmbh)
+[2026-02-20T23:59:54] INFO: Searching portal: "ECOHANS Foerdermittelexperten GmbH" (Berlin/Mainz)
+[2026-02-20T23:59:54] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-20T23:59:56] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-20T23:59:58] DEBUG: No result rows found in HTML for "ECOHANS Foerdermittelexperten GmbH"
+[2026-02-20T23:59:58] INFO: ecohans-foerdermittelexperten-gmbh: No results with city, retrying without city
+[2026-02-21T00:00:55] INFO: Searching portal: "ECOHANS Foerdermittelexperten GmbH"
+[2026-02-21T00:00:55] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T00:00:57] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T00:00:59] DEBUG: No result rows found in HTML for "ECOHANS Foerdermittelexperten GmbH"
+[2026-02-21T00:00:59] INFO: ecohans-foerdermittelexperten-gmbh: No match, retrying with partial name: "ECOHANS Foerdermittelexperten"
+[2026-02-21T00:01:56] INFO: Searching portal: "ECOHANS Foerdermittelexperten" (Berlin/Mainz)
+[2026-02-21T00:01:56] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T00:01:57] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T00:11:08] WARN: Could not find keyword input field for "ECOHANS Foerdermittelexperten"
+[2026-02-21T00:11:08] WARN: ecohans-foerdermittelexperten-gmbh: Company not found in Handelsregister
+[2026-02-21T00:11:08] INFO: ecohans-foerdermittelexperten-gmbh: Saved profile to data/enrichment/ecohans-foerdermittelexperten-gmbh/handelsregister.json
+[2026-02-21T00:11:08] INFO:   -> Not found in register
+[2026-02-21T00:11:08] INFO: Processing Deutsche Foerdermittel Agentur GmbH (64/79) - score 2
+[2026-02-21T00:11:08] INFO: Processing: Deutsche Foerdermittel Agentur GmbH (deutsche-foerdermittel-agentur-gmbh)
+[2026-02-21T00:11:08] INFO: Searching portal: "Deutsche Foerdermittel Agentur GmbH" (Duisburg)
+[2026-02-21T00:11:08] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T00:11:10] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T00:20:20] WARN: Could not find keyword input field for "Deutsche Foerdermittel Agentur GmbH"
+[2026-02-21T00:20:20] INFO: deutsche-foerdermittel-agentur-gmbh: No results with city, retrying without city
+[2026-02-21T00:20:20] INFO: Searching portal: "Deutsche Foerdermittel Agentur GmbH"
+[2026-02-21T00:20:20] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T00:20:21] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T00:29:32] WARN: Could not find keyword input field for "Deutsche Foerdermittel Agentur GmbH"
+[2026-02-21T00:29:32] INFO: deutsche-foerdermittel-agentur-gmbh: No match, retrying with partial name: "Deutsche Foerdermittel Agentur"
+[2026-02-21T00:29:32] INFO: Searching portal: "Deutsche Foerdermittel Agentur" (Duisburg)
+[2026-02-21T00:29:32] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T00:29:33] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T00:38:44] WARN: Could not find keyword input field for "Deutsche Foerdermittel Agentur"
+[2026-02-21T00:38:44] WARN: deutsche-foerdermittel-agentur-gmbh: Company not found in Handelsregister
+[2026-02-21T00:38:44] INFO: deutsche-foerdermittel-agentur-gmbh: Saved profile to data/enrichment/deutsche-foerdermittel-agentur-gmbh/handelsregister.json
+[2026-02-21T00:38:44] INFO:   -> Not found in register
+[2026-02-21T00:38:44] INFO: Processing Rockstein Consulting GmbH (65/79) - score NaN
+[2026-02-21T00:38:44] INFO: Processing: Rockstein Consulting GmbH (rockstein-consulting-gmbh)
+[2026-02-21T00:38:44] INFO: Searching portal: "Rockstein Consulting GmbH" (Monheim am Rhein)
+[2026-02-21T00:38:44] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T00:38:45] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T00:47:56] WARN: Could not find keyword input field for "Rockstein Consulting GmbH"
+[2026-02-21T00:47:56] INFO: rockstein-consulting-gmbh: No results with city, retrying without city
+[2026-02-21T00:47:56] INFO: Searching portal: "Rockstein Consulting GmbH"
+[2026-02-21T00:47:56] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T00:47:57] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T00:57:07] WARN: Could not find keyword input field for "Rockstein Consulting GmbH"
+[2026-02-21T00:57:07] INFO: rockstein-consulting-gmbh: No match, retrying with partial name: "Rockstein Consulting"
+[2026-02-21T00:57:07] INFO: Searching portal: "Rockstein Consulting" (Monheim am Rhein)
+[2026-02-21T00:57:07] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T00:57:09] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T01:06:20] WARN: Could not find keyword input field for "Rockstein Consulting"
+[2026-02-21T01:06:20] WARN: rockstein-consulting-gmbh: Company not found in Handelsregister
+[2026-02-21T01:06:20] INFO: rockstein-consulting-gmbh: Saved profile to data/enrichment/rockstein-consulting-gmbh/handelsregister.json
+[2026-02-21T01:06:20] INFO:   -> Not found in register
+[2026-02-21T01:06:20] INFO: Processing Unique United GmbH (66/79) - score NaN
+[2026-02-21T01:06:20] INFO: Processing: Unique United GmbH (unique-united-gmbh)
+[2026-02-21T01:06:20] INFO: Searching portal: "Unique United GmbH" (Neuss)
+[2026-02-21T01:06:20] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T01:06:21] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T01:15:32] WARN: Could not find keyword input field for "Unique United GmbH"
+[2026-02-21T01:15:32] INFO: unique-united-gmbh: No results with city, retrying without city
+[2026-02-21T01:15:32] INFO: Searching portal: "Unique United GmbH"
+[2026-02-21T01:15:32] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T01:15:34] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T01:24:44] WARN: Could not find keyword input field for "Unique United GmbH"
+[2026-02-21T01:24:44] INFO: unique-united-gmbh: No match, retrying with partial name: "Unique United"
+[2026-02-21T01:24:44] INFO: Searching portal: "Unique United" (Neuss)
+[2026-02-21T01:24:44] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T01:24:46] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T01:33:57] WARN: Could not find keyword input field for "Unique United"
+[2026-02-21T01:33:57] WARN: unique-united-gmbh: Company not found in Handelsregister
+[2026-02-21T01:33:57] INFO: unique-united-gmbh: Saved profile to data/enrichment/unique-united-gmbh/handelsregister.json
+[2026-02-21T01:33:57] INFO:   -> Not found in register
+[2026-02-21T01:33:57] INFO: Processing Foerdermittel Wegbereiter UG (67/79) - score 2
+[2026-02-21T01:33:57] INFO: Processing: Foerdermittel Wegbereiter UG (foerdermittel-wegbereiter-ug)
+[2026-02-21T01:33:57] INFO: Searching portal: "Foerdermittel Wegbereiter UG" (Ludwigsfelde)
+[2026-02-21T01:33:57] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T01:33:59] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T01:43:10] WARN: Could not find keyword input field for "Foerdermittel Wegbereiter UG"
+[2026-02-21T01:43:10] INFO: foerdermittel-wegbereiter-ug: No results with city, retrying without city
+[2026-02-21T01:43:10] INFO: Searching portal: "Foerdermittel Wegbereiter UG"
+[2026-02-21T01:43:10] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T01:43:11] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T01:52:22] WARN: Could not find keyword input field for "Foerdermittel Wegbereiter UG"
+[2026-02-21T01:52:22] INFO: foerdermittel-wegbereiter-ug: No match, retrying with partial name: "Foerdermittel Wegbereiter"
+[2026-02-21T01:52:22] INFO: Searching portal: "Foerdermittel Wegbereiter" (Ludwigsfelde)
+[2026-02-21T01:52:22] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T01:52:23] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:01:34] WARN: Could not find keyword input field for "Foerdermittel Wegbereiter"
+[2026-02-21T02:01:34] WARN: foerdermittel-wegbereiter-ug: Company not found in Handelsregister
+[2026-02-21T02:01:34] INFO: foerdermittel-wegbereiter-ug: Saved profile to data/enrichment/foerdermittel-wegbereiter-ug/handelsregister.json
+[2026-02-21T02:01:34] INFO:   -> Not found in register
+[2026-02-21T02:01:34] INFO: Processing bata Consulting GmbH (68/79) - score NaN
+[2026-02-21T02:01:34] INFO: Processing: bata Consulting GmbH (bata-consulting-gmbh)
+[2026-02-21T02:01:34] INFO: Searching portal: "bata Consulting GmbH" (Muelheim an der Ruhr)
+[2026-02-21T02:01:34] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:01:35] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:10:46] WARN: Could not find keyword input field for "bata Consulting GmbH"
+[2026-02-21T02:10:46] INFO: bata-consulting-gmbh: No results with city, retrying without city
+[2026-02-21T02:10:46] INFO: Searching portal: "bata Consulting GmbH"
+[2026-02-21T02:10:46] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:10:48] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:19:26] WARN: Could not find keyword input field for "bata Consulting GmbH"
+[2026-02-21T02:20:01] INFO: === Phase 6: Registry Foundation - Starting ===
+[2026-02-21T02:20:01] INFO: Reading companies from data/acquisition_targets.csv
+[2026-02-21T02:20:01] INFO: Loaded 79 companies
+[2026-02-21T02:20:01] INFO: _index.json written with 79 entries
+[2026-02-21T02:20:01] INFO: Skipping feder consulting GmbH (1/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping foerderbar GmbH Die Foerdermittelmanufaktur (2/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping InnoCoding GmbH (3/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Deutsche Foerdermittelberatung Steidele GmbH (4/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping encadi GmbH (5/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping emcra GmbH (6/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping IWS Innovations- und Wissensstrategien GmbH (7/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Subventa GmbH (8/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping BUSE GmbH (9/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping avalia GmbH & Co. KG (10/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping EureCons Foerderagentur GmbH (11/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping EUFRAK-EuroConsults Berlin GmbH (12/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping CMP Financial Engineers GmbH & Co. KG (13/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping GEWI GmbH & Co. KG (14/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping SubVentCon GmbH (15/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Das Foerdercafe / Dr. Kakuschke & Partner AG (16/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Foerderlotse (Schmotz & Pichert Partnerschaft) (17/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Simpact GmbH (18/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping ATeNe GmbH (19/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Consedo Consulting GmbH (20/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Nuviu Unternehmensberatung GmbH (21/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Hentschel Foerdermittelberatung GmbH (22/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping WertPlus-Consulting GmbH & Co. KG (23/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Die Zukunftsgestalter GmbH (24/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Agentur Zielgenau GmbH (25/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping GO Business GmbH (26/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Wider Sense GmbH (27/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Foerdermittel-Vergleich.de (KI-Foerderscott) (28/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Foerder-Kompass (29/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Busuttil & Company GmbH (30/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping FirstBlue GmbH (31/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Schaffer & Collegen GmbH (32/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Die Geldfinder GmbH (33/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Zentrum fuer Mittelstandsberatung GmbH (34/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping WABECO Foerdermittelberatung (35/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Haberland Beratungs GmbH (36/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping GPM GmbH (37/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Foerdermittel Plus GmbH (38/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping MWB Wirtschaftsberatung GmbH (39/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping LMP Foerdermittel Deutschland GmbH (40/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Startpunkt Consulting GmbH (41/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Clever Funding GmbH (42/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Foerderung.Digital (43/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping prisma consult GmbH (44/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Cornelius Ober GmbH (45/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping RSL GmbH (46/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Euronautik GmbH (47/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Masasana GmbH (48/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Next Strategy AI GmbH (49/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Heldenrat GmbH (50/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Aidletics GmbH (51/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Matik GmbH (52/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Prospert GmbH (53/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Weick Consulting GmbH (54/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping SBK Unternehmensberatung GmbH & Co. KG (55/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Foerdermittelgesellschaft Mittelstand GmbH (56/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping EE-Experten GmbH (57/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Alphanauten GmbH & Co. KG (58/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping ATI Kueste GmbH (59/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping GrantPerfect (60/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Ellipsis GmbH (61/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping EZN Erfinderzentrum Norddeutschland GmbH (62/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping ECOHANS Foerdermittelexperten GmbH (63/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Deutsche Foerdermittel Agentur GmbH (64/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Rockstein Consulting GmbH (65/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Unique United GmbH (66/79) - already processed
+[2026-02-21T02:20:01] INFO: Skipping Foerdermittel Wegbereiter UG (67/79) - already processed
+[2026-02-21T02:20:01] INFO: Processing bata Consulting GmbH (68/79) - score NaN
+[2026-02-21T02:20:01] INFO: Processing: bata Consulting GmbH (bata-consulting-gmbh)
+[2026-02-21T02:20:01] INFO: Searching portal: "bata Consulting GmbH" (Muelheim an der Ruhr)
+[2026-02-21T02:20:01] INFO: Launching Puppeteer browser
+[2026-02-21T02:20:02] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:20:04] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:25:56] WARN: Could not find keyword input field for "bata Consulting GmbH"
+[2026-02-21T02:26:32] INFO: === Phase 6: Registry Foundation - Starting ===
+[2026-02-21T02:26:32] INFO: Reading companies from data/acquisition_targets.csv
+[2026-02-21T02:26:32] INFO: Loaded 79 companies
+[2026-02-21T02:26:32] INFO: _index.json written with 79 entries
+[2026-02-21T02:26:32] INFO: Skipping feder consulting GmbH (1/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping foerderbar GmbH Die Foerdermittelmanufaktur (2/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping InnoCoding GmbH (3/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Deutsche Foerdermittelberatung Steidele GmbH (4/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping encadi GmbH (5/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping emcra GmbH (6/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping IWS Innovations- und Wissensstrategien GmbH (7/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Subventa GmbH (8/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping BUSE GmbH (9/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping avalia GmbH & Co. KG (10/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping EureCons Foerderagentur GmbH (11/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping EUFRAK-EuroConsults Berlin GmbH (12/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping CMP Financial Engineers GmbH & Co. KG (13/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping GEWI GmbH & Co. KG (14/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping SubVentCon GmbH (15/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Das Foerdercafe / Dr. Kakuschke & Partner AG (16/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Foerderlotse (Schmotz & Pichert Partnerschaft) (17/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Simpact GmbH (18/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping ATeNe GmbH (19/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Consedo Consulting GmbH (20/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Nuviu Unternehmensberatung GmbH (21/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Hentschel Foerdermittelberatung GmbH (22/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping WertPlus-Consulting GmbH & Co. KG (23/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Die Zukunftsgestalter GmbH (24/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Agentur Zielgenau GmbH (25/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping GO Business GmbH (26/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Wider Sense GmbH (27/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Foerdermittel-Vergleich.de (KI-Foerderscott) (28/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Foerder-Kompass (29/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Busuttil & Company GmbH (30/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping FirstBlue GmbH (31/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Schaffer & Collegen GmbH (32/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Die Geldfinder GmbH (33/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Zentrum fuer Mittelstandsberatung GmbH (34/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping WABECO Foerdermittelberatung (35/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Haberland Beratungs GmbH (36/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping GPM GmbH (37/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Foerdermittel Plus GmbH (38/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping MWB Wirtschaftsberatung GmbH (39/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping LMP Foerdermittel Deutschland GmbH (40/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Startpunkt Consulting GmbH (41/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Clever Funding GmbH (42/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Foerderung.Digital (43/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping prisma consult GmbH (44/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Cornelius Ober GmbH (45/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping RSL GmbH (46/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Euronautik GmbH (47/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Masasana GmbH (48/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Next Strategy AI GmbH (49/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Heldenrat GmbH (50/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Aidletics GmbH (51/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Matik GmbH (52/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Prospert GmbH (53/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Weick Consulting GmbH (54/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping SBK Unternehmensberatung GmbH & Co. KG (55/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Foerdermittelgesellschaft Mittelstand GmbH (56/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping EE-Experten GmbH (57/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Alphanauten GmbH & Co. KG (58/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping ATI Kueste GmbH (59/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping GrantPerfect (60/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Ellipsis GmbH (61/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping EZN Erfinderzentrum Norddeutschland GmbH (62/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping ECOHANS Foerdermittelexperten GmbH (63/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Deutsche Foerdermittel Agentur GmbH (64/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Rockstein Consulting GmbH (65/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Unique United GmbH (66/79) - already processed
+[2026-02-21T02:26:32] INFO: Skipping Foerdermittel Wegbereiter UG (67/79) - already processed
+[2026-02-21T02:26:32] INFO: Processing bata Consulting GmbH (68/79) - score NaN
+[2026-02-21T02:26:32] INFO: Processing: bata Consulting GmbH (bata-consulting-gmbh)
+[2026-02-21T02:26:32] INFO: Searching portal: "bata Consulting GmbH" (Muelheim an der Ruhr)
+[2026-02-21T02:26:32] INFO: Launching Puppeteer browser
+[2026-02-21T02:26:32] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:26:34] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:29:23] WARN: Could not find keyword input field for "bata Consulting GmbH"
+[2026-02-21T02:30:26] INFO: === Phase 6: Registry Foundation - Starting ===
+[2026-02-21T02:30:26] INFO: Reading companies from data/acquisition_targets.csv
+[2026-02-21T02:30:26] INFO: Loaded 79 companies
+[2026-02-21T02:30:26] INFO: _index.json written with 79 entries
+[2026-02-21T02:30:26] INFO: Skipping feder consulting GmbH (1/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping foerderbar GmbH Die Foerdermittelmanufaktur (2/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping InnoCoding GmbH (3/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Deutsche Foerdermittelberatung Steidele GmbH (4/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping encadi GmbH (5/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping emcra GmbH (6/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping IWS Innovations- und Wissensstrategien GmbH (7/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Subventa GmbH (8/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping BUSE GmbH (9/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping avalia GmbH & Co. KG (10/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping EureCons Foerderagentur GmbH (11/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping EUFRAK-EuroConsults Berlin GmbH (12/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping CMP Financial Engineers GmbH & Co. KG (13/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping GEWI GmbH & Co. KG (14/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping SubVentCon GmbH (15/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Das Foerdercafe / Dr. Kakuschke & Partner AG (16/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Foerderlotse (Schmotz & Pichert Partnerschaft) (17/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Simpact GmbH (18/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping ATeNe GmbH (19/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Consedo Consulting GmbH (20/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Nuviu Unternehmensberatung GmbH (21/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Hentschel Foerdermittelberatung GmbH (22/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping WertPlus-Consulting GmbH & Co. KG (23/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Die Zukunftsgestalter GmbH (24/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Agentur Zielgenau GmbH (25/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping GO Business GmbH (26/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Wider Sense GmbH (27/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Foerdermittel-Vergleich.de (KI-Foerderscott) (28/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Foerder-Kompass (29/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Busuttil & Company GmbH (30/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping FirstBlue GmbH (31/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Schaffer & Collegen GmbH (32/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Die Geldfinder GmbH (33/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Zentrum fuer Mittelstandsberatung GmbH (34/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping WABECO Foerdermittelberatung (35/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Haberland Beratungs GmbH (36/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping GPM GmbH (37/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Foerdermittel Plus GmbH (38/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping MWB Wirtschaftsberatung GmbH (39/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping LMP Foerdermittel Deutschland GmbH (40/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Startpunkt Consulting GmbH (41/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Clever Funding GmbH (42/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Foerderung.Digital (43/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping prisma consult GmbH (44/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Cornelius Ober GmbH (45/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping RSL GmbH (46/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Euronautik GmbH (47/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Masasana GmbH (48/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Next Strategy AI GmbH (49/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Heldenrat GmbH (50/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Aidletics GmbH (51/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Matik GmbH (52/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Prospert GmbH (53/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Weick Consulting GmbH (54/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping SBK Unternehmensberatung GmbH & Co. KG (55/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Foerdermittelgesellschaft Mittelstand GmbH (56/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping EE-Experten GmbH (57/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Alphanauten GmbH & Co. KG (58/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping ATI Kueste GmbH (59/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping GrantPerfect (60/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Ellipsis GmbH (61/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping EZN Erfinderzentrum Norddeutschland GmbH (62/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping ECOHANS Foerdermittelexperten GmbH (63/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Deutsche Foerdermittel Agentur GmbH (64/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Rockstein Consulting GmbH (65/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Unique United GmbH (66/79) - already processed
+[2026-02-21T02:30:26] INFO: Skipping Foerdermittel Wegbereiter UG (67/79) - already processed
+[2026-02-21T02:30:26] INFO: Processing bata Consulting GmbH (68/79) - score NaN
+[2026-02-21T02:30:26] INFO: Processing: bata Consulting GmbH (bata-consulting-gmbh)
+[2026-02-21T02:30:26] INFO: Searching portal: "bata Consulting GmbH" (Muelheim an der Ruhr)
+[2026-02-21T02:30:26] INFO: Launching Puppeteer browser
+[2026-02-21T02:30:27] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:30:29] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:32:58] WARN: Could not find keyword input field for "bata Consulting GmbH"
+[2026-02-21T02:33:55] INFO: === Phase 6: Registry Foundation - Starting ===
+[2026-02-21T02:33:55] INFO: Reading companies from data/acquisition_targets.csv
+[2026-02-21T02:33:55] INFO: Loaded 79 companies
+[2026-02-21T02:33:55] INFO: _index.json written with 79 entries
+[2026-02-21T02:33:55] INFO: Skipping feder consulting GmbH (1/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping foerderbar GmbH Die Foerdermittelmanufaktur (2/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping InnoCoding GmbH (3/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Deutsche Foerdermittelberatung Steidele GmbH (4/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping encadi GmbH (5/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping emcra GmbH (6/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping IWS Innovations- und Wissensstrategien GmbH (7/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Subventa GmbH (8/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping BUSE GmbH (9/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping avalia GmbH & Co. KG (10/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping EureCons Foerderagentur GmbH (11/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping EUFRAK-EuroConsults Berlin GmbH (12/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping CMP Financial Engineers GmbH & Co. KG (13/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping GEWI GmbH & Co. KG (14/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping SubVentCon GmbH (15/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Das Foerdercafe / Dr. Kakuschke & Partner AG (16/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Foerderlotse (Schmotz & Pichert Partnerschaft) (17/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Simpact GmbH (18/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping ATeNe GmbH (19/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Consedo Consulting GmbH (20/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Nuviu Unternehmensberatung GmbH (21/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Hentschel Foerdermittelberatung GmbH (22/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping WertPlus-Consulting GmbH & Co. KG (23/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Die Zukunftsgestalter GmbH (24/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Agentur Zielgenau GmbH (25/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping GO Business GmbH (26/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Wider Sense GmbH (27/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Foerdermittel-Vergleich.de (KI-Foerderscott) (28/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Foerder-Kompass (29/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Busuttil & Company GmbH (30/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping FirstBlue GmbH (31/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Schaffer & Collegen GmbH (32/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Die Geldfinder GmbH (33/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Zentrum fuer Mittelstandsberatung GmbH (34/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping WABECO Foerdermittelberatung (35/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Haberland Beratungs GmbH (36/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping GPM GmbH (37/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Foerdermittel Plus GmbH (38/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping MWB Wirtschaftsberatung GmbH (39/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping LMP Foerdermittel Deutschland GmbH (40/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Startpunkt Consulting GmbH (41/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Clever Funding GmbH (42/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Foerderung.Digital (43/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping prisma consult GmbH (44/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Cornelius Ober GmbH (45/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping RSL GmbH (46/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Euronautik GmbH (47/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Masasana GmbH (48/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Next Strategy AI GmbH (49/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Heldenrat GmbH (50/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Aidletics GmbH (51/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Matik GmbH (52/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Prospert GmbH (53/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Weick Consulting GmbH (54/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping SBK Unternehmensberatung GmbH & Co. KG (55/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Foerdermittelgesellschaft Mittelstand GmbH (56/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping EE-Experten GmbH (57/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Alphanauten GmbH & Co. KG (58/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping ATI Kueste GmbH (59/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping GrantPerfect (60/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Ellipsis GmbH (61/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping EZN Erfinderzentrum Norddeutschland GmbH (62/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping ECOHANS Foerdermittelexperten GmbH (63/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Deutsche Foerdermittel Agentur GmbH (64/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Rockstein Consulting GmbH (65/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Unique United GmbH (66/79) - already processed
+[2026-02-21T02:33:55] INFO: Skipping Foerdermittel Wegbereiter UG (67/79) - already processed
+[2026-02-21T02:33:55] INFO: Processing bata Consulting GmbH (68/79) - score NaN
+[2026-02-21T02:33:55] INFO: Processing: bata Consulting GmbH (bata-consulting-gmbh)
+[2026-02-21T02:33:55] INFO: Searching portal: "bata Consulting GmbH" (Muelheim an der Ruhr)
+[2026-02-21T02:33:55] INFO: Launching Puppeteer browser
+[2026-02-21T02:33:55] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:33:59] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:36:33] WARN: Could not find keyword input field for "bata Consulting GmbH"
+[2026-02-21T02:48:17] INFO: === Phase 6: Registry Foundation - Starting ===
+[2026-02-21T02:48:17] INFO: Reading companies from data/acquisition_targets.csv
+[2026-02-21T02:48:17] INFO: Loaded 79 companies
+[2026-02-21T02:48:17] INFO: _index.json written with 79 entries
+[2026-02-21T02:48:17] INFO: Skipping feder consulting GmbH (1/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping foerderbar GmbH Die Foerdermittelmanufaktur (2/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping InnoCoding GmbH (3/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Deutsche Foerdermittelberatung Steidele GmbH (4/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping encadi GmbH (5/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping emcra GmbH (6/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping IWS Innovations- und Wissensstrategien GmbH (7/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Subventa GmbH (8/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping BUSE GmbH (9/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping avalia GmbH & Co. KG (10/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping EureCons Foerderagentur GmbH (11/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping EUFRAK-EuroConsults Berlin GmbH (12/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping CMP Financial Engineers GmbH & Co. KG (13/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping GEWI GmbH & Co. KG (14/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping SubVentCon GmbH (15/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Das Foerdercafe / Dr. Kakuschke & Partner AG (16/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Foerderlotse (Schmotz & Pichert Partnerschaft) (17/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Simpact GmbH (18/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping ATeNe GmbH (19/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Consedo Consulting GmbH (20/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Nuviu Unternehmensberatung GmbH (21/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Hentschel Foerdermittelberatung GmbH (22/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping WertPlus-Consulting GmbH & Co. KG (23/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Die Zukunftsgestalter GmbH (24/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Agentur Zielgenau GmbH (25/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping GO Business GmbH (26/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Wider Sense GmbH (27/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Foerdermittel-Vergleich.de (KI-Foerderscott) (28/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Foerder-Kompass (29/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Busuttil & Company GmbH (30/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping FirstBlue GmbH (31/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Schaffer & Collegen GmbH (32/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Die Geldfinder GmbH (33/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Zentrum fuer Mittelstandsberatung GmbH (34/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping WABECO Foerdermittelberatung (35/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Haberland Beratungs GmbH (36/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping GPM GmbH (37/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Foerdermittel Plus GmbH (38/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping MWB Wirtschaftsberatung GmbH (39/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping LMP Foerdermittel Deutschland GmbH (40/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Startpunkt Consulting GmbH (41/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Clever Funding GmbH (42/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Foerderung.Digital (43/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping prisma consult GmbH (44/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Cornelius Ober GmbH (45/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping RSL GmbH (46/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Euronautik GmbH (47/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Masasana GmbH (48/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Next Strategy AI GmbH (49/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Heldenrat GmbH (50/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Aidletics GmbH (51/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Matik GmbH (52/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Prospert GmbH (53/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Weick Consulting GmbH (54/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping SBK Unternehmensberatung GmbH & Co. KG (55/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Foerdermittelgesellschaft Mittelstand GmbH (56/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping EE-Experten GmbH (57/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Alphanauten GmbH & Co. KG (58/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping ATI Kueste GmbH (59/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping GrantPerfect (60/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Ellipsis GmbH (61/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping EZN Erfinderzentrum Norddeutschland GmbH (62/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping ECOHANS Foerdermittelexperten GmbH (63/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Deutsche Foerdermittel Agentur GmbH (64/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Rockstein Consulting GmbH (65/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Unique United GmbH (66/79) - already processed
+[2026-02-21T02:48:17] INFO: Skipping Foerdermittel Wegbereiter UG (67/79) - already processed
+[2026-02-21T02:48:17] INFO: Processing bata Consulting GmbH (68/79) - score NaN
+[2026-02-21T02:48:17] INFO: Processing: bata Consulting GmbH (bata-consulting-gmbh)
+[2026-02-21T02:48:17] INFO: Searching portal: "bata Consulting GmbH" (Muelheim an der Ruhr)
+[2026-02-21T02:48:17] INFO: Launching Puppeteer browser
+[2026-02-21T02:48:18] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:48:23] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:48:24] DEBUG: No result rows found in HTML for "bata Consulting GmbH"
+[2026-02-21T02:48:24] INFO: bata-consulting-gmbh: No results with city, retrying without city
+[2026-02-21T02:49:18] INFO: Searching portal: "bata Consulting GmbH"
+[2026-02-21T02:49:18] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:49:22] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:49:24] DEBUG: Parsed 1 results (new portal) for "bata Consulting GmbH"
+[2026-02-21T02:50:19] INFO: Fetching details for HRB 25791 at Duisburg
+[2026-02-21T02:50:19] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:50:22] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:50:24] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-21T02:50:26] INFO: bata-consulting-gmbh: Saved profile to data/enrichment/bata-consulting-gmbh/handelsregister.json
+[2026-02-21T02:50:26] INFO:   -> Found: HRB 25791 at Duisburg
+[2026-02-21T02:50:26] INFO: Processing Phoenix Consult Magdeburg (69/79) - score 2
+[2026-02-21T02:50:26] INFO: Processing: Phoenix Consult Magdeburg (phoenix-consult-magdeburg)
+[2026-02-21T02:50:26] INFO: phoenix-consult-magdeburg: GbR legal form - attempting search but may not be registered
+[2026-02-21T02:51:20] INFO: Searching portal: "Phoenix Consult Magdeburg" (Magdeburg)
+[2026-02-21T02:51:20] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:51:22] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:51:24] DEBUG: No result rows found in HTML for "Phoenix Consult Magdeburg"
+[2026-02-21T02:51:24] INFO: phoenix-consult-magdeburg: No results with city, retrying without city
+[2026-02-21T02:52:21] INFO: Searching portal: "Phoenix Consult Magdeburg"
+[2026-02-21T02:52:21] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:52:24] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:52:26] DEBUG: No result rows found in HTML for "Phoenix Consult Magdeburg"
+[2026-02-21T02:52:26] INFO: phoenix-consult-magdeburg: No match, retrying with partial name: "Phoenix Consult"
+[2026-02-21T02:53:22] INFO: Searching portal: "Phoenix Consult" (Magdeburg)
+[2026-02-21T02:53:22] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:53:24] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:53:26] DEBUG: No result rows found in HTML for "Phoenix Consult"
+[2026-02-21T02:53:26] INFO: phoenix-consult-magdeburg: GbR not found in register (may be unregistered, normal for GbR)
+[2026-02-21T02:53:26] INFO: phoenix-consult-magdeburg: Saved profile to data/enrichment/phoenix-consult-magdeburg/handelsregister.json
+[2026-02-21T02:53:26] INFO:   -> Not registered (GbR or unregistered)
+[2026-02-21T02:53:26] INFO: Processing Agonius UG (70/79) - score 2
+[2026-02-21T02:53:26] INFO: Processing: Agonius UG (agonius-ug)
+[2026-02-21T02:54:23] INFO: Searching portal: "Agonius UG" (Mainz)
+[2026-02-21T02:54:23] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:54:26] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:54:29] DEBUG: Parsed 1 results (new portal) for "Agonius UG"
+[2026-02-21T02:55:24] INFO: Fetching details for HRB 52991 at Mainz
+[2026-02-21T02:55:24] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:55:27] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:55:29] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-21T02:55:31] INFO: agonius-ug: Saved profile to data/enrichment/agonius-ug/handelsregister.json
+[2026-02-21T02:55:31] INFO:   -> Found: HRB 52991 at Mainz
+[2026-02-21T02:55:31] INFO: Processing Clatum Consulting Group GmbH (71/79) - score NaN
+[2026-02-21T02:55:31] INFO: Processing: Clatum Consulting Group GmbH (clatum-consulting-group-gmbh)
+[2026-02-21T02:56:25] INFO: Searching portal: "Clatum Consulting Group GmbH" (Frankfurt area)
+[2026-02-21T02:56:25] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:56:29] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:56:31] DEBUG: No result rows found in HTML for "Clatum Consulting Group GmbH"
+[2026-02-21T02:56:31] INFO: clatum-consulting-group-gmbh: No results with city, retrying without city
+[2026-02-21T02:57:26] INFO: Searching portal: "Clatum Consulting Group GmbH"
+[2026-02-21T02:57:26] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:57:29] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:57:31] DEBUG: Parsed 1 results (new portal) for "Clatum Consulting Group GmbH"
+[2026-02-21T02:58:27] INFO: Fetching details for HRB 129310 at Frankfurt am Main
+[2026-02-21T02:58:27] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:58:30] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:58:32] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-21T02:58:34] INFO: clatum-consulting-group-gmbh: Saved profile to data/enrichment/clatum-consulting-group-gmbh/handelsregister.json
+[2026-02-21T02:58:34] INFO:   -> Found: HRB 129310 at Frankfurt am Main
+[2026-02-21T02:58:34] INFO: Processing CONCILIUS AG (72/79) - score 2
+[2026-02-21T02:58:34] INFO: Processing: CONCILIUS AG (concilius-ag)
+[2026-02-21T02:59:28] INFO: Searching portal: "CONCILIUS AG" (Muenchen)
+[2026-02-21T02:59:28] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T02:59:31] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T02:59:33] DEBUG: No result rows found in HTML for "CONCILIUS AG"
+[2026-02-21T02:59:33] INFO: concilius-ag: No results with city, retrying without city
+[2026-02-21T03:00:29] INFO: Searching portal: "CONCILIUS AG"
+[2026-02-21T03:00:29] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:00:32] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:00:34] DEBUG: Parsed 1 results (new portal) for "CONCILIUS AG"
+[2026-02-21T03:01:30] INFO: Fetching details for HRB 163682 at Bavaria District court München
+[2026-02-21T03:01:30] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:01:33] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:01:35] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-21T03:01:37] INFO: concilius-ag: Saved profile to data/enrichment/concilius-ag/handelsregister.json
+[2026-02-21T03:01:37] INFO:   -> Found: HRB 163682 at Bavaria District court München
+[2026-02-21T03:01:37] INFO: Processing Deutsche Investitions- und Foerderberatung AG (73/79) - score 2
+[2026-02-21T03:01:37] INFO: Processing: Deutsche Investitions- und Foerderberatung AG (deutsche-investitions-und-foerderberatung-ag)
+[2026-02-21T03:02:31] INFO: Searching portal: "Deutsche Investitions- und Foerderberatung AG" (Duesseldorf)
+[2026-02-21T03:02:31] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:02:34] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:02:36] DEBUG: No result rows found in HTML for "Deutsche Investitions- und Foerderberatung AG"
+[2026-02-21T03:02:36] INFO: deutsche-investitions-und-foerderberatung-ag: No results with city, retrying without city
+[2026-02-21T03:03:32] INFO: Searching portal: "Deutsche Investitions- und Foerderberatung AG"
+[2026-02-21T03:03:32] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:03:35] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:03:37] DEBUG: Parsed 1 results (new portal) for "Deutsche Investitions- und Foerderberatung AG"
+[2026-02-21T03:04:33] INFO: Fetching details for HRB 108764 at Düsseldorf
+[2026-02-21T03:04:33] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:04:36] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:04:38] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-21T03:04:40] INFO: deutsche-investitions-und-foerderberatung-ag: Saved profile to data/enrichment/deutsche-investitions-und-foerderberatung-ag/handelsregister.json
+[2026-02-21T03:04:40] INFO:   -> Found: HRB 108764 at Düsseldorf
+[2026-02-21T03:04:40] INFO: Processing Pagestreet (legal.solutions GmbH) (74/79) - score 2
+[2026-02-21T03:04:40] INFO: Processing: Pagestreet (legal.solutions GmbH) (pagestreet-legalsolutions-gmbh)
+[2026-02-21T03:05:34] INFO: Searching portal: "Pagestreet (legal.solutions GmbH)" (Berlin)
+[2026-02-21T03:05:34] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:05:37] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:05:39] DEBUG: No result rows found in HTML for "Pagestreet (legal.solutions GmbH)"
+[2026-02-21T03:05:39] INFO: pagestreet-legalsolutions-gmbh: No results with city, retrying without city
+[2026-02-21T03:06:35] INFO: Searching portal: "Pagestreet (legal.solutions GmbH)"
+[2026-02-21T03:06:35] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:06:38] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:06:40] DEBUG: No result rows found in HTML for "Pagestreet (legal.solutions GmbH)"
+[2026-02-21T03:06:40] INFO: pagestreet-legalsolutions-gmbh: No match, retrying with partial name: "Pagestreet (legal.solutions"
+[2026-02-21T03:07:36] INFO: Searching portal: "Pagestreet (legal.solutions" (Berlin)
+[2026-02-21T03:07:36] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:07:38] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:07:40] DEBUG: No result rows found in HTML for "Pagestreet (legal.solutions"
+[2026-02-21T03:07:40] WARN: pagestreet-legalsolutions-gmbh: Company not found in Handelsregister
+[2026-02-21T03:07:40] INFO: pagestreet-legalsolutions-gmbh: Saved profile to data/enrichment/pagestreet-legalsolutions-gmbh/handelsregister.json
+[2026-02-21T03:07:40] INFO:   -> Not found in register
+[2026-02-21T03:07:40] INFO: Processing EurA AG (75/79) - score 1
+[2026-02-21T03:07:40] INFO: Processing: EurA AG (eura-ag)
+[2026-02-21T03:08:37] INFO: Searching portal: "EurA AG" (Ellwangen)
+[2026-02-21T03:08:37] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:08:41] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:08:43] DEBUG: No result rows found in HTML for "EurA AG"
+[2026-02-21T03:08:43] INFO: eura-ag: No results with city, retrying without city
+[2026-02-21T03:09:38] INFO: Searching portal: "EurA AG"
+[2026-02-21T03:09:38] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:09:41] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:09:43] DEBUG: Parsed 9 results (new portal) for "EurA AG"
+[2026-02-21T03:09:43] WARN: eura-ag: Company not found in Handelsregister
+[2026-02-21T03:09:43] INFO: eura-ag: Saved profile to data/enrichment/eura-ag/handelsregister.json
+[2026-02-21T03:09:43] INFO:   -> Not found in register
+[2026-02-21T03:09:43] INFO: Processing EPSA Deutschland GmbH (76/79) - score 1
+[2026-02-21T03:09:43] INFO: Processing: EPSA Deutschland GmbH (epsa-deutschland-gmbh)
+[2026-02-21T03:10:39] INFO: Searching portal: "EPSA Deutschland GmbH" (Duesseldorf)
+[2026-02-21T03:10:39] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:10:43] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:10:45] DEBUG: No result rows found in HTML for "EPSA Deutschland GmbH"
+[2026-02-21T03:10:45] INFO: epsa-deutschland-gmbh: No results with city, retrying without city
+[2026-02-21T03:11:40] INFO: Searching portal: "EPSA Deutschland GmbH"
+[2026-02-21T03:11:40] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:11:43] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:11:46] DEBUG: Parsed 2 results (new portal) for "EPSA Deutschland GmbH"
+[2026-02-21T03:12:41] INFO: Fetching details for HRB 97933 at Düsseldorf
+[2026-02-21T03:12:41] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:12:43] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:12:46] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-21T03:12:48] INFO: epsa-deutschland-gmbh: Saved profile to data/enrichment/epsa-deutschland-gmbh/handelsregister.json
+[2026-02-21T03:12:48] INFO:   -> Found: HRB 97933 at Düsseldorf
+[2026-02-21T03:12:48] INFO: Processing Ayming Deutschland GmbH (77/79) - score 1
+[2026-02-21T03:12:48] INFO: Processing: Ayming Deutschland GmbH (ayming-deutschland-gmbh)
+[2026-02-21T03:13:42] INFO: Searching portal: "Ayming Deutschland GmbH" (Duesseldorf)
+[2026-02-21T03:13:42] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:13:45] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:13:47] DEBUG: No result rows found in HTML for "Ayming Deutschland GmbH"
+[2026-02-21T03:13:47] INFO: ayming-deutschland-gmbh: No results with city, retrying without city
+[2026-02-21T03:14:43] INFO: Searching portal: "Ayming Deutschland GmbH"
+[2026-02-21T03:14:43] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:14:46] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:14:48] DEBUG: Parsed 1 results (new portal) for "Ayming Deutschland GmbH"
+[2026-02-21T03:15:44] INFO: Fetching details for HRB 56580 at Düsseldorf
+[2026-02-21T03:15:44] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:15:47] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:15:49] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-21T03:15:51] INFO: ayming-deutschland-gmbh: Saved profile to data/enrichment/ayming-deutschland-gmbh/handelsregister.json
+[2026-02-21T03:15:51] INFO:   -> Found: HRB 56580 at Düsseldorf
+[2026-02-21T03:15:51] INFO: Processing aconium GmbH (78/79) - score NaN
+[2026-02-21T03:15:51] INFO: Processing: aconium GmbH (aconium-gmbh)
+[2026-02-21T03:16:45] INFO: Searching portal: "aconium GmbH" (Berlin)
+[2026-02-21T03:16:45] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:16:47] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:16:50] DEBUG: Parsed 1 results (new portal) for "aconium GmbH"
+[2026-02-21T03:17:46] INFO: Fetching details for HRB 111699 at Berlin District court Berlin (Charlottenburg)
+[2026-02-21T03:17:46] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:17:50] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:17:52] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-21T03:17:54] INFO: aconium-gmbh: Saved profile to data/enrichment/aconium-gmbh/handelsregister.json
+[2026-02-21T03:17:54] INFO:   -> Found: HRB 111699 at Berlin District court Berlin (Charlottenburg)
+[2026-02-21T03:17:54] INFO: Processing PNO Innovation GmbH (79/79) - score 0
+[2026-02-21T03:17:54] INFO: Processing: PNO Innovation GmbH (pno-innovation-gmbh)
+[2026-02-21T03:18:47] INFO: Searching portal: "PNO Innovation GmbH" (Duesseldorf/Leipzig)
+[2026-02-21T03:18:47] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:18:51] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:18:52] DEBUG: No result rows found in HTML for "PNO Innovation GmbH"
+[2026-02-21T03:18:53] INFO: pno-innovation-gmbh: No results with city, retrying without city
+[2026-02-21T03:19:48] INFO: Searching portal: "PNO Innovation GmbH"
+[2026-02-21T03:19:48] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:19:51] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:19:53] DEBUG: Parsed 1 results (new portal) for "PNO Innovation GmbH"
+[2026-02-21T03:20:49] INFO: Fetching details for HRB 255741 at Bavaria District court München
+[2026-02-21T03:20:49] DEBUG: Navigating to portal homepage to establish session...
+[2026-02-21T03:20:52] DEBUG: Clicked Normal search nav via JS: naviForm:normaleSucheLink
+[2026-02-21T03:20:54] DEBUG: SI link clicked via: new-portal-si-any
+[2026-02-21T03:20:56] INFO: pno-innovation-gmbh: Saved profile to data/enrichment/pno-innovation-gmbh/handelsregister.json
+[2026-02-21T03:20:56] INFO:   -> Found: HRB 255741 at Bavaria District court München
+[2026-02-21T03:20:56] INFO: === All companies processed. Building enriched CSV... ===
+[2026-02-21T03:20:56] INFO: Backed up original CSV to data/acquisition_targets_v1.0_backup.csv
+[2026-02-21T03:20:56] INFO: Enriched CSV written to data/acquisition_targets.csv
+[2026-02-21T03:20:56] INFO: Completion report saved to data/enrichment/phase6-report.txt
+[2026-02-21T03:20:56] INFO: === Phase 6: Registry Foundation - Complete ===

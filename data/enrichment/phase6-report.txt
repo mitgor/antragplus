@@ -1,0 +1,40 @@
+=== Phase 6: Registry Foundation - Completion Report ===
+Processed: 79 firms
+Found: 55 (70%)
+Not found: 22 (28%)
+Dissolved: 0
+Errors: 0
+Not registered (GbR/unclear): 2
+
+=== Companies needing manual review ===
+- SubVentCon GmbH - not_found
+- Das Foerdercafe / Dr. Kakuschke & Partner AG - not_found
+- Foerderlotse (Schmotz & Pichert Partnerschaft) - not_found
+- Die Zukunftsgestalter GmbH - not_found
+- Foerdermittel-Vergleich.de (KI-Foerderscott) - not_found
+- Foerder-Kompass - not_found
+- Schaffer & Collegen GmbH - not_found
+- WABECO Foerdermittelberatung - not_found
+- Haberland Beratungs GmbH - not_found
+- GPM GmbH - not_found
+- Foerdermittel Plus GmbH - not_found
+- MWB Wirtschaftsberatung GmbH - not_found
+- Foerderung.Digital - not_found
+- ATI Kueste GmbH - not_found
+- Ellipsis GmbH - not_found
+- ECOHANS Foerdermittelexperten GmbH - not_found
+- Deutsche Foerdermittel Agentur GmbH - not_found
+- Rockstein Consulting GmbH - not_found
+- Unique United GmbH - not_found
+- Foerdermittel Wegbereiter UG - not_found
+- Pagestreet (legal.solutions GmbH) - not_found
+- EurA AG - not_found
+
+=== GmbH & Co. KG dual entities ===
+None detected
+
+=== Data quality notes ===
+- Bayern/Hamburg firms (16): Used HTML parsing (no SI XML)
+- Firms with stale data (last entry > 24 months): 0
+
+Report generated: 2026-02-21T02:20:56.295Z

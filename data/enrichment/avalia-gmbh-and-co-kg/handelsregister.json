@@ -1,0 +1,31 @@
+{
+  "company_name": "avalia GmbH & Co. KG",
+  "slug": "avalia-gmbh-and-co-kg",
+  "enriched_at": "2026-02-20T20:41:58.800Z",
+  "enrichment_phase": 6,
+  "sources": {
+    "handelsregister": {
+      "status": "found",
+      "queried_at": "2026-02-20T20:41:58.800Z",
+      "data": {
+        "hr_status": "found",
+        "hr_number": "HRA 9148",
+        "hr_court": "Dresden",
+        "hr_founding_date": null,
+        "hr_managing_directors": [],
+        "hr_legal_form": "GmbH & Co. KG",
+        "hr_address": null,
+        "hr_share_capital_eur": null,
+        "hr_last_entry_date": null,
+        "hr_register_type": "HRA"
+      },
+      "raw_response_path": null
+    }
+  },
+  "data_gaps": [
+    "hr_founding_date",
+    "hr_managing_directors",
+    "hr_share_capital_eur"
+  ],
+  "notes": "GmbH entity found: HRA 9148 at Dresden"
+}
