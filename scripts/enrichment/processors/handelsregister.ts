@@ -133,16 +133,25 @@ export class HandelsregisterProcessor {
    */
   private async navigateToSearchForm(page: Page): Promise<boolean> {
     try {
-      // First load the welcome/homepage to establish a session
+      // Navigate to the portal welcome page to establish a JSF session.
+      //
+      // waitUntil: 'networkidle2' — allows up to 2 open connections, typically resolving
+      // within a few seconds even for portals with analytics/tracking XHR. Avoids the
+      // 5-9 minute hang of 'networkidle0' while still waiting for PrimeFaces to initialize.
       logger.debug('Navigating to portal homepage to establish session...');
-      await page.goto(PORTAL_WELCOME_URL, { waitUntil: 'networkidle0' });
+      await page.goto(PORTAL_WELCOME_URL, { waitUntil: 'networkidle2', timeout: SEARCH_TIMEOUT });
 
       // Check if we landed on an error/session page
-      const welcomeText = await page.evaluate(() => document.body.innerText);
+      let welcomeText = '';
+      try {
+        welcomeText = await page.evaluate(() => document.body?.innerText ?? '');
+      } catch {
+        // Page still transitioning - continue anyway
+      }
       if (welcomeText.includes('Sitzungshinweis') || welcomeText.includes('session has expired')) {
         // Try the base URL as fallback
         logger.debug('Welcome page shows session error, trying base URL...');
-        await page.goto(PORTAL_BASE_URL, { waitUntil: 'networkidle0' });
+        await page.goto(PORTAL_BASE_URL, { waitUntil: 'networkidle2', timeout: SEARCH_TIMEOUT });
         await new Promise((resolve) => setTimeout(resolve, 1000));
       }
 
@@ -163,37 +172,44 @@ export class HandelsregisterProcessor {
       // Use JavaScript evaluation to click the "Normal search" nav link.
       // Direct Puppeteer click fails because the link is in a hidden sidebar overlay.
       // JS eval clicks work regardless of element visibility in the DOM.
-      const navClicked = await page.evaluate(() => {
-        // Try the sidebar nav link first (it has the PrimeFaces submit logic)
-        const navLink = document.querySelector<HTMLElement>('#naviForm\\:normaleSucheLink');
-        if (navLink) {
-          navLink.click();
-          return 'naviForm:normaleSucheLink';
-        }
-        // Fallback: any link with normaleSucheLink in onclick
-        const allLinks = Array.from(document.querySelectorAll<HTMLElement>('[onclick*="normaleSucheLink"]'));
-        for (const link of allLinks) {
-          link.click();
-          return 'onclick:normaleSucheLink';
-        }
-        return null;
-      });
+      //
+      // The nav click triggers a PrimeFaces form submission (full page navigation).
+      // We use Promise.all to start waitForNavigation before the click, ensuring we
+      // don't miss the navigation event.
+      let navClicked: string | null = null;
+
+      try {
+        [, navClicked] = await Promise.all([
+          page.waitForNavigation({ waitUntil: 'networkidle2', timeout: SEARCH_TIMEOUT }),
+          page.evaluate(() => {
+            // Try the sidebar nav link first (it has the PrimeFaces submit logic)
+            const navLink = document.querySelector<HTMLElement>('#naviForm\\:normaleSucheLink');
+            if (navLink) {
+              navLink.click();
+              return 'naviForm:normaleSucheLink';
+            }
+            // Fallback: any link with normaleSucheLink in onclick
+            const allLinks = Array.from(document.querySelectorAll<HTMLElement>('[onclick*="normaleSucheLink"]'));
+            for (const link of allLinks) {
+              link.click();
+              return 'onclick:normaleSucheLink';
+            }
+            return null;
+          }),
+        ]);
+      } catch (navErr) {
+        logger.warn(`Navigation after nav click failed: ${navErr instanceof Error ? navErr.message : String(navErr)}`);
+      }
 
       if (navClicked) {
         logger.debug(`Clicked Normal search nav via JS: ${navClicked}`);
-        // Wait for the search form textarea to appear
-        try {
-          await page.waitForFunction(
-            () => {
-              const textarea = document.querySelector('textarea[id*="schlagwoerter"], textarea[name*="schlagwoerter"]');
-              return textarea !== null;
-            },
-            { timeout: 15000 }
-          );
-          return true;
-        } catch {
-          logger.warn('Search form did not load after nav click');
-        }
+        // Check if textarea is present after navigation
+        const hasForm = await page.evaluate(() => {
+          const textarea = document.querySelector('textarea[id*="schlagwoerter"], textarea[name*="schlagwoerter"]');
+          return textarea !== null;
+        }).catch(() => false);
+        if (hasForm) return true;
+        logger.warn('Search form did not load after nav click');
       }
 
       // Final fallback: try direct URL navigation using session from URL
@@ -203,8 +219,13 @@ export class HandelsregisterProcessor {
         const sessionId = sessionMatch[1];
         const searchUrl = `https://www.handelsregister.de/rp_web/normalesuche/welcome.xhtml;jsessionid=${sessionId}`;
         logger.debug(`Direct session URL navigation: ${searchUrl}`);
-        await page.goto(searchUrl, { waitUntil: 'networkidle0' });
-        const checkText = await page.evaluate(() => document.body.innerText);
+        await page.goto(searchUrl, { waitUntil: 'networkidle2', timeout: SEARCH_TIMEOUT });
+        let checkText = '';
+        try {
+          checkText = await page.evaluate(() => document.body?.innerText ?? '');
+        } catch {
+          // Continue even if innerText fails
+        }
         if (!checkText.includes('Sitzungshinweis') && !checkText.includes('session has expired')) {
           return true;
         }
@@ -279,18 +300,21 @@ export class HandelsregisterProcessor {
         for (const sel of keywordSelectors) {
           try {
             await page.waitForSelector(sel, { timeout: 5000 });
-            // Use JS to set value for textarea (more reliable than click+type)
-            await page.evaluate((selector, value) => {
+            // Set value via JS (avoids page.type() which sends individual key events
+            // and can hang for minutes if the portal's JS is slow to process them).
+            // Dispatch 'input' and 'change' events so PrimeFaces validators are notified.
+            const filled = await page.evaluate((selector, value) => {
               const el = document.querySelector(selector) as HTMLTextAreaElement | HTMLInputElement | null;
-              if (el) {
-                el.value = '';
-                el.focus();
-              }
+              if (!el) return false;
+              el.value = value;
+              el.dispatchEvent(new Event('input', { bubbles: true }));
+              el.dispatchEvent(new Event('change', { bubbles: true }));
+              return true;
             }, sel, companyName);
-            await page.click(sel, { clickCount: 3 });
-            await page.type(sel, companyName);
-            keywordFilled = true;
-            break;
+            if (filled) {
+              keywordFilled = true;
+              break;
+            }
           } catch {
             // Try next selector
           }
@@ -317,9 +341,16 @@ export class HandelsregisterProcessor {
           for (const sel of citySelectors) {
             try {
               await page.waitForSelector(sel, { timeout: 3000 });
-              await page.click(sel, { clickCount: 3 });
-              await page.type(sel, city);
-              break;
+              // Use JS value setting (not page.type) to avoid CDP timeout on portal JS handlers
+              const filled = await page.evaluate((selector, value) => {
+                const el = document.querySelector(selector) as HTMLInputElement | null;
+                if (!el) return false;
+                el.value = value;
+                el.dispatchEvent(new Event('input', { bubbles: true }));
+                el.dispatchEvent(new Event('change', { bubbles: true }));
+                return true;
+              }, sel, city);
+              if (filled) break;
             } catch {
               // Try next selector
             }
@@ -355,17 +386,18 @@ export class HandelsregisterProcessor {
           'button[type="submit"]',
         ];
 
-        let searchClicked = false;
-        for (const sel of searchButtonSelectors) {
-          try {
-            await page.waitForSelector(sel, { timeout: 3000 });
-            await page.click(sel);
-            searchClicked = true;
-            break;
-          } catch {
-            // Try next selector
+        // Use page.evaluate to click the search button (not page.click) to avoid
+        // CDP protocol timeout when the portal's JS is slow to process click events.
+        const searchClicked = await page.evaluate((selectors) => {
+          for (const sel of selectors) {
+            const el = document.querySelector<HTMLElement>(sel);
+            if (el) {
+              el.click();
+              return sel;
+            }
           }
-        }
+          return null;
+        }, searchButtonSelectors);
 
         if (!searchClicked) {
           logger.warn(`Could not find search button for "${companyName}"`);
@@ -667,13 +699,16 @@ export class HandelsregisterProcessor {
         for (const sel of keywordSelectors) {
           try {
             await page.waitForSelector(sel, { timeout: 5000 });
-            await page.evaluate((selector) => {
+            // Use JS value setting (not page.type) to avoid CDP timeout on portal JS handlers
+            const filled = await page.evaluate((selector, value) => {
               const el = document.querySelector(selector) as HTMLTextAreaElement | HTMLInputElement | null;
-              if (el) { el.value = ''; el.focus(); }
-            }, sel);
-            await page.click(sel, { clickCount: 3 });
-            await page.type(sel, companyName);
-            break;
+              if (!el) return false;
+              el.value = value;
+              el.dispatchEvent(new Event('input', { bubbles: true }));
+              el.dispatchEvent(new Event('change', { bubbles: true }));
+              return true;
+            }, sel, companyName);
+            if (filled) break;
           } catch {
             // Try next
           }
@@ -688,15 +723,15 @@ export class HandelsregisterProcessor {
           'button[type="submit"]',
         ];
 
-        for (const sel of searchButtonSelectorsDetail) {
-          try {
-            await page.waitForSelector(sel, { timeout: 3000 });
-            await page.click(sel);
-            break;
-          } catch {
-            // Try next
+        // Use page.evaluate to click the search button (not page.click) to avoid
+        // CDP protocol timeout when the portal's JS is slow to process click events.
+        await page.evaluate((selectors) => {
+          for (const sel of selectors) {
+            const el = document.querySelector<HTMLElement>(sel);
+            if (el) { el.click(); return sel; }
           }
-        }
+          return null;
+        }, searchButtonSelectorsDetail);
 
         await page.waitForFunction(
           () => {
