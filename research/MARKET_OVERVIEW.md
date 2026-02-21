@@ -1,8 +1,8 @@
 # German Foerdermittelberatung (Grant Consulting) Market Overview
 
 **Prepared for:** Antrag+ M&A Strategy
-**Date:** 2026-02-20
-**Status:** Final Synthesis
+**Date:** 2026-02-21
+**Status:** Final Synthesis (updated with NorthData financial data)
 
 ---
 
@@ -74,11 +74,62 @@ The market is ripe for consolidation due to:
 
 ---
 
+## Financial Data (NorthData Enrichment)
+
+NorthData registry data was scraped for all 79 targets on 2026-02-21, achieving 96% match rate (76/79 found). Financial disclosure is limited by German filing law -- most small GmbHs use the Kleinstkapitalgesellschaft exemption (no P&L disclosure required).
+
+### Coverage
+
+| Data Field | Firms with Data | Coverage |
+|------------|----------------|----------|
+| Registry match | 76 / 79 | 96.2% |
+| Geschaeftsfuehrer (GF) | 52 / 79 | 65.8% |
+| Founding date | 58 / 79 | 73.4% |
+| Stammkapital | 54 / 79 | 68.4% |
+| Registered address | 58 / 79 | 73.4% |
+| Gewinn (profit) | 21 / 79 | 26.6% |
+| Bilanzsumme (balance sheet) | 15 / 79 | 19.0% |
+
+### Profitability of Targets (21 firms with disclosed Gewinn)
+
+| Rank | Company | Gewinn (EUR) | Year |
+|------|---------|-------------|------|
+| 1 | CONCILIUS AG | 3,000,000 | 2024 |
+| 2 | Busuttil & Company GmbH | 1,200,000 | 2024 |
+| 3 | CMP Financial Engineers GmbH & Co. KG | 1,000,000 | 2023 |
+| 4 | IWS Innovations- und Wissensstrategien GmbH | 800,000 | 2023 |
+| 5 | ATeNe GmbH | 765,021 | 2024 |
+| 6 | feder consulting GmbH | 500,000 | 2023 |
+| 7 | Clatum Consulting Group GmbH | 400,000 | 2023 |
+| 8 | GEWI GmbH & Co. KG | 362,747 | 2024 |
+| 9 | encadi GmbH | 300,000 | 2024 |
+| 10 | Ayming Deutschland GmbH | 211,290 | 2024 |
+
+The aggregate known profit across all 21 disclosing firms is EUR 9.5M. The strongest margins among priority targets are feder consulting (41.7% return on assets) and FirstBlue (36.9%). Five Score-5 targets (foerderbar, emcra, avalia, Subventa, Steidele) have no financial disclosure -- due diligence would require direct management engagement.
+
+### Stammkapital Distribution
+
+76% of firms with data (41/54) hold exactly EUR 25,000 -- the standard GmbH minimum. Notable outliers above the minimum: aconium GmbH (EUR 422,500), Consedo Consulting (EUR 134,000), CONCILIUS AG (EUR 100,000), Clatum Group (EUR 83,160). Three firms are thinly capitalized UGs (under EUR 5,000).
+
+### Age Distribution (58 firms with founding dates)
+
+| Age Bracket | Count | % |
+|------------|-------|---|
+| 0-3 years (2023-2025) | 9 | 16% |
+| 3-7 years (2019-2022) | 13 | 22% |
+| 7-15 years (2011-2018) | 20 | 34% |
+| 15-25 years (2001-2010) | 12 | 21% |
+| 25+ years (pre-2001) | 4 | 7% |
+
+Average age: 11.5 years. The acquisition sweet spot (7-20 years, established but founders still active) contains 32 firms (55%). The 4 oldest firms (GEWI 28y, prisma consult 36y, EZN 40y) are prime succession candidates.
+
+---
+
 ## Research Summary
 
 | Metric | Value |
 |--------|-------|
-| **Total unique firms identified across all 8 research files** | **78** |
+| **Total unique firms identified** | **79** |
 | Firms scored 5 (perfect fit) | 10 |
 | Firms scored 4 (strong fit) | 17 |
 | Firms scored 3 (good fit) | 30 |
@@ -86,29 +137,31 @@ The market is ripe for consolidation due to:
 | Firms scored 1 (marginal/too large) | 6 |
 | **Firms with GmbH or GmbH & Co. KG structure** | **55+** |
 | Firms with 5-20 employees (sweet spot) | ~25 |
+| **Firms with verified profit data** | **21** |
+| **Aggregate disclosed profit** | **EUR 9.5M** |
 
 ### Geographic Distribution
 
 | State | Firms Identified |
 |-------|-----------------|
-| **Nordrhein-Westfalen** | 20 |
-| **Bayern** | 14 |
-| **Berlin** | 11 |
+| **Nordrhein-Westfalen** | 22 |
+| **Bayern** | 11 |
+| **Berlin** | 9 |
+| **Baden-Wuerttemberg** | 7 |
 | **Hamburg** | 5 |
-| **Baden-Wuerttemberg** | 8 |
-| **Hessen** | 5 |
-| **Sachsen** | 4 |
-| **Niedersachsen** | 4 |
+| **Hessen** | 4 |
 | **Sachsen-Anhalt** | 3 |
-| **Thueringen** | 3 |
+| **Niedersachsen** | 3 |
 | **Brandenburg** | 2 |
-| **Mecklenburg-Vorpommern** | 2 |
-| **Bremen** | 1 |
+| **Thueringen** | 2 |
 | **Rheinland-Pfalz** | 2 |
-| **Schleswig-Holstein** | 1 |
+| **Sachsen** | 1 |
+| **Bremen** | 1 |
+| **Mecklenburg-Vorpommern** | 1 |
+| **Schleswig-Holstein** | 0 (white spot) |
 | **Saarland** | 0 (white spot) |
 
-NRW's high count reflects both Mittelstand density and the Duesseldorf financial center. Berlin is overrepresented due to proximity to federal government and startup ecosystem. Eastern Germany is underserved, representing greenfield opportunities with higher grant rates (up to 80% BAFA subsidy vs. 50% in West).
+NRW alone accounts for 28% of targets, reflecting Mittelstand density and the Duesseldorf financial center. Berlin is overrepresented due to proximity to federal government and startup ecosystem. Eastern Germany (9 firms total across 5 states) is underserved, representing greenfield opportunities with higher grant rates (up to 80% BAFA subsidy vs. 50% in West).
 
 ---
 
@@ -129,4 +182,4 @@ NRW's high count reflects both Mittelstand density and the Duesseldorf financial
 
 ---
 
-*This overview synthesizes data from 8 research files compiled on 2026-02-20. All market size estimates for the Foerdermittelberatung sub-market are derived from triangulation; no single authoritative published source exists.*
+*This overview synthesizes data from 8 research files compiled on 2026-02-20, enriched with NorthData registry and financial data on 2026-02-21. All market size estimates for the Foerdermittelberatung sub-market are derived from triangulation; no single authoritative published source exists.*

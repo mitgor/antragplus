@@ -1,7 +1,7 @@
 # Ranked Acquisition Targets for Antrag+
 
-**Date:** 2026-02-20
-**Total Unique Firms Identified:** 78
+**Date:** 2026-02-21 (updated with NorthData financial data)
+**Total Unique Firms Identified:** 79
 **Firms Scored 4-5 (Priority Targets):** 27
 
 ---
@@ -14,12 +14,15 @@
 
 | Field | Detail |
 |-------|--------|
-| **Location** | Hamburg |
+| **Location** | Hamburg (Theodor-Yorck-Str. 6, 21079 Hamburg) |
 | **Website** | https://www.federconsulting.com |
 | **Team Size** | 11-24 employees |
-| **Founded** | 1996 (30 years) |
+| **Founded** | 09.04.2010 |
 | **Legal Form** | GmbH (HRB 113360, Hamburg) |
-| **Founder** | Kai Schimmelfeder ("Mister Foerdermittel") |
+| **Geschaeftsfuehrer** | Kai Schimmelfeder |
+| **Stammkapital** | EUR 25,000 |
+| **Gewinn (2023)** | **EUR 500,000** |
+| **Bilanzsumme (2023)** | **EUR 1,200,000** (41.7% profit margin) |
 | **Accreditations** | TOP CONSULTANT 2020, BVMW Wirtschaftssenator h.c. |
 | **Contact** | service@federconsulting.com, +49 40 611 35 920 |
 
@@ -35,12 +38,14 @@
 
 | Field | Detail |
 |-------|--------|
-| **Location** | Berlin |
+| **Location** | Berlin (Jean-Monnet-Str. 2, 10557 Berlin) |
 | **Website** | https://foerderbar.de |
 | **Team Size** | ~12 funding experts |
-| **Founded** | 2012 |
+| **Founded** | 13.04.2012 |
 | **Legal Form** | GmbH (HRB 141253 B, Charlottenburg) |
-| **Founder** | Thomas Schroeter (Diplom-Informatiker) |
+| **Geschaeftsfuehrer** | Thomas Schroeter (Diplom-Informatiker) |
+| **Stammkapital** | EUR 25,000 |
+| **Gewinn** | Not disclosed (Kleinstkapitalgesellschaft) |
 | **Contact** | kontakt@foerderbar.de |
 
 **Why acquire:** Berlin-based GmbH with a computer scientist founder -- the best cultural fit with Antrag+ of any target. 12 experts, 50M+ EUR in funding raised, 95%+ success rate, 100+ companies served. Client list includes Berlin tech companies: komoot, sofatutor, Friendsurance, 6wunderkinder. The founder's CS background means the team already thinks in systems and data.
@@ -55,11 +60,15 @@
 
 | Field | Detail |
 |-------|--------|
-| **Location** | Muenster, NRW |
+| **Location** | Muenster, NRW (Zumsandestr. 28, 48145 Muenster) |
 | **Website** | https://www.innocoding.com |
 | **Team Size** | 18-25 employees |
+| **Founded** | 18.07.2019 |
 | **Legal Form** | GmbH |
-| **Founders** | Dr. Jan Raack, Alexander Huesers, Britta Engeln |
+| **Geschaeftsfuehrer** | Alexander Huesers; Britta Engeln; Thomas Deuling |
+| **Stammkapital** | EUR 25,000 |
+| **Gewinn (2024)** | **EUR 50,000** |
+| **Contact** | Muenster |
 
 **Why acquire:** The rarest find in this research: a company that merges software development capability with Foerdermittelberatung and data science. Formed from a merger of coding.ms (dev agency) and Innomago (innovation consultancy). Team includes data scientists, developers, innovation managers, AND Foerdermittel specialists. Has sub-brand "DIGI[X]" for digital transformation.
 
@@ -76,9 +85,11 @@
 | **Location** | Mietingen, Baden-Wuerttemberg (registered Berlin) |
 | **Website** | https://www.deutsche-foerdermittelberatung.de |
 | **Team Size** | 10-20 employees |
-| **Founded** | 2006 (from FS-Consulting Steidele) |
+| **Founded** | 26.06.2006 |
 | **Legal Form** | GmbH (HRB 173230 B) |
-| **Founder** | Herr Steidele (family-owned) |
+| **Geschaeftsfuehrer** | Martin Steidele; Florian Steidele (family-owned) |
+| **Stammkapital** | EUR 25,000 |
+| **Gewinn** | Not disclosed |
 | **Contact** | info@dt-fb.de, 07353784340 |
 
 **Why acquire:** Dominant SEO position (ranks #1 for many Foerdermittelberatung queries). 18+ years of operation, family-owned and "inhabergefuehrt" (owner-operated) -- classic succession acquisition target. Nationwide service covering all major federal, state, and EU programs. go-Inno authorized consultant. Success-oriented fee model already in place.
@@ -93,12 +104,15 @@
 
 | Field | Detail |
 |-------|--------|
-| **Location** | Muenster, NRW |
+| **Location** | Muenster, NRW (Oststr. 55, 48145 Muenster) |
 | **Website** | https://www.encadi.de |
 | **Team Size** | 30+ employees |
-| **Founded** | ~2010 (15+ years) |
+| **Founded** | 06.04.2012 |
 | **Legal Form** | GmbH (HRB 12243, Muenster) |
-| **Founders** | Dr. Michael Schmidt, Andre Huelskoetter |
+| **Geschaeftsfuehrer** | Andre Huelskoetter; Michael Schmidt; Emanuel Bregulla; Jochen Dahm; Stefan Bauer |
+| **Stammkapital** | EUR 25,000 |
+| **Gewinn (2024)** | **EUR 300,000** |
+| **Bilanzsumme (2024)** | **EUR 1,715,875** (17.5% profit margin) |
 | **Contact** | +49 251 777489 0, alexander.meyer@encadi.de |
 
 **Why acquire:** Largest dedicated grant consulting firm identified that is still acquisition-feasible. 30+ team, 500+ clients, 95% approval rate, ~270 projects annually, >20M EUR in submitted grant applications. Energy efficiency niche with proven process-driven approach. 15+ years in operation.
@@ -113,12 +127,14 @@
 
 | Field | Detail |
 |-------|--------|
-| **Location** | Berlin |
+| **Location** | Berlin (Hohenzollerndamm 152, 14199 Berlin) |
 | **Website** | https://www.emcra.eu |
 | **Team Size** | 9 employees |
-| **Founded** | 2002 |
+| **Founded** | 10.04.2002 |
 | **Legal Form** | GmbH (HRB 124673 B, Charlottenburg) |
-| **Founders** | Heike Kraack-Tichy, Michael Kraack |
+| **Geschaeftsfuehrer** | Michael Kraack; Heike Kraack-Tichy |
+| **Stammkapital** | EUR 26,000 |
+| **Gewinn** | Not disclosed |
 | **Contact** | +49 30 3180 1330 |
 
 **Why acquire:** Berlin-based EU funding specialist with a training academy that creates recurring revenue. The "Qualifizierung zum Manager fuer oeffentliche Foerdermittel" certification program is a defensible moat. International team with Horizon Europe, Erasmus+, and other EU program expertise. 9 employees = perfect acquisition size. Since 2002 = proven and stable.
@@ -133,12 +149,14 @@
 
 | Field | Detail |
 |-------|--------|
-| **Location** | Hamburg |
+| **Location** | Hamburg (Kieler Str. 303a, 22525 Hamburg) |
 | **Website** | https://www.iws-nord.de |
 | **Team Size** | 16 employees |
-| **Founded** | Unknown |
+| **Founded** | 22.12.2015 |
 | **Legal Form** | GmbH (HRB 128450, Hamburg) |
-| **Founders** | Lothar Schulte, Carmen Schulte |
+| **Geschaeftsfuehrer** | Lothar Schulte; Carmen Schulte |
+| **Stammkapital** | EUR 25,000 |
+| **Gewinn (2023)** | **EUR 800,000** |
 | **Contact** | mail@iws-nord.de, +49 40 3600 663-0 |
 
 **Why acquire:** 16 PhD-level professionals specializing in innovation consulting, technology transfer, and R&D funding (ZIM focus). Deep pipeline through ZIM innovation networks (ENVIPRO, FAKOSI, MOWAI, SEEDS). Family-owned structure facilitates acquisition discussions.
@@ -153,12 +171,14 @@
 
 | Field | Detail |
 |-------|--------|
-| **Location** | Augsburg, Bayern |
+| **Location** | Augsburg, Bayern (Bgm.-Aurnhammer-Str. 12, 86199 Augsburg) |
 | **Website** | https://www.subventa.de |
 | **Team Size** | 8 employees |
-| **Founded** | 2007 |
+| **Founded** | 14.06.2007 |
 | **Legal Form** | GmbH (HRB 34436, Augsburg) |
-| **Founders** | Gerhard von Webenau, Viviana von Webenau |
+| **Geschaeftsfuehrer** | Viviana von Webenau |
+| **Stammkapital** | EUR 25,000 |
+| **Gewinn** | Not disclosed |
 | **Contact** | info@subventa.de, +49 821 455485-0 |
 
 **Why acquire:** Clean GmbH covering 1,350+ programs across ICT, chemicals, automotive, hospitality. Connected to CMP Financial Engineers through the von Webenau family -- potential package deal for two firms at once. 17+ years of operation, success-based pricing (5-15% of approved funding) already in place.
@@ -196,8 +216,10 @@
 | **Location** | Dresden, Sachsen |
 | **Website** | https://avalia.de |
 | **Team Size** | 6 FTE + 50+ freelance consultants |
-| **Founded** | 2012 |
+| **Founded** | 27.09.2012 |
 | **Legal Form** | GmbH & Co. KG |
+| **Stammkapital** | EUR 4,000 |
+| **Gewinn** | Not disclosed |
 | **Founders** | Christoph Schulz, Roland Nette |
 | **Contact** | info@avalia.de, +49 351 65694021 |
 
@@ -216,7 +238,10 @@
 | **Location** | Meitingen (near Augsburg), Bayern |
 | **Website** | https://eurecons.com |
 | **Team Size** | ~12 |
-| **Founded** | 2011 |
+| **Founded** | 27.12.2011 |
+| **Geschaeftsfuehrer** | Andreas Huber |
+| **Stammkapital** | EUR 25,000 |
+| **Gewinn (2024)** | **EUR 200,000** |
 | **Founder** | Dr. Andreas W. Huber |
 
 **Why acquire:** EU funding specialist serving exactly Antrag+'s target segments: NGOs, municipalities, and church institutions. Covers Interreg, ESF, Erasmus+, Horizon, and Creative Europe. International partner network (Lithuania, Poland, Spain). ~12 team = ideal acquisition size.
@@ -231,11 +256,13 @@
 
 | Field | Detail |
 |-------|--------|
-| **Location** | Berlin |
+| **Location** | Berlin (Ostpreussenstr. 9, 12207 Berlin) |
 | **Website** | https://eufrak-euroconsults.eu |
 | **Team Size** | 5-10 |
-| **Founded** | 2006 (operating since 1991) |
-| **Founder** | Michael Seidler |
+| **Founded** | 03.01.2006 (operating since 1991) |
+| **Geschaeftsfuehrer** | Michael Seidler |
+| **Stammkapital** | EUR 25,000 |
+| **Bilanzsumme** | EUR 200,000 |
 | **Contact** | info@euroconsults.eu, 030-53 600 981 |
 
 **Why acquire:** One of Germany's leading EU funding training institutions with 30+ years of operational history. Track record: 245+ approved projects, EUR 37M+ acquired. Training academy with 600+ e-learning modules -- an extraordinary AI training data asset. Offices in Berlin, Brussels, and Vienna.
@@ -254,6 +281,7 @@
 | **Website** | https://cmp-fe.de |
 | **Team Size** | 10-15 |
 | **Founded** | ~2000 (25 years) |
+| **Gewinn (2023)** | **EUR 1,000,000** |
 | **Founders** | Christoph Martin Pfaff, Sabine Pfaff |
 | **Contact** | welcome@cmp-fe.de, +49 821 899 478-00 |
 
@@ -269,10 +297,12 @@
 
 | Field | Detail |
 |-------|--------|
-| **Location** | Hilden, NRW |
+| **Location** | Hilden, NRW (Gerresheimer Str. 34, 40721 Hilden) |
 | **Website** | https://www.gewi.de |
 | **Team Size** | 2-10 |
-| **Founded** | 1984 (40+ years) |
+| **Founded** | 02.04.1998 (registry), operating since ~1984 |
+| **Stammkapital** | EUR 25,000 |
+| **Gewinn (2024)** | **EUR 362,747** |
 | **Founders** | Sonja Stockhausen, Guenther Stockhausen (2nd generation) |
 | **Contact** | gewi@gewi.de, +49 2103 789 06-0 |
 
@@ -288,10 +318,13 @@
 
 | Field | Detail |
 |-------|--------|
-| **Location** | Magdeburg, Sachsen-Anhalt |
+| **Location** | Magdeburg, Sachsen-Anhalt (Hegelstr. 39, 39104 Magdeburg) |
 | **Website** | https://www.subventcon.de |
 | **Team Size** | ~4 |
-| **Founded** | 2020 |
+| **Founded** | 19.11.2020 |
+| **Geschaeftsfuehrer** | Martin Klaus Hammer |
+| **Stammkapital** | EUR 25,000 |
+| **Gewinn** | Not disclosed |
 | **Founders** | Alexander Bruecher, Martin Hammer |
 | **Contact** | info@subventcon.de, +49 391 73 86 33 00 |
 
@@ -343,9 +376,12 @@
 
 | Field | Detail |
 |-------|--------|
-| **Location** | Munich, Bayern |
+| **Location** | Munich, Bayern (Ridlerstr. 37, 80339 Muenchen) |
 | **Website** | https://www.simpact.tech |
 | **Team Size** | Small |
+| **Founded** | 17.12.2023 |
+| **Geschaeftsfuehrer** | Dominik Albicker |
+| **Stammkapital** | EUR 25,000 |
 | **Legal Form** | GmbH |
 
 **Why acquire:** Software-augmented Foerdermittelberatung with SaaS pricing (from EUR 149/month). Monitors 1,200+ funding programs at EU, federal, and state levels. Built on Softr/Airtable/Stripe stack -- technology is simple to integrate or replace with Antrag+ engine. Green tech focus adds ESG positioning.
@@ -360,10 +396,13 @@
 
 | Field | Detail |
 |-------|--------|
-| **Location** | Potsdam, Berlin, Aalen |
+| **Location** | Potsdam, Berlin, Aalen (Steinstr. 80, 14480 Potsdam) |
 | **Website** | https://www.atene-gmbh.de |
 | **Team Size** | 7 (qualified engineers) |
-| **Founded** | 2005 |
+| **Founded** | 27.09.2005 |
+| **Geschaeftsfuehrer** | Ron Heynlein; Frank Meister |
+| **Stammkapital** | EUR 25,000 |
+| **Gewinn (2024)** | **EUR 765,021** |
 
 **Why acquire:** Pure-play Foerdermittel firm with an attractive success-based business model (no charge until funding notice received). Engineering team gives technical credibility for innovation project evaluation. Multi-location (Potsdam + Berlin + Aalen). Supports Digitalpreemie Berlin (up to EUR 17,000).
 
@@ -377,11 +416,14 @@
 
 | Field | Detail |
 |-------|--------|
-| **Location** | Hamburg |
+| **Location** | Hamburg (Curslacker Deich 183A, 21039 Hamburg) |
 | **Website** | https://consedo.de, https://foerdermittel-berater.eu |
 | **Team Size** | Small |
+| **Founded** | 15.05.2001 |
 | **Legal Form** | GmbH (HRB 92466, Hamburg) |
-| **Founder** | Susanne Niebuhr-Turner |
+| **Geschaeftsfuehrer** | Susanne Niebuhr |
+| **Stammkapital** | EUR 134,000 |
+| **Gewinn** | Not disclosed |
 | **Contact** | +49 40 3508538 |
 
 **Why acquire:** Dedicated pure-play grant consulting firm in Hamburg covering the complete lifecycle: project outline to application to disbursement. Owns multiple web properties (consedo.de, foerdermittel-berater.eu, foerdermittel-berater.info) which are valuable SEO assets.
@@ -465,7 +507,7 @@
 
 | Metric | Count |
 |--------|-------|
-| **Total unique firms identified** | **78** |
+| **Total unique firms identified** | **79** |
 | **Score 5 (perfect fit)** | **10** |
 | **Score 4 (strong fit)** | **17** |
 | **Score 3 (good fit)** | **30** |
@@ -474,9 +516,12 @@
 | **Priority targets (score 4-5)** | **27** |
 | **Firms with GmbH structure** | **45+** |
 | **Firms in sweet spot (5-20 employees)** | **~25** |
-| **Berlin-based firms** | **11** |
-| **NRW-based firms** | **20** |
-| **Bayern-based firms** | **14** |
+| **Firms with verified profit data** | **21** |
+| **Aggregate disclosed profit** | **EUR 9.5M** |
+| **Firms with NorthData registry match** | **76 / 79** |
+| **Berlin-based firms** | **9** |
+| **NRW-based firms** | **22** |
+| **Bayern-based firms** | **11** |
 
 ### Recommended First Wave (Immediate Outreach)
 
@@ -504,4 +549,4 @@ Based on strategic fit, acquisition feasibility, and alignment with Antrag+'s no
 
 ---
 
-*Research compiled 2026-02-20 from 8 systematic research files covering market sizing, core keyword search, alternative keyword search, EU/NGO specialists, competitor seeds, regional city-by-city search, tech-enabled directories, and KfW/BAFA accredited partners.*
+*Research compiled 2026-02-20 from 8 systematic research files, enriched with NorthData registry and financial data on 2026-02-21. Covers market sizing, core keyword search, alternative keyword search, EU/NGO specialists, competitor seeds, regional city-by-city search, tech-enabled directories, and KfW/BAFA accredited partners.*

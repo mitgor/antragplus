@@ -1,0 +1,17 @@
+{
+  "company_name": "RSL GmbH",
+  "slug": "rsl-gmbh",
+  "url": "https://www.northdata.de/RSL+GmbH,+Berlin/HRB+136344",
+  "status": "found",
+  "gewinn_latest_year": "2021",
+  "gewinn_latest_eur": null,
+  "gewinn_prev_year": null,
+  "gewinn_prev_eur": null,
+  "bilanzsumme_latest_year": "2021",
+  "bilanzsumme_latest_eur": 150000,
+  "geschaeftsfuehrer": "Steffen Lange; Robert Schmidt",
+  "founding_date": "30.08.2011",
+  "kapital_eur": "25.000",
+  "address": "Mechthildstr. 41, D-12623 Berlin",
+  "scraped_at": "2026-02-21T08:58:26.848Z"
+}
